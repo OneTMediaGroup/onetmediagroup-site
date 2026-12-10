@@ -1,0 +1,649 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Panel CAR Playground</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf5f3;color:#173632;font:16px system-ui}header{background:#005e60;color:white;padding:26px max(5vw,20px) 0}header strong{font-size:22px}header p{color:#d5f1e9;margin:6px 0 24px}nav{display:flex;flex-wrap:wrap;gap:8px}button{cursor:pointer;background:#005e60;color:white;border:0;border-radius:8px;padding:11px 15px;font:inherit;font-weight:650}nav button{background:transparent;border-radius:8px 8px 0 0}nav button[aria-current=true]{background:#edf5f3;color:#004f50}main{max-width:1220px;margin:auto;padding:30px 20px}h1{margin:0 0 8px;letter-spacing:-.04em;font-size:36px}h2{font-size:20px}p{line-height:1.5}.muted,small{color:#495c74}.cards,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}.card,section{background:white;border:1px solid #d8e2ee;border-radius:13px;padding:18px;margin:12px 0}.card b{display:block;font-size:32px}.card.alert{border-top:4px solid #bc471e}.card:not(.alert){border-top:4px solid #007879}label{display:block;font-weight:600;margin:8px 0}input,select,textarea{width:100%;margin-top:5px;padding:10px;border:1px solid #a8b7cb;border-radius:7px;background:white;color:inherit;font:inherit}textarea{min-height:90px}.subtle{background:#dcefeb;color:#004f50}.tag{display:inline-block;background:#e8effa;border-radius:30px;padding:5px 10px;font-size:14px;font-weight:650}.late{background:#ffebdb;color:#8f2f12}.scroll{overflow:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:12px;border-bottom:1px solid #dce5ef;vertical-align:top}th{background:#eaf5f2;white-space:nowrap}td small{display:block;margin-top:5px}summary{cursor:pointer;font-weight:650}#notice{min-height:22px;color:#155930;font-weight:650;margin-top:9px}form button{margin-top:10px}
+header{background:linear-gradient(110deg,#005e60,#004447)}header strong{letter-spacing:-.025em}section,.card{box-shadow:0 3px 12px #142d4a0a}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}.walkthrough{background:#e4efff;border-color:#baccdf}.walkthrough h2{margin:0}.walkthrough p{margin:7px 0}.selected{background:#e6f5ef}button:hover{filter:brightness(.93)}:focus-visible{outline:3px solid #008a94;outline-offset:3px}.mailbox strong{font-size:18px}.timeline{margin-top:10px}.timeline small{white-space:normal} @media(max-width:600px){h1{font-size:29px}header{padding-inline:16px}nav button{padding:10px}td{min-width:140px}}
+.tag.stage-pending{background:#e8edf3;color:#35465c}
+.tag.stage-owned{background:#dcecff;color:#134b8d}
+.tag.stage-review{background:#efe4ff;color:#57308b}
+.tag.stage-follow-up{background:#fff0c9;color:#744a05}
+.tag.stage-closed{background:#dbf2e6;color:#17603b}
+.tag.stage-overdue{background:#fce4e3;color:#8b2025}
+header{padding:0;--header-gutter:max(3vw,20px)}
+.brand-header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:20px;min-height:116px;padding:16px var(--header-gutter) 18px;background:#dcebe6;color:#004f50}
+.brand-title{grid-column:2;grid-row:1;text-align:center}
+.brand-title strong{display:block;font-size:clamp(32px,4vw,45px);line-height:1.05}
+.brand-title span{display:block;color:#245f59;font-size:16px;font-weight:650;margin-top:5px}
+.brand-caption{grid-column:3;grid-row:1;text-align:right;color:#365e57}
+.app-logo{grid-column:1;grid-row:1;width:min(100%,310px);height:76px;object-fit:contain}
+header nav{padding:6px var(--header-gutter) 0}
+@media(max-width:680px){
+ .brand-header{grid-template-columns:1fr;gap:9px;padding:15px var(--header-gutter);min-height:0}
+ .app-logo,.brand-title,.brand-caption{grid-column:1;grid-row:auto;justify-self:center;text-align:center}
+ .app-logo{width:min(70vw,270px);height:62px}
+}.app-logo[hidden]{display:none}a{color:#005e60}
+main.desktop-workspace{max-width:1500px;padding-top:18px}
+.desktop-workspace h1{font-size:29px;margin-bottom:8px}
+.desktop-workspace h2{font-size:17px;margin:0 0 8px}
+.desktop-workspace section,.desktop-workspace .card{padding:12px 14px;margin:8px 0}
+.desktop-workspace p{margin:6px 0 9px}
+.desktop-workspace .toolbar{margin:8px 0}
+.desktop-workspace td,.desktop-workspace th{padding:8px 10px}
+.desktop-workspace .cards{gap:10px}
+.desktop-workspace .card b{font-size:25px}
+.desktop-workspace .card button{padding:7px 10px}
+.setup-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.setup-columns ul{margin:6px 0;padding-left:20px}
+.setup-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px}
+.setup-links input{font-size:14px}
+.inbox-row{padding:10px 2px;border-bottom:1px solid #d8e2ee}
+.inbox-row:last-child{border-bottom:0}
+.inbox-summary{display:inline-grid;grid-template-columns:minmax(220px,2fr) minmax(160px,1fr) auto;gap:12px;width:calc(100% - 24px);vertical-align:top}
+.inbox-row summary small{font-weight:400}
+.inbox-body{padding:6px 18px 12px}
+.inbox-body p{white-space:pre-wrap}
+@media(max-width:760px){.inbox-summary{grid-template-columns:1fr;gap:4px}}
+.demo-links{display:flex;flex-wrap:wrap;gap:8px 18px;padding:9px var(--header-gutter);margin:0}.demo-links a{color:white}.demo-links a:focus-visible{outline-color:white}</style>
+<header><div class="brand-header"><img id="company-logo" class="app-logo" alt="Company logo" hidden><div class="brand-title"><strong>Panel CAR</strong><span>Quick Response</span></div><small class="brand-caption">Playground · fictional records only</small></div><div class="demo-links"><a href="./">Floor</a><a href="?view=responder">Responder</a><a href="?view=department">Manager / Supervisor</a><a href="?view=office">Office KPI</a><a href="?view=admin">Admin</a></div><nav id="nav"></nav></header><main id="workspace"><div id="app"></div><div id="notice" role="status"></div></main>
+<script>
+const minute=60000;
+const previewKey='panel-car-playground-v15';
+const playgroundBaseUrl=new URL('./',location.href).href;
+const previewSeed={"next": 102, "departments": [{"id": 1, "name": "Quality", "email": "quality@example.test", "lead": "quality-lead@example.test", "minutes": 30}, {"id": 2, "name": "Engineering", "email": "engineering@example.test", "lead": "engineering-lead@example.test", "minutes": 60}, {"id": 3, "name": "Production", "email": "production@example.test", "lead": "production-lead@example.test", "minutes": 60}], "issues": [{"id": 101, "project": "Sample project", "panel": "PNL-001", "area": "Pre-wiring", "defect": "Sample CAR: Wire list specifies a different gauge than the drawing.", "dept": 1, "created": 1796787030077, "due": 1796788830077}], "mail": [{"id": 101, "to": "quality@example.test", "subject": "New defect reported", "detail": "", "time": 1796787030077}], "users": [{"id": 1, "sso": "1001", "first": "Avery", "last": "Chen", "email": "avery.chen@example.test", "dept": 3, "role": "Operator", "active": true}, {"id": 2, "sso": "1002", "first": "Jordan", "last": "Lee", "email": "jordan.lee@example.test", "dept": 2, "role": "Responder", "active": true}, {"id": 3, "sso": "1003", "first": "Morgan", "last": "Patel", "email": "morgan.patel@example.test", "dept": 2, "role": "Responder", "active": true}, {"id": 4, "sso": "1004", "first": "Casey", "last": "Reed", "email": "casey.reed@example.test", "dept": 1, "role": "Reviewer", "active": true}, {"id": 5, "active": true, "sso": "1005", "first": "Preview", "last": "Admin", "email": "preview.admin@example.test", "dept": 1, "roles": ["Admin"]}]};
+let state,revision,saving=false;
+async function loadShared(){
+ const saved=JSON.parse(localStorage.getItem(previewKey));
+ if(saved){state=saved.state;revision=saved.revision}
+ else{
+   state=structuredClone(previewSeed);revision=0;
+   const manager=state.users.find(user=>user.sso==='1003');
+   manager.roles=['Responder','Department Lead'];manager.leadDepartments=[manager.dept];
+   const t=Date.now();
+   state.issues[0].created=t;state.issues[0].due=t+30*60000;
+   state.mail.forEach(message=>message.time=t);
+   localStorage.setItem(previewKey,JSON.stringify({state,revision}));
+ }
+ updateBrand();
+}
+const mode=new URLSearchParams(location.search).get('view');
+const adminView=mode==='admin';
+const leadView=mode==='department';
+const officeView=mode==='office';
+const responderView=mode==='responder';
+const canAct=adminView||responderView;
+
+const linkedCar=new URLSearchParams(location.search).get('car');
+const floorPages=['Report a defect','Queue'];
+const adminPages=['Setup & Share','Departments','Users','Test Inbox','Queue','Report a defect'];
+let page=leadView?'Department':officeView?'KPI':adminView?'Setup & Share':responderView?(new URLSearchParams(location.search).get('queue')==='all'?'All CARs':'Queue'):'Queue',filter='all', selected=responderView&&linkedCar?Number(linkedCar):null;
+const now=()=>Date.now();
+const el=id=>document.getElementById(id);
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const department=id=>state.departments.find(d=>d.id===id);
+const resolutionTarget=d=>d.resolutionMinutes??480;
+const acceptanceTarget=d=>d.acceptanceMinutes??240;
+const reportingDepartment=i=>department(i.reporterDept??i.dept);
+function deadline(i){
+ if(i.closed)return null;
+ if(i.submitted)return {stage:'Acceptance',due:i.acceptanceDue??i.submitted+acceptanceTarget(reportingDepartment(i))*minute,dept:reportingDepartment(i),sent:'acceptanceEscalated'};
+ if(i.ack)return {stage:'Resolution',due:i.resolutionDue??i.ack+resolutionTarget(department(i.dept))*minute,dept:department(i.dept),sent:'resolutionEscalated'};
+ return {stage:'Acknowledgment',due:i.due,dept:department(i.dept),sent:'escalated'};
+}
+const overdue=i=>{const target=deadline(i);return Boolean(target&&now()>=target.due)};
+function startResolution(i){
+ i.resolutionDue=now()+resolutionTarget(department(i.dept))*minute;
+ i.resolutionEscalated=null;
+}
+const status=i=>i.closed?'Closed':i.submitted?'Awaiting acceptance':i.followUp?'Follow-up requested':i.ack?'Acknowledged':overdue(i)?'Overdue':'Awaiting acknowledgment';
+function stageClass(i){
+ if(i.closed)return 'stage-closed';
+ if(overdue(i))return 'stage-overdue';
+ if(i.submitted)return 'stage-review';
+ if(i.followUp)return 'stage-follow-up';
+ return i.ack?'stage-owned':'stage-pending';
+}
+const stamp=t=>t?new Date(t).toLocaleString():'';
+async function save(){
+ saving=true;
+ try{
+   const current=JSON.parse(localStorage.getItem(previewKey));
+   if(current.revision!==revision){
+     await loadShared();render();notify('Another tab made a change. Review the latest record and try again.');return false;
+   }
+   localStorage.setItem(previewKey,JSON.stringify({state,revision:revision+1}));
+   revision++;return true;
+ }catch{
+   await loadShared();render();notify('Could not save the preview record.');return false;
+ }finally{saving=false}
+}
+
+function mail(i,to,subject,detail=''){state.mail.unshift({id:i.id,to,subject,detail,time:now()})}
+function notifyDepartment(i,subject,detail=''){
+ const d=department(i.dept);
+ const emails=new Set(state.users.filter(user=>user.active&&user.dept===d.id).map(user=>user.email).filter(Boolean));
+ if(!emails.size)emails.add(d.email);
+ for(const email of emails)mail(i,email,subject,detail);
+}
+function notifyReview(i){
+ const recipients=new Set(state.users.filter(user=>user.active&&
+   (user.id===i.reporterId||(hasRole(user,'Reviewer')&&user.dept===(i.reporterDept??i.dept)))).map(user=>user.email).filter(Boolean));
+ if(!recipients.size)recipients.add(department(i.reporterDept??i.dept).lead);
+ for(const email of recipients)mail(i,email,'Resolution ready for review');
+}
+function notifyFollowUp(i,reason){
+ const owner=state.users.find(user=>user.active&&user.id===i.ownerId);
+ mail(i,owner?.email||department(i.dept).email,'Resolution returned for follow-up',reason);
+}
+
+function options(selected,includeRetired=false){return state.departments.filter(d=>includeRetired||!d.retired||d.id===selected).map(d=>'<option value="'+d.id+'" '+(d.id===selected?'selected':'')+'>'+esc(d.name)+'</option>').join('')}
+function notify(message){el('notice').textContent=message}
+function form(id,handler){el(id).onsubmit=e=>{e.preventDefault();if(saving)return;handler(Object.fromEntries(new FormData(e.currentTarget)))}}
+function field(name,label,value='',type='text',extra='',required=true){return '<label>'+label+'<input '+(required?'required ':'')+'name="'+name+'" type="'+type+'" value="'+esc(value)+'" '+extra+'></label>'}
+const sessionKey='panel-car-preview-user';
+const signedIn=()=>state.users.find(user=>user.active&&String(user.id)===sessionStorage.getItem(sessionKey));
+const fullName=user=>user.first+' '+user.last;
+function signIn(){
+ if(canAct||leadView)el('nav').innerHTML='';
+ el('app').innerHTML='<h1>Enter SSO</h1><p>Preview sign-in. Use test SSO 1001 (operator), 1002 (responder), 1003 (manager), or 1005 (admin).'+(adminView?' The default preview Admin SSO is 1005.':'')+'</p><section><form id="sso-form">'+field('sso','SSO','','text','autocomplete="off"')+'<button>Continue</button></form></section>';
+ form('sso-form',f=>{
+   const user=state.users.find(user=>user.active&&user.sso===f.sso.trim());
+   if(!user){notify('Enter the SSO for an active test user.');return}
+   if(adminView&&!hasRole(user,'Admin')){notify('This profile does not have Admin permission.');return}
+   if(leadView&&!hasRole(user,'Department Lead')){notify('This profile does not have Manager / Supervisor permission.');return}
+   sessionStorage.setItem(sessionKey,String(user.id));notify('');render();
+ });
+}
+function allowed(i,user){
+ if(adminView)return hasRole(signedIn(),'Admin');
+ if(!user)return false;
+ if(i.submitted)return i.reporterId===user.id||(hasRole(user,'Reviewer')&&user.dept===(i.reporterDept??i.dept));
+ if(!responderView&&!leadView)return false;
+ if(i.ack)return i.ownerId===user.id||(i.ownerId==null&&hasRole(user,'Responder')&&user.dept===i.dept);
+ return hasRole(user,'Responder')&&user.dept===i.dept&&(i.ownerId==null||i.ownerId===user.id);
+}
+function render(){
+ const user=signedIn();
+ el('workspace').className=adminView||officeView||leadView?'desktop-workspace':'';
+ if((adminView&&!hasRole(user,'Admin'))||(leadView&&!hasRole(user,'Department Lead'))){signIn();return}
+ el('nav').innerHTML=(adminView?adminPages:leadView?['Department','People']:responderView?['Queue','All CARs']:officeView?['KPI','Queue']:floorPages).map(p=>'<button aria-current="'+(p===page)+'">'+p+'</button>').join('');
+ for(const b of el('nav').children)b.onclick=()=>{page=b.textContent;if(officeView)officeDrill=null;if(!canAct)selected=null;if(responderView){selected=null;filter='all';history.replaceState(null,'','?view=responder')}notify('');render()};
+ if(!officeView&&!adminView&&!user&&(responderView||page!=='Queue')){signIn();return}
+ if(page==='Queue'||page==='Awaiting acceptance'||page==='All CARs')queue();
+ if(page==='Report a defect')report();
+ if(page==='Departments')admin();
+ if(page==='Setup & Share')setupShare();
+ if(page==='Users')users();
+ if(page==='Test Inbox')testInbox();
+ if(page==='KPI')kpi();
+ if(page==='Department')leadQueue();
+ if(page==='People')leadPeople();
+ if(user&&!officeView){
+   const item=document.createElement('button');
+   item.textContent=fullName(user)+' · Sign out';
+   item.onclick=()=>{sessionStorage.removeItem(sessionKey);if(!canAct&&!leadView){page='Queue';selected=null}notify('');render()};
+   el('nav').append(item);
+ }
+}
+function report(){
+ el('app').innerHTML='<h1>Report a defect</h1><p class="muted">Record where the defect was found and choose the department that can respond.</p><section><form id="report"><div class="grid">'+field('project','Project')+field('panel','Panel number')+field('area','Area where found')+'<label>Notify department<select name="dept" required><option value="">Select a department</option>'+options()+'</select></label></div><label>Defect description<textarea name="defect" required></textarea></label><button>Submit defect</button></form></section>';
+ form('report',async f=>{const user=signedIn();if(!user){signIn();return}if(!hasRole(user,'Operator')&&!hasRole(user,'Admin')){notify('This profile needs Operator permission to report defects.');return}const d=department(Number(f.dept));if(!d||d.retired){notify('Choose an active department.');return}const created=now();const i={id:state.next++,project:f.project, panel:f.panel,area:f.area,defect:f.defect,reporter:fullName(user),reporterId:user.id,reporterDept:user.dept,dept:d.id,created,due:created+d.minutes*minute};state.issues.unshift(i);notifyDepartment(i,'New defect reported');if(!await save())return;selected=i.id;page='Queue';filter='all';render();notify('CAR-'+i.id+' submitted to '+d.name+'.')});
+}
+const stageFilters=['All statuses','Overdue','Awaiting acknowledgment','Acknowledged','Awaiting acceptance','Follow-up requested','Closed'];
+let statusFilter='All statuses';
+let projectFilter='';
+let queueSearch='';
+const projectKey=name=>name.trim().toLowerCase();
+let lastQueueUpdate=0;
+let queueStale=false;
+async function refreshFloorQueue(){
+ if(canAct||page!=='Queue'||saving)return;
+ try{
+   await loadShared();
+   queueStale=false;
+   lastQueueUpdate=Date.now();
+ }catch{queueStale=true}
+ const scroll=el('app').querySelector('.scroll');
+ const left=scroll?.scrollLeft||0;
+ const top=window.scrollY;
+ const focused=document.activeElement?.id;
+ if(focused==='queue-search'||page!=='Queue'||saving)return;
+ queue();
+ el('app').querySelector('.scroll').scrollLeft=left;
+ if(focused==='refresh-queue'||focused==='filter'||focused==='status-filter'||focused==='project-filter')el(focused).focus({preventScroll:true});
+ window.scrollTo(0,top);
+}
+const day=24*60*minute;
+let officeDrill=null;
+let kpiFilters={project:'',department:'',from:'',to:''};
+function age(ms){
+ const hours=Math.floor(Math.max(0,ms)/3600000);
+ return hours>=24?Math.floor(hours/24)+'d '+hours%24+'h':hours?hours+'h':Math.floor(Math.max(0,ms)/minute)+'m';
+}
+function stageStarted(i){
+ if(i.submitted)return i.submitted;
+ const last=(i.events??[]).at(-1);
+ if(last?.label==='Reassigned'||last?.label==='Returned for follow-up')return last.time;
+ return i.ack??i.created;
+}
+function kpi(){
+ const f=kpiFilters;
+ const from=f.from?new Date(f.from+'T00:00:00').getTime():-Infinity;
+ const to=f.to?new Date(f.to+'T00:00:00'):null;
+ if(to)to.setDate(to.getDate()+1);
+ const inWindow=t=>t>=from&&(!to||t<to.getTime());
+ const scoped=i=>(!f.project||projectKey(i.project??'')===f.project)&&(!f.department||i.dept===Number(f.department));
+ const rows=state.issues.filter(scoped);
+ const open=i=>!i.closed&&inWindow(i.created);
+ const aged=i=>open(i)&&now()-i.created>=7*day;
+ const waiting=rows.filter(i=>open(i)&&!i.ack).sort((a,b)=>a.created-b.created)[0];
+ const cards=[
+   {title:'Open 7+ days',value:rows.filter(aged).length,matches:aged},
+   {title:'Oldest unacknowledged CAR',value:waiting?age(now()-waiting.created):'None',detail:waiting?'CAR-'+waiting.id+' · '+waiting.panel+' · '+department(waiting.dept).name:'',matches:waiting?i=>i.id===waiting.id:null},
+   {title:'Raised',value:rows.filter(i=>inWindow(i.created)).length,matches:i=>inWindow(i.created)},
+   {title:'Closed',value:rows.filter(i=>i.closed&&inWindow(i.closed)).length,matches:i=>Boolean(i.closed)&&inWindow(i.closed)}
+ ];
+ const projects=[...new Map(state.issues.filter(i=>i.project?.trim()).map(i=>[projectKey(i.project),i.project.trim()]))].sort((a,b)=>a[1].localeCompare(b[1]));
+ el('app').innerHTML='<h1>Office KPI</h1><p class="muted">Date filters use the date raised for open work and the date closed for closeouts.</p><form id="kpi-filters"><div class="grid"><label>Project<select name="project"><option value="">All projects</option>'+projects.map(([key,label])=>'<option value="'+esc(key)+'" '+(key===f.project?'selected':'')+'>'+esc(label)+'</option>').join('')+'</select></label><label>Department<select name="department"><option value="">All departments</option>'+options(Number(f.department),true)+'</select></label><label>From<input type="date" name="from" value="'+esc(f.from)+'"></label><label>Through<input type="date" name="to" value="'+esc(f.to)+'"></label></div><button>Apply filters</button></form><div class="cards">'+cards.map((c,n)=>'<section class="card"><strong>'+esc(c.title)+'</strong><b>'+esc(c.value)+'</b>'+(c.detail?'<p>'+esc(c.detail)+'</p>':'')+(c.matches?'<button class="subtle" data-kpi="'+n+'">'+(n===1?'Open CAR':'View CARs')+'</button>':'')+'</section>').join('')+'</div><section><h2>Open work by stage</h2><table><thead><tr><th>Stage</th><th>Open</th><th>Overdue</th></tr></thead><tbody>'+['Acknowledgment','Resolution','Acceptance'].map(stage=>{
+   const slice=rows.filter(i=>open(i)&&deadline(i)?.stage===stage);
+   return '<tr><td>'+stage+'</td><td>'+slice.length+'</td><td>'+slice.filter(overdue).length+'</td></tr>';
+ }).join('')+'</tbody></table></section>';
+ form('kpi-filters',values=>{if(values.from&&values.to&&values.from>values.to){notify('The end date must be on or after the start date.');return}kpiFilters=values;notify('');kpi()});
+ for(const button of el('app').querySelectorAll('[data-kpi]'))button.onclick=()=>{
+   const card=cards[Number(button.dataset.kpi)];
+   officeDrill={title:card.title,matches:i=>scoped(i)&&card.matches(i)};
+   queueSearch='';filter='all';projectFilter='';statusFilter='All statuses';page='Queue';render();
+ };
+}
+const leadScope=user=>user?.leadDepartments?.length?user.leadDepartments:[user?.dept];
+const leadMayAssign=(i,user)=>hasRole(user,'Department Lead')&&leadScope(user).includes(i.dept)&&!i.closed&&!i.submitted;
+const eligibleResponders=i=>state.users.filter(u=>u.active&&u.dept===i.dept&&hasRole(u,'Responder')&&u.id!==i.ownerId);
+let leadFilter='Open';
+let leadDepartment='';
+const leadGroups={
+ 'Open':i=>!i.closed,
+ 'Unassigned':i=>!i.closed&&!i.owner,
+ 'Overdue':overdue,
+ 'Awaiting acceptance':i=>!i.closed&&Boolean(i.submitted),
+ 'Closed':i=>Boolean(i.closed)
+};
+function leadQueue(){
+ const user=signedIn();
+ const scope=leadScope(user);
+ const all=state.issues.filter(i=>scope.includes(i.dept)&&(!leadDepartment||i.dept===Number(leadDepartment)));
+ const visible=all.filter(leadGroups[leadFilter]);
+ const groups=Object.keys(leadGroups);
+ el('app').innerHTML='<h1>Manager / Supervisor queue</h1><div class="cards">'+groups.map((label,n)=>'<button class="card subtle" data-lead-filter="'+n+'" aria-pressed="'+(label===leadFilter)+'"><b>'+all.filter(leadGroups[label]).length+'</b>'+label+'</button>').join('')+'</div><section><div class="toolbar"><label>Department<select id="lead-department"><option value="">All assigned departments</option>'+state.departments.filter(d=>scope.includes(d.id)).map(d=>'<option value="'+d.id+'" '+(Number(leadDepartment)===d.id?'selected':'')+'>'+esc(d.name)+'</option>').join('')+'</select></label><button id="lead-export" '+(!visible.length?'disabled':'')+'>Export filtered CSV</button></div><div class="scroll"><table><thead><tr><th>CAR / panel</th><th>Department / owner</th><th>Status</th><th>Actions</th></tr></thead><tbody>'+visible.map(i=>{
+   const responders=leadMayAssign(i,user)?eligibleResponders(i):[];
+   return '<tr><td><strong>CAR-'+i.id+'</strong> · '+esc(i.project)+'<small>'+esc(i.panel)+' · '+esc(i.defect)+'</small>'+timeline(i)+'</td><td>'+esc(department(i.dept).name)+'<small>'+esc(i.owner||'Unassigned')+'</small></td><td><span class="tag '+stageClass(i)+'">'+status(i)+'</span><small>'+(i.closed?'Closed '+stamp(i.closed):'Open '+age(now()-i.created)+' · In stage '+age(now()-stageStarted(i)))+'</small></td><td>'+(responders.length?'<details><summary>'+(i.owner?'Reassign owner':'Assign responder')+'</summary><form id="lead-assign-'+i.id+'"><label>Responder<select name="user" required><option value="">Choose responder</option>'+responders.map(u=>'<option value="'+u.id+'">'+esc(fullName(u))+'</option>').join('')+'</select></label><label>Reason<textarea name="reason" required></textarea></label><button>Save assignment</button></form></details>':'')+(!i.closed&&allowed(i,user)?action(i):'')+'</td></tr>';
+ }).join('')+'</tbody></table></div>'+(!visible.length?'<p>No CARs in this view.</p>':'')+'</section>';
+ for(const button of el('app').querySelectorAll('[data-lead-filter]'))button.onclick=()=>{leadFilter=groups[Number(button.dataset.leadFilter)];leadQueue()};
+ el('lead-department').onchange=e=>{leadDepartment=e.target.value;leadQueue()};
+ el('lead-export').onclick=()=>csv(visible,'panel-car-department.csv');
+ for(const i of visible.filter(i=>!i.closed&&allowed(i,user)))bindCarAction(i);
+ for(const i of visible.filter(i=>leadMayAssign(i,user)&&eligibleResponders(i).length))form('lead-assign-'+i.id,async fields=>{
+   const actor=signedIn(), item=state.issues.find(r=>r.id===i.id);
+   if(!item||!leadMayAssign(item,actor))return;
+   const target=eligibleResponders(item).find(u=>u.id===Number(fields.user)),reason=fields.reason.trim();
+   if(!target||!reason){notify('Choose an eligible responder and enter a reason.');return}
+   const previous=item.owner||'Unassigned';
+   item.owner=fullName(target);item.ownerId=target.id;
+   record(item,'Ownership assigned',fullName(actor),previous+' to '+item.owner+' · '+reason);
+   mail(item,target.email||department(item.dept).email,'CAR assignment',reason);
+   if(await save()){render();notify('CAR-'+item.id+' assigned to '+item.owner+'.')}
+ });
+}
+const teamRoles=['Operator','Responder','Reviewer'];
+function mayManageTeamMember(actor,member){
+ return hasRole(actor,'Department Lead')&&leadScope(actor).includes(member.dept)&&
+   !hasRole(member,'Admin')&&!hasRole(member,'Department Lead');
+}
+function leadPeople(adding=false){
+ const lead=signedIn();
+ if(!hasRole(lead,'Department Lead')){signIn();return}
+ const coverage=state.departments.filter(d=>!d.retired&&leadScope(lead).includes(d.id));
+ const members=state.users.filter(u=>leadScope(lead).includes(u.dept));
+ el('app').innerHTML='<h1>Department people</h1><p>Onboard and manage employees in your assigned departments.</p><button id="team-add" '+(!coverage.length?'disabled':'')+'>Add employee</button>'+
+ (adding?'<section><form id="team-user"><div class="grid">'+field('sso','SSO')+field('first','First name')+field('last','Last name')+field('email','Work email (optional)','','email','',false)+'<label>Department<select name="dept">'+coverage.map(d=>'<option value="'+d.id+'">'+esc(d.name)+'</option>').join('')+'</select></label><fieldset><legend>Permissions</legend>'+teamRoles.map(role=>'<label><input style="width:auto" type="checkbox" name="role-'+role+'" '+(role==='Operator'?'checked':'')+'> '+role+'</label>').join('')+'</fieldset></div><button>Save employee</button> <button type="button" id="team-cancel" class="subtle">Cancel</button></form><p id="team-form-message" role="status"></p></section>':'')+
+ '<section class="scroll"><table><thead><tr><th>Name</th><th>Department</th><th>Permissions</th><th>Status</th><th>Action</th></tr></thead><tbody>'+members.map(u=>'<tr><td>'+esc(fullName(u))+'</td><td>'+esc(department(u.dept).name)+'</td><td>'+esc(userRoles(u).map(roleLabel).join(', '))+'</td><td>'+(u.active?'Active':'Inactive')+'</td><td>'+(mayManageTeamMember(lead,u)?'<button class="subtle" data-team-user="'+u.id+'">'+(u.active?'Deactivate':'Reactivate')+'</button><div id="team-message-'+u.id+'" role="status"></div>':'')+'</td></tr>').join('')+'</tbody></table></section>';
+ el('team-add').onclick=()=>leadPeople(true);
+ if(adding){
+   el('team-cancel').onclick=()=>leadPeople();
+   form('team-user',async f=>{
+     const actor=signedIn(), dept=department(Number(f.dept));
+     const message=el('team-form-message');
+     if(!hasRole(actor,'Department Lead')||!dept||dept.retired||!leadScope(actor).includes(dept.id))return;
+     const sso=f.sso.trim(), first=f.first.trim(), last=f.last.trim(), email=f.email.trim().toLowerCase();
+     const roles=teamRoles.filter(role=>f['role-'+role]);
+     if(!sso||!first||!last||!roles.length){message.textContent='Enter the SSO and both names, and choose at least one permission.';return}
+     if(state.users.some(u=>u.sso===sso||(email&&u.email===email))){message.textContent='This SSO or email already exists. Ask Plant Admin to move the existing profile if needed.';return}
+     upsertUser(undefined,{sso,first,last,email,dept:dept.id,roles});
+     if(await save()){leadPeople();notify('Employee added to '+dept.name+'.')}
+   });
+ }
+ for(const button of el('app').querySelectorAll('[data-team-user]'))button.onclick=()=>{
+   const id=Number(button.dataset.teamUser);
+   const member=state.users.find(u=>u.id===id);
+   if(saving||!member||!mayManageTeamMember(signedIn(),member))return;
+   const message=el('team-message-'+id);
+   const apply=async ()=>{
+     const current=state.users.find(u=>u.id===id);
+     if(saving||!current||!mayManageTeamMember(signedIn(),current))return;
+     const open=state.issues.filter(i=>!i.closed&&i.ownerId===id);
+     if(current.active&&open.length){message.textContent='Reassign open CARs first: '+open.map(i=>'CAR-'+i.id).join(', ');return}
+     if(!current.active&&department(current.dept).retired){message.textContent='Ask Plant Admin to move this employee to an active department.';return}
+     current.active=!current.active;
+     if(await save()){leadPeople();el('team-message-'+id).textContent=current.active?'Employee reactivated.':'Employee deactivated.'}
+   };
+   if(!member.active){apply();return}
+   message.innerHTML='<p>Deactivate '+esc(fullName(member))+'? Their CAR history will be kept.</p><button id="team-confirm-'+id+'">Confirm</button> <button class="subtle" id="team-cancel-'+id+'">Cancel</button>';
+   el('team-confirm-'+id).onclick=apply;
+   el('team-cancel-'+id).onclick=()=>{message.textContent='';button.focus()};
+ };
+}
+function queue(){
+ if(!lastQueueUpdate)lastQueueUpdate=Date.now();
+ const floorReview=!canAct&&page==='Awaiting acceptance';
+ const actions=canAct||floorReview;
+ const all=state.issues;
+ const projects=new Map(all.filter(i=>i.project?.trim()).map(i=>[projectKey(i.project),i.project.trim()]));
+ const projectOptions=[...projects].sort((a,b)=>a[1].localeCompare(b[1])).map(([key,name])=>'<option value="'+esc(key)+'" '+(key===projectFilter?'selected':'')+'>'+esc(name)+'</option>').join('');
+ const listView=!floorReview&&!(responderView&&selected);
+ const query=queueSearch.trim().toLowerCase();
+ const visible=all.filter(i=>(!officeView||!officeDrill||officeDrill.matches(i))&&(!floorReview||(!i.closed&&i.submitted&&allowed(i,signedIn())&&(!selected||i.id===selected)))&&(!responderView||!selected||i.id===selected)&&(!responderView||selected||page==='All CARs'||!i.closed)&&(floorReview&&selected||filter==='all'||i.dept===Number(filter))
+   &&(!listView||!query||['CAR-'+i.id,i.panel].some(value=>String(value??'').toLowerCase().includes(query)))
+   &&(floorReview||responderView&&selected||!projectFilter||projectKey(i.project??'')===projectFilter)
+   &&(floorReview||responderView&&selected||statusFilter==='All statuses'||(statusFilter==='Overdue'?overdue(i):status(i)===statusFilter||statusFilter==='Awaiting acknowledgment'&&!i.ack&&!i.closed)))
+   .sort((a,b)=>Number(Boolean(a.closed))-Number(Boolean(b.closed)));
+ const cards=[['Awaiting acknowledgment',all.filter(i=>!i.ack&&!overdue(i)).length],['Overdue',all.filter(overdue).length],['In progress',all.filter(i=>i.ack&&!i.closed).length],['Closed',all.filter(i=>i.closed).length]];
+ el('app').innerHTML='<h1>'+(responderView?(selected?'CAR-'+selected:page==='Queue'?'Responder queue':page):floorReview?(selected?'Review CAR-'+selected:'Awaiting acceptance'):'Defect queue')+'</h1>'+(responderView?'<p class="muted">Preview sign-in uses fictional accounts.</p>':'')+(responderView&&selected?'<p><a href="?view=responder&amp;queue=all">All CARs</a></p>':'')+(officeView&&officeDrill?'<p><strong>'+esc(officeDrill.title)+'</strong> · <button class="subtle" id="back-kpi">Back to KPI</button></p>':'')+'<p class="muted">See who owns each defect and how long it waited for acknowledgment.</p><div class="cards">'+cards.map(([label,n])=>'<div class="card '+(label==='Overdue'?'alert':'')+'"><b>'+n+'</b>'+label+'</div>').join('')+'</div>'+(!actions?'<div class="toolbar"><button class="subtle" id="refresh-queue">Refresh</button><small role="status">'+(queueStale?'Could not refresh · Showing last update at ':'Last updated at ')+new Date(lastQueueUpdate).toLocaleTimeString()+'</small></div>':'')+'<section>'+(listView?'<form id="search-queue" class="toolbar"><label>Find CAR<input id="queue-search" name="query" type="search" placeholder="CAR or panel number" value="'+esc(queueSearch)+'"></label><button>Search</button>'+(queueSearch?' <button type="button" class="subtle" id="clear-search">Clear search</button>':'')+'</form>':'')+'<div class="grid"><label'+(floorReview||responderView&&selected?' hidden':'')+'>Project<select id="project-filter"><option value="">All projects</option>'+projectOptions+'</select></label><label>Department<select id="filter"><option value="all">All departments</option>'+options(Number(filter),true)+'</select></label><label'+(floorReview||responderView&&selected?' hidden':'')+'>Status<select id="status-filter">'+stageFilters.map(label=>'<option '+(label===statusFilter?'selected':'')+'>'+label+'</option>').join('')+'</select></label></div>'+(adminView?'<div class="toolbar"><button id="export-filtered" '+(visible.length?'':'disabled')+'>Export filtered CSV</button><small>'+visible.length+' of '+all.length+' CARs</small></div>':'')+'<div class="scroll"><table><thead><tr><th>Defect</th><th>Department / owner</th><th>Status / response</th>'+(actions||!canAct?'<th>Action</th>':'')+'</tr></thead><tbody>'+visible.map(i=>'<tr id="car-'+i.id+'" class="'+(selected===i.id?'selected':'')+'"><td><strong>CAR-'+i.id+'</strong> · '+esc(i.defect)+'<small>'+esc(i.project)+' · '+esc(i.panel)+' · '+esc(i.area)+'</small>'+(i.reporter?'<small>Raised by '+esc(i.reporter)+'</small>':'')+'</td><td>'+esc(department(i.dept).name)+'<small>'+esc(i.owner||'Unassigned')+'</small></td><td><span class="tag '+stageClass(i)+'">'+status(i)+'</span><small>'+Math.max(0,Math.floor(((i.ack||now())-i.created)/minute))+' min '+(i.ack?'to acknowledge':'waiting')+'</small>'+(deadline(i)?'<small>'+deadline(i).stage+(overdue(i)?' overdue · ':' due · ')+stamp(deadline(i).due)+'</small>':'')+(officeView&&!i.closed?'<small>Open '+age(now()-i.created)+' · In stage '+age(now()-stageStarted(i))+'</small>':'')+timeline(i)+'</td>'+(actions?'<td>'+action(i)+(adminView?reassignControl(i):'')+'</td>':'<td>'+(!officeView&&!i.closed&&i.submitted&&(!signedIn()||allowed(i,signedIn()))?'<button class="subtle" data-review="'+i.id+'">Review resolution</button>':'')+'</td>')+'</tr>').join('')+'</tbody></table>'+(!visible.length?(floorReview?'<p>No resolutions waiting for your review.</p>':'<p>No CARs match these filters.</p>'):'')+'</div></section>';
+ if(officeView&&officeDrill)el('back-kpi').onclick=()=>{page='KPI';officeDrill=null;render()};
+ if(!actions){
+   el('refresh-queue').onclick=refreshFloorQueue;
+   for(const button of el('app').querySelectorAll('[data-review]'))button.onclick=()=>{
+     selected=Number(button.dataset.review);page='Awaiting acceptance';notify('');render();
+   };
+ }
+ if(listView){
+   form('search-queue',f=>{queueSearch=f.query.trim();queue();el('queue-search').focus()});
+   if(queueSearch)el('clear-search').onclick=()=>{queueSearch='';queue();el('queue-search').focus()};
+ }
+ if(adminView)el('export-filtered').onclick=()=>csv(visible,'panel-car-filtered.csv');
+ el('filter').onchange=e=>{filter=e.target.value;queue();el('filter').focus()};
+ el('project-filter').onchange=e=>{projectFilter=e.target.value;queue();el('project-filter').focus()};
+ el('status-filter').onchange=e=>{statusFilter=e.target.value;queue();el('status-filter').focus()};
+ if(adminView)for(const i of visible.filter(canReassign))form('reassign'+i.id,async f=>{
+   if(!hasRole(signedIn(),'Admin')||!canReassign(i))return;
+   const target=department(Number(f.department)),reason=f.reason.trim();
+   if(!target||target.retired||target.id===i.dept||!reason){notify('Choose a different department and enter a reason.');return}
+   const previous=department(i.dept).name;
+   if(i.ack)record(i,'Previous ownership',i.owner||'Unassigned','Acknowledged '+stamp(i.ack));
+   i.dept=target.id;
+   i.owner=null;i.ownerId=null;i.ack=null;i.escalated=null;
+   i.followUp=null;i.resolution=null;i.resolutionDue=null;i.resolutionEscalated=null;
+   i.due=now()+target.minutes*minute;
+   record(i,'Reassigned',fullName(signedIn()),previous+' to '+target.name+' · '+reason);
+   notifyDepartment(i,'CAR reassigned',reason);
+   if(!await save())return;render();notify('CAR-'+i.id+' reassigned to '+target.name+'.');
+ });
+ for(const i of visible.filter(i=>actions&&!i.closed&&allowed(i,signedIn())))bindCarAction(i,floorReview);
+}
+function bindCarAction(i,floorReview=false){
+ form('action'+i.id,async f=>{
+   const user=signedIn();
+   if((leadView&&!leadScope(user).includes(i.dept))||!allowed(i,user)){notify('This action is unavailable for this profile.');return}
+   const actor=user?fullName(user):'Preview Admin';
+   const value=(f.value??actor).trim();
+   if(!value)return;
+   const reviewing=Boolean(i.submitted);
+   if(!i.ack){i.owner=actor;i.ownerId=user?.id;i.ack=now();startResolution(i)}
+   else if(!i.submitted){i.resolution=value;i.submitted=now();i.acceptanceDue=i.submitted+acceptanceTarget(reportingDepartment(i))*minute;i.acceptanceEscalated=null;record(i,'Resolution submitted',i.owner,value);notifyReview(i);if(responderView){selected=null;filter='all';history.replaceState(null,'','?view=responder')}}
+   else if(f.decision==='return'){
+     const notes=f.notes.trim();
+     if(!notes){notify('Enter a reason for the follow-up.');return}
+     i.followUp=notes;i.submitted=null;startResolution(i);record(i,'Returned for follow-up',value,notes);notifyFollowUp(i,notes);
+   }else{i.closed=now();record(i,'Accepted and closed',value)}
+   if(floorReview){selected=null;page='Queue'}
+   if(!await save())return;
+   if(responderView&&reviewing){selected=null;page='Queue';history.replaceState(null,'','?view=responder')}
+   render();notify('CAR-'+i.id+' · '+status(i));
+ });
+}
+function record(i,label,actor,detail=''){
+ (i.events??=[]).push({label,actor,detail,time:now()});
+}
+function timeline(i){
+ const steps=[['Reported',i.created],['Acknowledged',i.ack],['Closed',i.closed]].filter(([,time])=>time);
+ for(const event of i.events??[])steps.push([event.label+' · '+event.actor+(event.detail?' · '+event.detail:''),event.time]);
+ if(adminView)for(const m of state.mail.filter(m=>m.id===i.id)){
+   steps.push([m.subject+' · '+m.to+(m.detail?' · '+m.detail:'')+' · Email delivery disabled',m.time]);
+ }
+ steps.sort((a,b)=>a[1]-b[1]);
+ return '<details class="timeline" '+(adminView&&selected===i.id?'open':'')+'><summary>History</summary>'+steps.map(([label,time])=>'<small>'+esc(label)+' · '+stamp(time)+'</small>').join('')+'</details>'
+}
+const canReassign=i=>!i.closed&&!i.submitted&&state.departments.some(d=>!d.retired&&d.id!==i.dept);
+function reassignControl(i){
+ if(!canReassign(i))return '';
+ return '<details><summary>Reassign CAR</summary><form id="reassign'+i.id+'"><label>New department<select required name="department"><option value="">Choose department</option>'+state.departments.filter(d=>!d.retired&&d.id!==i.dept).map(d=>'<option value="'+d.id+'">'+esc(d.name)+'</option>').join('')+'</select></label><label>Reason<textarea required name="reason"></textarea></label><button>Reassign CAR</button></form></details>';
+}
+function action(i){
+ const link='<a href="?view=responder&amp;car='+i.id+'">Open CAR-'+i.id+'</a>';
+ if(i.closed)return link+'<p>'+esc(i.resolution)+'</p>';
+ const resolution=i.resolution?'<p><strong>Resolution</strong><br>'+esc(i.resolution)+'</p>':'';
+ const followUp=i.followUp&&!i.submitted?'<p><strong>Follow-up requested</strong><br>'+esc(i.followUp)+'</p>':'';
+ if(!allowed(i,signedIn()))return link+resolution+followUp;
+ const label=!i.ack?'Acknowledge &amp; take ownership':i.submitted?'Review resolution':'Submit resolution';
+ const input=i.submitted?'<label>Decision<select name="decision"><option value="accept">Accept &amp; close</option><option value="return">Return for follow-up</option></select></label><label>Follow-up reason<textarea name="notes"></textarea></label>':i.ack?'<label>Resolution<textarea name="value" required></textarea></label>':'';
+ return (!responderView&&!adminView||responderView&&selected?'':link)+resolution+followUp+'<details '+(selected&&i.id===selected?'open':'')+'><summary>'+label+'</summary><form id="action'+i.id+'">'+input+'<button>'+ (i.submitted?'Save decision':label)+'</button></form></details>';
+}
+async function testInbox(){
+ el('app').innerHTML='<h1>Test Inbox</h1><p>This inbox shows simulated notifications. Nothing is sent to the listed addresses.</p><button id="refresh-inbox">Refresh inbox</button><div id="inbox-results" aria-live="polite"><p>Loading messages…</p></div>';
+ el('refresh-inbox').onclick=testInbox;
+ const results=el('inbox-results');
+ try{
+   const messages=state.mail.slice(0,200).map(m=>({car:m.id,to:m.to,subject:'CAR-'+m.id+' | '+m.subject,received:m.time,body:m.detail||m.subject}));
+   results.innerHTML=messages.length?'<section>'+messages.map(m=>'<details class="inbox-row"><summary><span class="inbox-summary"><span>'+esc(m.subject)+'</span><small>To '+esc(m.to)+'</small><small>'+stamp(m.received)+'</small></span></summary><div class="inbox-body"><p>'+esc(m.body)+'</p><a href="?view=responder&amp;car='+Number(m.car)+'" target="_blank" rel="noopener">Open CAR-'+Number(m.car)+'</a></div></details>').join('')+'</section>':'<p>No messages yet. Raise a test CAR to capture the first email.</p>';
+ }catch{results.textContent='Could not load the test inbox. Try Refresh inbox.'}
+}
+function setupAddress(input){
+ const url=new URL(input.trim());
+ if(!['http:','https:'].includes(url.protocol)||url.username||url.password||url.search||url.hash)throw Error('Enter the playground address, including http:// or https://, without a query or fragment.');
+ return url.origin+url.pathname.replace(/\/?$/, '/');
+}
+const logoPattern=/^data:image\/(?:png|jpeg|webp);base64,[a-z0-9+/]+=*$/i;
+function updateBrand(){
+ const image=el('company-logo');
+ const data=state.setup?.logo??'';
+ if(logoPattern.test(data)){image.src=data;image.hidden=false}
+ else{image.removeAttribute('src');image.hidden=true}
+}
+function readLogo(file){
+ return new Promise((resolve,reject)=>{
+   const reader=new FileReader();
+   reader.onerror=()=>reject(Error('Could not read the image.'));
+   reader.onload=()=>{
+     if(!logoPattern.test(reader.result)){reject(Error('Choose a PNG, JPEG, or WebP image.'));return}
+     const image=new Image();
+     image.onload=()=>resolve(reader.result);
+     image.onerror=()=>reject(Error('Could not open that image.'));
+     image.src=reader.result;
+   };
+   reader.readAsDataURL(file);
+ });
+}
+function setupShare(){
+ const settings=state.setup??{};
+ const address=settings.address??playgroundBaseUrl;
+ const local=address&&['localhost','127.0.0.1','[::1]'].includes(new URL(address).hostname);
+ const links=[['Floor Queue','', 'Bookmark on shared floor workstations.'],['Office KPI','?view=office','Share with program managers and office staff.'],['Responder Queue','?view=responder','Share with department responders.'],['Manager / Supervisor','?view=department','Share with department managers and supervisors.'],['Admin','?view=admin','Share with staff who manage settings and users.']];
+ const checklist=[[Boolean(address),'Confirm the playground address'],[state.departments.some(d=>!d.retired),'Add departments'],[state.users.some(u=>u.active&&hasRole(u,'Operator'))&&state.users.some(u=>u.active&&hasRole(u,'Responder')),'Set up operators and responders'],[Boolean(settings.tested),'Run a test CAR from report to close']];
+ el('app').innerHTML='<h1>Setup &amp; Share</h1><div class="setup-columns"><section><h2>Setup checklist</h2><ul>'+checklist.map(([done,label])=>'<li>'+label+' · <strong>'+(done?'Done':'To do')+'</strong></li>').join('')+'</ul><label><input type="checkbox" id="pilot-tested" style="width:auto" '+(settings.tested?'checked':'')+'> Test CAR completed</label><p class="muted">Verify that floor and office links open from another workstation before sharing.</p></section><section><h2>Playground address</h2><form id="setup-address">'+field('address','Playground address',address,'url','placeholder="https://onetmediagroup.ca/panel-car-playground/"')+'<button>Save address</button></form><p id="setup-message" role="status">'+(local?'This address works on this computer only. Use the company server address for other workstations.':'')+'</p></section><section><h2>Company logo</h2><p>Optional · PNG, JPEG, or WebP · Up to 256 KB</p><form id="logo-form"><label>Logo file<input id="logo-file" type="file" accept="image/png,image/jpeg,image/webp" required></label><button>Save logo</button>'+(settings.logo?' <button type="button" class="subtle" id="remove-logo">Remove logo</button>':'')+'</form><p id="logo-message" role="status"></p></section></div>'+(address?'<h2>Share links</h2><div class="setup-links">'+links.map(([title,path,note],index)=>{const url=esc(address+path);return '<section><h2>'+title+'</h2><p>'+note+'</p><label>Link<input id="share-url-'+index+'" readonly value="'+url+'"></label><div class="toolbar"><button class="subtle" data-copy-link="'+index+'">Copy link</button><a href="'+url+'" target="_blank" rel="noopener">Open view</a></div><p id="share-message-'+index+'" role="status"></p></section>'}).join('')+'</div>':'<p>Save a server address to generate the links.</p>');
+ form('logo-form',async ()=>{
+   const file=el('logo-file').files[0], message=el('logo-message');
+   if(!file||file.size>256*1024){message.textContent='Choose an image no larger than 256 KB.';return}
+   let logo;
+   try{logo=await readLogo(file)}catch(error){message.textContent=error.message;return}
+   if(saving||!hasRole(signedIn(),'Admin')||page!=='Setup & Share')return;
+   state.setup={...state.setup,logo};
+   if(await save()){updateBrand();setupShare();el('logo-message').textContent='Logo saved.'}
+ });
+ if(settings.logo)el('remove-logo').onclick=async ()=>{
+   if(saving||!hasRole(signedIn(),'Admin'))return;
+   state.setup={...state.setup,logo:''};
+   if(await save()){updateBrand();setupShare();el('logo-message').textContent='Logo removed.'}
+ };
+ form('setup-address',async f=>{
+   let next;
+   try{next=setupAddress(f.address)}catch(error){el('setup-message').textContent=error.message;return}
+   state.setup={...state.setup,address:next};
+   if(await save()){setupShare();notify('Server address saved.')}
+ });
+ el('pilot-tested').onchange=async e=>{
+   if(saving){e.target.checked=Boolean(settings.tested);return}
+   state.setup={...state.setup,tested:e.target.checked};
+   if(await save())setupShare();
+ };
+ for(const button of el('app').querySelectorAll('[data-copy-link]'))button.onclick=async ()=>{
+   const index=button.dataset.copyLink;
+   const input=el('share-url-'+index), message=el('share-message-'+index);
+   try{await navigator.clipboard.writeText(input.value);message.textContent='Link copied.'}
+   catch{input.focus();input.select();message.textContent='Link selected. Press Ctrl+C or Command+C to copy.'}
+ };
+}
+function admin(editing=null){
+ el('app').innerHTML='<h1>Departments</h1><p class="muted">Manage department routing and export all defect records.</p><section><h2>Reporting and escalation</h2><p>Response targets use elapsed minutes. Targets apply when a CAR enters each stage. Resolution uses the owning department. Acceptance uses the reporting department. This pilot shares fictional records through the local server. This preview keeps fictional records in this browser. Test Inbox shows simulated notifications.</p><button id="csv">Export CSV</button></section>'+[...state.departments,{id:0,name:'',email:'',lead:'',minutes:60}].map(d=>{
+ const title=esc((d.name||'New department')+(d.retired?' · Retired':''));
+ if(editing!==d.id)return '<section><h2>'+title+'</h2>'+(d.id?'<div class="grid"><p><strong>Shared inbox</strong><br>'+esc(d.email)+'</p><p><strong>Escalation email</strong><br>'+esc(d.lead)+'</p><p><strong>Minutes to acknowledge</strong><br>'+d.minutes+'</p><p><strong>Minutes to resolve</strong><br>'+resolutionTarget(d)+'</p><p><strong>Minutes to accept</strong><br>'+acceptanceTarget(d)+'</p></div>':'')+'<button class="subtle" data-edit="'+d.id+'">'+(d.id?'Edit':'Add department')+'</button>'+(d.id?' <button class="subtle" data-retire="'+d.id+'">'+(d.retired?'Reactivate':'Retire department')+'</button><div id="department-message-'+d.id+'" role="status"></div>':'')+'</section>';
+ return '<section><form id="dept'+d.id+'"><h2>'+title+'</h2><div class="grid">'+field('name','Department name',d.name)+field('email','Shared inbox',d.email,'email')+field('lead','Escalation email',d.lead,'email')+field('minutes','Minutes to acknowledge',d.minutes,'number','min="1" max="10080"')+field('resolutionMinutes','Minutes to resolve',resolutionTarget(d),'number','min="1" max="10080"')+field('acceptanceMinutes','Minutes to accept',acceptanceTarget(d),'number','min="1" max="10080"')+'</div><button>'+(d.id?'Save changes':'Add department')+'</button> <button class="subtle" type="button" id="cancel-department">Cancel</button></form></section>'
+ }).join('');
+ for(const button of el('app').querySelectorAll('[data-edit]'))button.onclick=()=>{notify('');admin(Number(button.dataset.edit));el('dept'+button.dataset.edit).elements.name.focus()};
+ for(const button of el('app').querySelectorAll('[data-retire]'))button.onclick=async ()=>{
+   if(!hasRole(signedIn(),'Admin'))return;
+   const d=department(Number(button.dataset.retire));
+   const message=el('department-message-'+d.id);
+   async function apply(){
+     if(saving)return;d.retired=!d.retired;if(!await save())return;admin();
+     el('department-message-'+d.id).textContent=d.retired?'Department retired.':'Department reactivated.';
+   }
+   if(d.retired){apply();return}
+   const open=state.issues.filter(i=>!i.closed&&(i.dept===d.id||i.reporterDept===d.id)).length;
+   const active=state.users.filter(user=>user.active&&user.dept===d.id).length;
+   const blockers=[];
+   if(open)blockers.push('Resolve or reassign '+open+' open CAR'+(open===1?'':'s')+' involving this department.');
+   if(active)blockers.push('Move or deactivate '+active+' active user'+(active===1?'':'s')+'.');
+   if(!state.departments.some(other=>other.id!==d.id&&!other.retired))blockers.push('Keep at least one active department.');
+   if(blockers.length){message.innerHTML='<ul>'+blockers.map(item=>'<li>'+item+'</li>').join('')+'</ul>';return}
+   message.innerHTML='<p>Are you sure you want to retire '+esc(d.name)+'? It will be removed from new CAR routing. Existing records will still show this department.</p><button id="confirm-retire-'+d.id+'">Confirm retirement</button> <button class="subtle" id="cancel-retire-'+d.id+'">Cancel</button>';
+   el('confirm-retire-'+d.id).onclick=async ()=>{
+     if(!hasRole(signedIn(),'Admin'))return;
+     if(state.issues.some(i=>!i.closed&&(i.dept===d.id||i.reporterDept===d.id))||state.users.some(u=>u.active&&u.dept===d.id)||!state.departments.some(other=>other.id!==d.id&&!other.retired)){button.onclick();return}
+     apply();
+   };
+   el('cancel-retire-'+d.id).onclick=()=>{message.textContent='';button.focus()};
+   el('cancel-retire-'+d.id).focus();
+ };
+ if(editing!==null){
+ const id=editing;
+ el('cancel-department').onclick=()=>admin();
+ form('dept'+id,async f=>{const name=f.name.trim();if(!name)return;if(state.departments.some(d=>d.id!==id&&d.name.toLowerCase()===name.toLowerCase())){notify('That department name already exists.');return}const values={name,email:f.email,lead:f.lead,minutes:Number(f.minutes),resolutionMinutes:Number(f.resolutionMinutes),acceptanceMinutes:Number(f.acceptanceMinutes)};if(id)Object.assign(department(id),values);else state.departments.push({id:Math.max(...state.departments.map(d=>d.id))+1,...values});if(!await save())return;admin();notify('Department saved.')});
+ }
+ el('csv').onclick=()=>csv();
+}
+const roles=['Operator','Responder','Reviewer','Department Lead','Admin'];
+const roleLabel=role=>role==='Department Lead'?'Manager / Supervisor':role;
+const userRoles=user=>user?.roles??(user?.role?[user.role]:[]);
+const hasRole=(user,role)=>userRoles(user).includes(role);
+function roleOptions(user){
+ const assigned=user?userRoles(user):['Operator'];
+ return roles.map(value=>'<label><input style="width:auto" type="checkbox" name="permission-'+value+'" '+(assigned.includes(value)?'checked':'')+'> '+roleLabel(value)+'</label>').join('');
+}
+function users(edit=null){
+ const u=state.users.find(user=>user.id===edit);
+ el('app').innerHTML='<h1>Users</h1><p class="muted">Manage user profiles for your departments. Company sign-in is pending.</p><div class="toolbar"><button id="add-user">Add user</button></div>'+
+ (edit!==null?'<section><h2>'+(u?'Edit user':'Add user')+'</h2><form id="user-form"><div class="grid">'+field('sso','SSO',u?.sso,'text','autocomplete="off"')+field('first','First name',u?.first)+field('last','Last name',u?.last)+field('email','Work email (optional)',u?.email,'email','',false)+'<label>Department<select name="dept">'+options(u?.dept)+'</select></label><fieldset><legend>Permissions</legend>'+roleOptions(u)+'</fieldset><fieldset><legend>Manager / Supervisor coverage</legend><small>Leave blank to use the profile department.</small>'+state.departments.filter(d=>!d.retired).map(d=>'<label><input style="width:auto" type="checkbox" name="lead-'+d.id+'" '+(u?.leadDepartments?.includes(d.id)?'checked':'')+'> '+esc(d.name)+'</label>').join('')+'</fieldset></div><button>Save user</button> <button type="button" class="subtle" id="cancel-user">Cancel</button></form></section>':'')+
+ '<section class="scroll"><table><thead><tr><th>Name</th><th>SSO</th><th>Work email</th><th>Department</th><th>Permissions</th><th>Status</th><th>Actions</th></tr></thead><tbody>'+state.users.map(user=>'<tr><td>'+esc(user.first+' '+user.last)+'</td><td>'+esc(user.sso||'Not set')+'</td><td>'+esc(user.email||'No email')+'</td><td>'+esc(department(user.dept)?.name)+'</td><td>'+esc(userRoles(user).map(roleLabel).join(', '))+'</td><td>'+(user.active?'Active':'Inactive')+'</td><td><button class="subtle" data-user="'+user.id+'">Edit</button> <button class="subtle" data-toggle="'+user.id+'">'+(user.active?'Deactivate':'Reactivate')+'</button></td></tr>').join('')+'</tbody></table></section><section><h2>Import CSV</h2><p>Required columns: sso, first_name, last_name, department, role. The email column is optional. SSO is the employee ID. Use test IDs in this preview. Separate multiple permissions in the role column with a pipe, for example Responder|Reviewer. A preview appears before changes are applied.</p><label>CSV file<input id="user-csv" type="file" accept=".csv,text/csv"></label><div id="import-preview"></div></section>';
+ el('add-user').onclick=()=>users(0);
+ for(const btn of el('app').querySelectorAll('[data-user]'))btn.onclick=()=>users(Number(btn.dataset.user));
+ for(const btn of el('app').querySelectorAll('[data-toggle]'))btn.onclick=async ()=>{
+   const user=state.users.find(user=>user.id===Number(btn.dataset.toggle));
+   if(user.id===signedIn()?.id){notify('You cannot deactivate your own profile.');return}
+   if(!user.active&&department(user.dept)?.retired){notify('Move this user to an active department before reactivating.');return}
+   if(saving)return;user.active=!user.active;if(!await save())return;users();notify(user.active?'User reactivated.':'User deactivated.');
+ };
+ if(edit!==null){
+   el('cancel-user').onclick=()=>users();
+   form('user-form',async f=>{
+     const values={sso:f.sso.trim(),first:f.first.trim(),last:f.last.trim(),email:f.email.trim().toLowerCase(),dept:Number(f.dept),roles:roles.filter(role=>f['permission-'+role]),leadDepartments:state.departments.filter(d=>!d.retired&&f['lead-'+d.id]).map(d=>d.id)};
+     if(department(values.dept)?.retired){notify('Choose an active department.');return}
+     if(!values.roles.length){notify('Choose at least one permission.');return}
+     if(edit===signedIn()?.id&&!values.roles.includes('Admin')){notify('Keep Admin permission on your own profile.');return}
+     if(!values.sso||state.users.some(user=>user.id!==edit&&user.sso===values.sso)){notify('Enter a unique SSO.');return}
+     if(!values.first||!values.last){notify('Enter both names.');return}
+     if(values.email&&state.users.some(user=>user.id!==edit&&user.email===values.email)){notify('That work email is already in use.');return}
+     upsertUser(u,values);if(!await save())return;users();notify('User saved.');
+   });
+ }
+ el('user-csv').onchange=async e=>{
+   const file=e.currentTarget.files[0],preview=el('import-preview');
+   if(!file){preview.textContent='';return}
+   try{
+     const rows=readUsersCsv(await file.text());
+     preview.innerHTML='<p>'+rows.filter(row=>row.existing).length+' updates · '+rows.filter(row=>!row.existing).length+' additions</p><ul>'+rows.map(row=>'<li>'+esc(row.values.first+' '+row.values.last+(row.values.email?' · '+row.values.email:''))+' · '+(row.existing?'Update':'Add')+' · '+esc(row.values.roles.map(roleLabel).join(', '))+' · '+esc(department(row.values.dept).name)+'</li>').join('')+'</ul><button id="apply-users">Apply import</button>';
+     preview.querySelector('#apply-users').onclick=async ()=>{
+       if(saving)return;
+       for(const row of rows)upsertUser(state.users.find(user=>user.id===row.existing),row.values);
+       if(!await save())return;users();notify(rows.length+' profiles imported.');
+     };
+   }catch(error){preview.textContent=error.message}
+ };
+}
+function upsertUser(existing,values){
+ if(existing)Object.assign(existing,values);
+ else state.users.push({id:Math.max(0,...state.users.map(user=>user.id))+1,active:true,...values});
+}
+function readUsersCsv(text){
+ const input=text.replace(/^﻿/,'').trim();
+ const rows=[[]];
+ const token=/(?:^|(?<=,|\n))(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r?\n|$)/gy;
+ let match,end=0;
+ while(end<input.length&&(match=token.exec(input))){
+   rows.at(-1).push((match[1]?.replace(/""/g,'"')??match[2]).trim());
+   if(match[3].endsWith('\n'))rows.push([]);
+   end=token.lastIndex;
+ }
+ if(end!==input.length||input.endsWith(','))throw Error('CSV contains an invalid field.');
+ const [header,...data]=rows;
+ const cols=['sso','first_name','last_name','email','department','role'].map(name=>header.indexOf(name));
+ if(cols.some((col,index)=>index!==3&&col===-1)||!data.length)throw Error('Include the five required headers and at least one user.');
+ const seen=new Set(),seenSso=new Set();
+ return data.map((row,index)=>{
+   const [sso,first,last,rawEmail,name,role]=cols.map(col=>row[col]??'');
+   const email=rawEmail.toLowerCase();
+   const permissions=[...new Set(role.split('|').map(value=>value.trim()==='Manager / Supervisor'?'Department Lead':value.trim()))];
+   const dept=state.departments.find(d=>d.name.toLowerCase()===name.toLowerCase());
+   if(!sso||seenSso.has(sso)||!first||!last||(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||!dept||dept.retired||!permissions.every(value=>roles.includes(value))||seen.has(email))throw Error('Check row '+(index+2)+' for missing values, an invalid department or role, or a duplicate email.');
+   const linked=state.users.find(user=>user.sso===sso);
+   const sameEmail=email&&state.users.find(user=>user.email===email);
+   if(sameEmail && (linked ? sameEmail.id!==linked.id : sameEmail.sso))throw Error('SSO and email conflict on row '+(index+2)+'.');
+   if((linked??sameEmail)?.id===signedIn()?.id&&signedIn()&&!permissions.includes('Admin'))throw Error('Keep Admin permission on your own profile.');
+   if(email)seen.add(email);seenSso.add(sso);
+   return {existing:(linked??sameEmail)?.id,values:{sso,first,last,email:cols[3]===-1?(linked?.email??''):email,dept:dept.id,roles:permissions}};
+ });
+}
+function csv(issues=state.issues,filename='panel-car-export.csv'){
+ const time=t=>t?new Date(t).toISOString():'';
+ const rows=[['CAR','Project','Panel','Area found','Defect','Department','Owner','Status','Current stage deadline','Overdue stage','Reported','Acknowledgment due','Acknowledged','Minutes to acknowledge','Escalated','Closed','Resolution'],...issues.map(i=>[i.id,i.project,i.panel,i.area,i.defect,department(i.dept).name,i.owner,status(i),time(deadline(i)?.due),overdue(i)?deadline(i).stage:'',time(i.created),time(i.due),time(i.ack),i.ack?Math.floor((i.ack-i.created)/minute):'',time(i.escalated),time(i.closed),i.resolution])];
+ const cell=v=>{const s=String(v??'');return '"'+(/^[\s]*[=+@-]|^[\t\r\n]/.test(s)?"'":'')+s.replace(/"/g,'""')+'"'};
+ const url=URL.createObjectURL(new Blob([rows.map(row=>row.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function start(){
+ try{await loadShared();render()}
+ catch{el('app').innerHTML='<p>Browser storage is unavailable. Enable storage for this site and reload.</p>';return}
+ setInterval(async()=>{
+   if(saving||document.activeElement?.closest('form'))return;
+   if(!canAct&&page==='Queue'){await refreshFloorQueue();return}
+   if(page!=='Queue'&&page!=='Awaiting acceptance'&&page!=='All CARs'&&page!=='KPI'&&page!=='Department'&&page!=='People')return;
+   try{const previous=revision;await loadShared();if(revision!==previous&&!saving&&!document.activeElement?.closest('form'))render()}catch{}
+ },5000);
+}
+start();
+</script></html>
