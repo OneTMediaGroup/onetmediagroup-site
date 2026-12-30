@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=robots content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><title>PanelFlow | Playground 83</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=robots content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><title>PanelFlow | Playground 100</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f1f6f5;color:#143634;font:14px Arial,sans-serif}header,nav,.row,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#dbeee8;padding:19px 3%;justify-content:space-between;color:#005555}header b{font-size:25px;letter-spacing:-1px}header span{font-size:12px;font-weight:bold;letter-spacing:1px}nav{background:#004d4d;padding:0 3%;gap:1px}button,input,select,textarea{font:inherit;border:1px solid #cadad7;padding:9px 12px;border-radius:7px;background:white;color:inherit;max-width:100%}button{cursor:pointer;font-weight:bold}button:hover{box-shadow:inset 0 0 0 2px #42bca5}nav button{border:none;background:none;color:#e1f4ee;padding:15px;border-radius:0}nav .on{box-shadow:inset 0 -4px #8de2ae;background:#126460;color:white}.primary{background:#006761;color:white;border-color:#006761}main{padding:24px 3%}.bar{justify-content:space-between}h1,h2,h3{margin:0;letter-spacing:-.6px}h1{font-size:27px}p,small,.muted{color:#5a716f;line-height:1.5}small{display:block;font-size:12px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;margin:18px 0}.box,.metrics div,article{background:white;border:1px solid #d6e4e1;border-radius:11px;overflow:auto}.metrics div,article{padding:15px}.metrics b{display:block;font-size:27px;margin:5px 0}.metrics div{border-top:3px solid #148a80}.metrics .warn{border-top-color:#db802c}.box{max-height:62vh;margin-top:14px}table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap;text-align:left;font-size:13px}td,th{padding:11px;border-bottom:1px solid #e6eeec}th{position:sticky;top:0;background:#e2eeeb;color:#365d59;font-size:12px;z-index:1}tr:hover td{background:#f6fbf9}td button{padding:6px 9px}em{display:inline-block;font:600 12px Arial;padding:6px 9px;border-radius:6px;background:#eef2f3;color:#576967}.Complete{background:#d8f4e5;color:#14613f}.Assigned,.Ready{background:#ece6ff;color:#59418b}.In{background:#dcecff;color:#165890}.Delayed,.Review{background:#fff0d5;color:#915412}.Blocked,.late{color:#ad352d;background:#ffebe6}.link{color:#006c66;background:none;border:none;padding-left:0}dialog{border:none;border-radius:14px;padding:23px;width:min(800px,95vw);color:inherit;max-height:92vh}dialog::backdrop{background:#052f32a3}form{display:grid;gap:14px}label{display:grid;gap:6px;font-weight:bold;font-size:13px}label>*{font-weight:normal}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px}article{margin-top:12px}article p{margin:5px 0}hr{border:none;border-top:1px solid #dbe6e4;width:100%}button:disabled{opacity:.35}#q{width:245px}header strong{font-size:12px}summary{cursor:pointer} @media(max-width:700px){nav button{padding:10px}header span{display:none}td,th{padding:8px}}
 [hidden]{display:none!important}.strip{margin:15px 0}.lanes{display:grid;grid-template-columns:repeat(4,minmax(245px,1fr));gap:12px;overflow:auto}.lanes section{background:#e2ece9;padding:10px;border-radius:12px;min-height:430px;max-height:65vh;overflow:auto}.lanes h3{position:sticky;top:-10px;background:#005952;color:white;padding:12px;border-radius:8px}.lanes article{cursor:grab}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tiles article{border-top:5px solid #5c9091;overflow-wrap:anywhere;font-size:16px;margin:0}.tiles .stop{border-color:#ca5933}.tiles .running{border-color:#1e9466}.tiles .row{margin-top:12px}.tv header,.tv nav,.tv main>:not(#out),.personal #metrics,.personal #metrics+.row,.personal nav,.personal main>.bar,.personal details{display:none}.tv main{padding:1vh 3vw}.tv .tiles article{font-size:clamp(15px,1.15vw,30px)}.tv small{font-size:0.88em}.tv .strip:first-child{padding:16px;background:#004d4d;color:white;border-radius:12px}.tv .strip:first-child small{color:#c5f4ea}.tv button{color:#005952}@media(max-width:950px){.tiles{grid-template-columns:1fr 1fr}}@media(max-width:600px){.tiles{grid-template-columns:1fr}}
@@ -65,20 +65,23 @@ main>.bar h1{font-size:clamp(22px,2vw,29px);margin:12px 0}
 #out .areas83+.bar{margin:10px 0}
 #foot:empty{display:none}
 @media(max-width:700px){#nav button{padding:9px;font-size:13px}#metrics+.row input[type=search]{width:100%}.areas83{flex-wrap:nowrap;overflow:auto;padding-bottom:5px}}
-</style>
-<header><div><img id=logo53 alt="Company logo"></div><div class=title53><b>PanelFlow</b><span id=roleName></span></div><div class=row style="justify-content:flex-end"><strong>● &nbsp; Playground 83 · Fictional data only</strong><button type=button onclick="help39()" aria-label="Help for this screen">? Help</button></div></header><div style="padding:7px 3%;background:#005555;color:white;font-size:13px">Demo only · Use fictional data. Changes stay in this browser.</div><nav id=nav></nav><main><div class=bar><h1 id=title></h1><div class=row><select id=src aria-label="Site" onchange="switchSource()"><option value=1>East</option><option value=0>West</option></select><div id=projectButtons><button onclick="setup()">＋ New project</button><button class=primary onclick="add()">＋ Add panel</button></div></div></div>
+.pager92{margin:7px 0;gap:9px;justify-content:flex-end;font-size:13px}.pager92 label{display:flex;align-items:center;gap:6px;margin:0}.pager92 input{width:68px;padding:6px}.pager92 button{padding:7px 12px}.pager92 button:disabled{opacity:.5;cursor:default}
+.sop93 details{border-top:1px solid #c7dfda;padding:10px 0}.sop93 summary{color:#005955;font-weight:700;cursor:pointer}.sop93 li{margin:7px 0;line-height:1.45}.sop93 p{padding:8px;background:#eff8f5}</style>
+<header><div><img id=logo53 alt="Company logo"></div><div class=title53><b>PanelFlow</b><span id=roleName></span></div><div class=row style="justify-content:flex-end"><strong>● &nbsp; Playground 100 · Fictional data only</strong><button type=button onclick="help39()" aria-label="Help for this screen">? Help</button></div></header><div style="padding:7px 3%;background:#005555;color:white;font-size:13px">Demo only · Use fictional data. Changes stay in this browser.</div><nav id=nav></nav><main><div class=bar><h1 id=title></h1><div class=row><select id=src aria-label="Site" onchange="switchSource()"><option value=1>East</option><option value=0>West</option></select><div id=projectButtons><button onclick="setup()">＋ New project</button><button class=primary onclick="add()">＋ Add panel</button></div></div></div>
 <div id=metrics class=metrics></div><div class=row><input id=q aria-label="Search" type=search placeholder="Search panel, job, serial or operator" oninput="draw()"><select id=project aria-label="Project" onchange="draw()"></select><select id=scope aria-label="Production or SAP status" onchange="draw()"><option value=prod>Production unconfirmed</option><option value=complete>Production complete</option><option value=open>SAP unconfirmed</option><option value=all>All rows</option><option value=done>SAP complete</option></select><select id=area aria-label="Operation" onchange="draw()"></select><select id=focus aria-label="Activity status" onchange="draw()"><option value=active>Open activities</option><option value=all>All activities</option><option value=late>Overdue</option><option value=needs41>Awaiting assignment</option><option value=ready68>Ready to release today</option><option value=out68>On floor</option><option value=has41>Assigned</option><option value=hold41>Blocked or delayed</option><option value=cars41>Panels with open CARs</option><option value=incoming>Incoming transfers</option><option value=partial>Partially complete</option><option value=working>In progress</option><option value=hold>Blocked / delayed</option><option value=crew>Multiple assignments</option><option value=ready>Ready</option></select><button onclick="clearAll()">Clear filters</button></div><div id=out></div>
-<p id=foot></p><details id=about><summary>About this snapshot & test roles</summary><p>Fictional projects, operators and dates for testing. East and West are independent. Changes stay in this browser.</p><p>Simulated SSO codes for date changes only — 9001 assigned PM, 9002 PM manager, 9003 plant manager. No identity verification. No live notifications or CAR integration. Use fictional names when testing. Use fictional records only.</p><button onclick="reset()">Reset local edits for this sheet</button></details></main><dialog id=dlg></dialog>
+<p id=foot></p><details id=about><summary>Demo data and site reset</summary><p>Test SSO and email are simulated. Use fictional records only. Each site has its own production records. Employees, roles, departments and branding are shared.</p><button type=button onclick="reset()">Review site reset</button></details></main><dialog id=dlg></dialog>
 <script>
+const setup96=typeof location!=='undefined'&&new URLSearchParams(location.search).get('practice')==='setup',prefix96=setup96?'practice96-':''
+if(setup96&&document.querySelector)document.querySelector('header strong').textContent='Setup practice · Fictional data only'
 const source=[[{"id": "1001", "r": ["SIM-1001", "AURORA", "Complete", "", "JOB-1001", "SN-1001", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1002", "r": ["SIM-1002", "AURORA", "Complete", "", "JOB-1002", "SN-1002", "Complete", "Complete", "Complete", "In progress", "", "", "", "", "YES", "", "", ""]}, {"id": "1003", "r": ["SIM-1003", "ORBIT", "Complete", "", "JOB-1003", "SN-1003", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1004", "r": ["SIM-1004", "ORBIT", "Complete", "", "JOB-1004", "SN-1004", "Complete", "Complete", "Complete", "", "", "", "", "", "YES", "", "", ""]}, {"id": "1005", "r": ["SIM-1005", "MOSAIC", "Complete", "", "JOB-1005", "SN-1005", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1006", "r": ["SIM-1006", "MOSAIC", "Complete", "", "JOB-1006", "SN-1006", "Complete", "Complete", "", "", "", "", "", "", "YES", "", "", ""]}, {"id": "1007", "r": ["SIM-1007", "BEACON", "Complete", "", "JOB-1007", "SN-1007", "Complete", "Complete", "", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1008", "r": ["SIM-1008", "BEACON", "Complete", "", "JOB-1008", "SN-1008", "Complete", "Complete", "", "Complete", "Ready", "", "", "", "YES", "", "", ""]}], [{"id": "1101", "r": ["SIM-1101", "AURORA", "Complete", "", "JOB-1101", "SN-1101", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1102", "r": ["SIM-1102", "AURORA", "Complete", "", "JOB-1102", "SN-1102", "Complete", "Complete", "Complete", "In progress", "", "", "", "", "YES", "", "", ""]}, {"id": "1103", "r": ["SIM-1103", "ORBIT", "Complete", "", "JOB-1103", "SN-1103", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1104", "r": ["SIM-1104", "ORBIT", "Complete", "", "JOB-1104", "SN-1104", "Complete", "Complete", "Complete", "", "", "", "", "", "YES", "", "", ""]}, {"id": "1105", "r": ["SIM-1105", "MOSAIC", "Complete", "", "JOB-1105", "SN-1105", "Complete", "Complete", "Complete", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1106", "r": ["SIM-1106", "MOSAIC", "Complete", "", "JOB-1106", "SN-1106", "Complete", "Complete", "", "", "", "", "", "", "YES", "", "", ""]}, {"id": "1107", "r": ["SIM-1107", "BEACON", "Complete", "", "JOB-1107", "SN-1107", "Complete", "Complete", "", "", "", "", "", "", "NO", "", "", ""]}, {"id": "1108", "r": ["SIM-1108", "BEACON", "Complete", "", "JOB-1108", "SN-1108", "Complete", "Complete", "", "Complete", "Ready", "", "", "", "YES", "", "", ""]}]];
-const $=id=>document.getElementById(id),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),opt=(a,v)=>a.map(x=>'<option '+(x===v?'selected':'')+'>'+esc(x)+'</option>').join(''),btn=(s,fn,c='')=>!planner()&&/^(edit|stageEdit|closeout)\(/.test(fn)?(fn.startsWith('closeout')?esc(s):''):'<button type=button class="'+c+'" onclick="'+fn+'">'+esc(s)+'</button>', stages={6:'Kitting (Warehouse)',8:'Mounting',18:'Wire prep',19:'Device wiring',9:'Panel wiring',10:'ITP',20:'FAT',12:'Cleanup',13:'QA',21:'Rework',22:'Packing'},tabs=['Production board','','Projects','Change history','Work Assignments','Slot Plan','Floor display','CAR queue','Employees','Notifications','Commitments','Plant overview','Workspace links','Departments','Workflows','Roles & Permissions','PMO','Setup','Project Detail'];let today=new Date().toLocaleDateString('sv-SE')
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),opt=(a,v)=>a.map(x=>'<option '+(x===v?'selected':'')+'>'+esc(x)+'</option>').join(''),btn=(s,fn,c='')=>!planner()&&!(fn.startsWith('closeout(')&&role=='management'&&slotRight60('control'))&&/^(edit|stageEdit|closeout)\(/.test(fn)?(fn.startsWith('closeout')?esc(s):''):'<button type=button class="'+c+'" onclick="'+fn+'">'+esc(s)+'</button>', stages={6:'Kitting (Warehouse)',8:'Mounting',18:'Wire prep',19:'Device wiring',9:'Panel wiring',10:'ITP',20:'FAT',12:'Cleanup',13:'QA',21:'Rework',22:'Packing'},tabs=['Production board','','Projects','Change history','Work Assignments','Slot Plan','Floor display','CAR queue','Employees','Notifications','Commitments','Plant overview','Workspace links','Departments','Workflows','Roles & Permissions','PMO','Setup','Project Detail'];let today=new Date().toLocaleDateString('sv-SE')
 let page=5,db,key,stored=true
 const group=x=>x.r[1].toUpperCase()||'UNASSIGNED',done=x=>x.sap??/^completed?$/i.test(x.r[16]),find=id=>db.rows.find(x=>x.id==id),stage=()=>$('area').value,srcName=()=>$('src').value=='1'?'East':'West'
 let weekOffset=0,screenIndex=0,me='',timer,wall=false
-const dirKey='demo39-people',rights={respond:'Respond to CAR',work:'My Work',car:'Report CAR',complete:'Complete stage'}
+const dirKey=(prefix96+'demo39-people'),rights={respond:'Respond to CAR',work:'My Work',car:'Report CAR',complete:'Complete stage'}
 const clean=n=>String(n||'').trim().replace(/\s+/g,' '),lower=n=>clean(n).toLowerCase()
 const full=p=>clean(p.first+' '+p.last)
-let staff=[],batch=[],filterText='',filterDept='',filterState=''
+let staff=[],batch=[],filterText='',filterDept='',filterState='Active'
 function canonicalDept(n){
  let aliases={'package':'Packing','grid test151':'ITP','grid test 151':'ITP','engraving':'Mounting','kitting':'Kitting (Warehouse)','wire preparation':'Wire prep'}
  return Object.hasOwn(aliases,lower(n))?aliases[lower(n)]:n
@@ -86,6 +89,10 @@ function canonicalDept(n){
 function initDirectory(){
  let upgrade70=false
  try{let data=JSON.parse(localStorage.getItem(dirKey)||'null');loadRoles(data);upgrade70=!!data&&!data.demo70;staff=Array.isArray(data)?data:data?.users||[]}catch{stored=false;loadRoles()}
+ if(setup96){
+ if(!staff.length)staff=[setAccess({id:'admin47',first:'Setup',last:'Administrator',dept:'Projects',sso:'9004',email:'',enabled:true,jobRole:'Plant Admin'})]
+ return
+ }
  let freshDirectory=!staff.length
  if(freshDirectory)staff=['Avery','Jordan','Casey'].map((n,i)=>({id:n,alias:n,first:n,last:'',sso:String(1001+i),dept:'',email:'',enabled:true,work:true,car:true,complete:true,respond:i==1}))
  if(freshDirectory)[['Morgan','Chen','Program Management'],['Jamie','Patel','Program Management'],['Taylor','Reed','Management'],['Sam','Rivera','Engineering'],['Riley','Brooks','Quality'],['Cameron','Lee','Production']].forEach(([first,last,dept],i)=>staff.push({id:'office'+i,first,last,dept,email:lower(first)+'.'+lower(last)+'@example.test',sso:String(2001+i),enabled:true,respond:true,work:false,car:false,complete:false}))
@@ -111,7 +118,7 @@ function initDirectory(){
 }
 const person=id=>staff.find(p=>p.id===id),display=id=>person(id)?full(person(id)):id,allowed=(id,r)=>!!(person(id)?.enabled&&person(id)?.[r])
 function keys(w){return w.ids||names(w).map(n=>staff.find(p=>lower(p.alias)==lower(n))?.id||n)}
-const masterKey='demo39-depts'
+const masterKey=(prefix96+'demo39-depts')
 function readMaster(){
  let values={}
  try{values=JSON.parse(localStorage.getItem(masterKey))||{}}catch{}
@@ -135,7 +142,7 @@ function syncOrder(){
 }
 syncOrder()
 function saveMaster(next,msg){
- if(role!='admin')return
+ if(!valid47())return
  try{localStorage.setItem(masterKey,JSON.stringify(next))}catch{return alert('Could not save changes.')}
  master=next;syncOrder();save(msg,'Pilot admin')
 }
@@ -167,7 +174,7 @@ function retireDept(j){
  let name=departments()[j],k=department(name).code
  if(!name)return
  let other
- try{other=JSON.parse(localStorage.getItem('showcase82-work-'+(1-Number($('src').value)))||'null')}catch{return alert('Could not check the other tracker.')}
+ try{other=JSON.parse(localStorage.getItem((prefix96+'showcase82-work-')+(1-Number($('src').value)))||'null')}catch{return alert('Could not check the other tracker.')}
  let reason=''
  for(let data of [db,other].filter(Boolean)){
  if(data.issues?.some(z=>state(z)!='Closed'&&(z.dept==name||k&&z.area==k)))reason='Close open CARs first.'
@@ -279,7 +286,7 @@ function back40(id,k){
  if(find(id)!==x||base(x,k)!==w||!canReturn40(x,k))throw Error('The transfer changed. Check the schedule.')
  if(!confirm('Return '+x.r[0]+' to '+stages[from]+'?'))return
  let prev=base(x,from)
- ;(x.priorWork37??=[]).push({when:new Date().toISOString(),operation:from,snapshot:structuredClone(prev),withdrawn:structuredClone(w)})
+ ;(x.priorWork37??=[]).push({when:new Date().toISOString(),operation:from,by:display(personalID),why:reason,label:stages[from],snapshot:structuredClone(prev),withdrawn:structuredClone(w)})
  x.work[k]={...w.before40,rank:w.rank,date:w.date,due:w.due,original:w.original}
  x.floor??={};delete x.floor[k];delete x.floor[from]
  x.work[from]={...prev,s:'Ready',returned40:stages[k],released40:false,releasedBy:null,team:{},progress39:null,started55:null,startedBy67:null,completedBy65:null,finished55:null,notes65:[],daily:{...Object.fromEntries(Object.entries(prev.daily||{}).filter(([day])=>day<today)),[today]:{ids:[],team:{}}},reason:'Returned · '+reason}
@@ -330,9 +337,10 @@ function roleList(){
  return '<article class=bar><div><h3>Roles &amp; Permissions</h3><small>Shared across both trackers. Select an employee count to review assignments.</small></div>'+btn('＋ Add role','roleEditor(-1)','primary')+'</article>'+table(['Role','Employees','Permissions','Actions'],rows)+(Object.keys(retiredRoles).length?'<h3>Retired roles</h3>'+Object.keys(retiredRoles).map((n,i)=>btn('Restore '+n,'toggleRole('+i+',true)')).join(''):'')+'<p>Use My tools on the start page to test an employee’s workspace. Direct workspace links remain available for this offline pilot.</p>'
 }
 function showMembers(i){
- resetPeople();filterRole=Object.keys(roleAccess)[i];go(8)
+ go(8);if(page==8){filterState='';filterRole=Object.keys(roleAccess)[i];draw()}
 }
 function persistRole(next,archive,users,msg){
+ if(!valid47())return false
  if(role!='admin')return
  if(!storeDirectory(users,next,archive))return alert('Unable to save roles. Check local storage.')
  loadRoles({roles:next,retired:archive});staff=users;filterRole=''
@@ -370,7 +378,7 @@ function roleEditor(i,copy=false){
  return updated
  })
  let other
- try{other=JSON.parse(localStorage.getItem('showcase82-work-'+(1-Number($('src').value)))||'null')}catch{return alert('Could not check the other tracker.')}
+ try{other=JSON.parse(localStorage.getItem((prefix96+'showcase82-work-')+(1-Number($('src').value)))||'null')}catch{return alert('Could not check the other tracker.')}
  for(let u of users.filter(p=>p.jobRole===n)){
  let prev=person(u.id)
  if([db,other].filter(Boolean).some(d=>prev.work&&!u.work&&d.rows.some(x=>!x.finished&&Object.values(x.work||{}).some(w=>!closed(w)&&assigned64(w,id=>id===u.id)))||prev.respond&&!u.respond&&d.issues?.some(z=>z.owner==u.id&&state(z)!='Closed')))return alert('Reassign open work or CARs for '+full(u)+' first.')
@@ -418,13 +426,15 @@ function applyJobRole(value){
 }
 let filterRole=''
 function staffView(){
- return '<article><div class=bar><h3>Employee directory · '+staff.length+'</h3><div class=row>'+btn('Import CSV','upload47()')+btn('＋ Add employee','profile(-1)','primary')+'</div></div><p>Manage employee accounts, departments and roles.</p><div class=row><input type=search style="min-width:240px" placeholder="Name, email or test SSO" value="'+esc(filterText)+'" oninput="filterText=this.value;staffTable()">'+deptSelect('dd','filterDept=this.value;staffTable()',filterDept)+'<select aria-label="Role" onchange="filterRole=this.value;staffTable()"><option value="">All roles</option>'+opt(Object.keys(roleAccess),filterRole)+'</select><select aria-label="Status" onchange="filterState=this.value;staffTable()"><option value="">All statuses</option>'+opt(['Active','Inactive','Needs setup'],filterState)+'</select>'+btn('Clear filters','resetPeople()')+'</div><div id=stafflist></div><small>Use fictional test IDs only. Link imported names before assigning work.</small></article>'
+ return '<article><div class=bar><h3>Employee directory · <span id=count99></span></h3><div class=row>'+btn('Import CSV','upload47()')+btn('＋ Add employee','profile(-1)','primary')+'</div></div><p>Showing active employees by default. Choose Inactive to find or reactivate former employees.</p><div class=row><input type=search style="min-width:240px" placeholder="Name, email or test SSO" value="'+esc(filterText)+'" oninput="filterText=this.value;staffTable()">'+deptSelect('dd','filterDept=this.value;staffTable()',filterDept)+'<select aria-label="Role" onchange="filterRole=this.value;staffTable()"><option value="">All roles</option>'+opt(Object.keys(roleAccess),filterRole)+'</select><select aria-label="Status" onchange="filterState=this.value;staffTable()"><option value="">All statuses</option>'+opt(['Active','Inactive','Needs setup'],filterState)+'</select>'+btn('Clear filters','resetPeople()')+'</div><div id=stafflist></div><small>Use fictional test IDs only. Link imported names before assigning work.</small></article>'
 }
-function resetPeople(){filterText=filterDept=filterState=filterRole='';draw()}
+function defaultPeople99(){filterText=filterDept=filterRole='';filterState='Active'}
+function resetPeople(){defaultPeople99();draw()}
 const stateOf=p=>!p.sso?'Needs setup':p.enabled?'Active':'Inactive'
 function staffTable(){
  let rows=staff.map((p,j)=>({p,j})).filter(({p})=>(!filterRole||p.jobRole==filterRole)&&(!filterDept||p.dept==filterDept)&&(!filterState||stateOf(p)==filterState)&&lower([full(p),p.sso,p.email,p.alias].join(' ')).includes(lower(filterText))).sort((a,b)=>Number(!a.p.enabled)-Number(!b.p.enabled)||full(a.p).localeCompare(full(b.p)))
- $('stafflist').innerHTML=table(['Employee','Department','Role','Test SSO','Status',''],rows.map(({p,j})=>[esc(full(p))+(p.email?'<small>'+esc(p.email)+'</small>':''),esc(p.dept||'—'),esc(p.jobRole),esc(p.sso||'—'),pill(stateOf(p)),btn(p.sso?'Edit':'Link profile','profile('+j+')')]))
+ $('count99').textContent=rows.length+' '+(filterState||'matching').toLowerCase()
+ $('stafflist').innerHTML=!rows.length?'<p>No employees match these filters.</p>':table(['Employee','Department','Role','Test SSO','Status',''],rows.map(({p,j})=>[esc(full(p))+(p.email?'<small>'+esc(p.email)+'</small>':''),esc(p.dept||'—'),esc(p.jobRole),esc(p.sso||'—'),pill(stateOf(p)),btn(p.sso?'Edit':'Link profile','profile('+j+')')]))
 }
 function employeeFields(){
  let off=!$('workCheck').checked
@@ -442,8 +452,9 @@ function validate(p,list,seed=false){
  if(p.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email))throw Error('Check the email or leave it blank.')
 }
 function commitStaff(next,msg){
+ if(!valid47())return false
  if(!storeDirectory(next))return alert('Storage unavailable. Directory unchanged.')
- staff=next;filterText=filterDept=filterState=filterRole='';save(msg,'Local directory')
+ staff=next;defaultPeople99();save(msg,'Local directory')
 }
 function profile(j){
  let old=staff[j],p=old||setAccess({first:'',last:'',dept:'Projects',jobRole:roleAccess.Operator?'Operator':Object.keys(roleAccess).find(n=>!roleAccess[n].includes('admin'))||Object.keys(roleAccess)[0],email:'',sso:'',enabled:true})
@@ -456,7 +467,7 @@ function profile(j){
  u.routingDept=!!(u.work&&u.respond&&u.dept)
  try{validate(u,staff,!!old?.sso&&!old.last&&old.first==u.first)}catch(e){return alert(e.message)}
  if(old&&(!u.enabled||!u.work)){
- let other;try{other=JSON.parse(localStorage.getItem('showcase82-work-'+(1-Number($('src').value))))}catch{}
+ let other;try{other=JSON.parse(localStorage.getItem((prefix96+'showcase82-work-')+(1-Number($('src').value))))}catch{}
  if([db,other].some(s=>s?.rows.some(x=>Object.values(x.work||{}).some(w=>active(w.daily?.[today]||w).includes(u.id)))))return alert('Finish active work before removing access.')
  }
  if(old?.enabled&&!u.enabled&&!confirm('Deactivate '+full(old)+'? Existing assignments will require review.'))return
@@ -501,7 +512,7 @@ function csvRows(s){
 
 initDirectory();syncOrder()
 function monday(n=0,date=new Date()){let d=new Date(date);d.setHours(12);d.setDate(d.getDate()-(d.getDay()+6)%7+7*n);return d.toLocaleDateString('sv-SE')}
-const showDate=d=>d?new Date(d+'T12:00').toLocaleDateString('en-CA',{month:'short',day:'numeric'}):'—'
+const short92=new Intl.DateTimeFormat('en-CA',{month:'short',day:'numeric'}),showDate=d=>d?short92.format(new Date(d+'T12:00')):'—'
 const assigned=(w,n)=>keys(w).includes(n)
 const active=w=>Object.keys(w.team||{}).filter(n=>w.team[n]=='Working')
 function slotRight60(k='slot'){
@@ -509,6 +520,13 @@ function slotRight60(k='slot'){
  return !!(p?.enabled&&roleAccess[p.jobRole]?.includes(k))
 }
 function openSlot60(x,k){return x&&live37(x)&&included(x,k)&&!closed(base(x,k))}
+function withdraw91(x,reason){
+ for(let r of db.requests60||[]){
+ if(r.id!=x.id||r.status!='Pending')continue
+ Object.assign(r,{status:'Withdrawn',decision:reason,reviewer:display(personalID)||'System',when:Date.now()})
+ recordChange(x.r[0]+' · Slot request withdrawn · '+r.to+' · '+reason,'Slot Plan')
+ }
+}
 function pending60(id,k){return db.requests60?.find(r=>r.id==id&&r.k==k&&r.status=='Pending')}
 function valid60(d){return !d||/^\d{4}-\d\d-\d\d$/.test(d)&&!isNaN(Date.parse(d))&&new Date(d).toISOString().slice(0,10)==d}
 function note60(x,k,msg){save(x.r[0]+' #'+x.id+' · '+(k=='panel'?'Panel dates':stages[k])+' · '+msg,display(personalID)||'Slot Plan')}
@@ -806,16 +824,33 @@ function warning50(p){
  let m=missing50(p)
  return m.length?'<small style="white-space:normal;color:#942e13">Incomplete · '+esc(m.join(', '))+'</small>':''
 }
+function unit85(m){return m>1440&&m%1440===0?1440:m%60===0?60:1}
+function duration85(m){
+ let u=unit85(m),n=m/u
+ if(u===1&&m>60)return elapsed84(0,m*60000)
+ return n+' '+(u===1?'minute':u===60?'hour':'day')+(n===1?'':'s')
+}
+function pair85(t){return 'Backup after '+duration85(t.minutes)+' · Manager after '+duration85(t.second)}
+function fields85(t){
+ return [['minutes','Backup'],['second','Manager']].map(([k,label])=>{
+ let u=unit85(t[k])
+ return '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><label>'+label+' after<input required type=number min=1 step=1 name="'+k+'" value="'+t[k]/u+'"></label><label>Unit<select aria-label="'+label+' time unit" name="'+k+'Unit">'+[1,60,1440].map((v,i)=>'<option value="'+v+'"'+(v===u?' selected':'')+'>'+['Minutes','Hours','Days'][i]+'</option>').join('')+'</select></label></div>'
+ }).join('')
+}
+function read85(v,k){
+ let n=Number(v[k]),u=Number(v[k+'Unit']??1)
+ return Number.isSafeInteger(n)&&[1,60,1440].includes(u)?n*u:NaN
+}
 function defaults50(){
  if(role!='management'||covering)return
  let c=times49(),source=db
- modal('Default CAR escalation · '+esc(srcName()),'<p>Applies to new CARs on this line unless the program has its own timing. Both timers start at creation.</p>'+field('Backup after minutes','minutes',c.minutes,'number')+field('Manager after minutes','second',c.second,'number')+field('Reason','why')+field('Manager test SSO','code','','password'),v=>{
+ modal('Default CAR escalation · '+esc(srcName()),'<p>Applies to new CARs on this line unless the program has its own timing. Both timers start when the CAR is raised. One day equals 24 hours.</p>'+fields85(c)+field('Reason','why')+field('Manager test SSO','code','','password'),v=>{
  let t=staff.find(a=>manager49(a)&&a.sso===clean(v.code))
  if(source!==db||role!='management'||covering||!t||personalID&&personalID!=t.id)return alert('Use an authorized manager test SSO.')
- let minutes=+v.minutes,second=+v.second
- if(!Number.isSafeInteger(minutes)||!Number.isSafeInteger(second)||minutes<1||second<=minutes||second>10000000||!clean(v.why))return alert('Enter a reason and positive whole minutes. Manager time must follow backup time.')
+ let minutes=read85(v,'minutes'),second=read85(v,'second')
+ if(!Number.isSafeInteger(minutes)||!Number.isSafeInteger(second)||minutes<1||second<=minutes||second>10000000||!clean(v.why))return alert('Enter a reason and positive whole numbers. Manager escalation must be later than backup escalation.')
  db.notify={...db.notify,minutes,second}
- save('Default escalation · '+c.minutes+' / '+c.second+' → '+minutes+' / '+second+' minutes · '+clean(v.why),personalID?'Management':full(t))
+ save('Default escalation · '+pair85(c)+' → '+pair85({minutes,second})+' · '+clean(v.why),personalID?'Management':full(t))
  })
 }
 function route(z){
@@ -839,17 +874,44 @@ function notify(z,event,body,now=Date.now()){
  }
  let row=find(z.panel)
  db.mail??=[]
- let m={event,number:z.number,rowId:z.panel,tracker:$('src').value,created:z.created,reported:z.time,due:z.deadline?new Date(z.deadline).toLocaleString():'',status:z.number?state(z):'',owner:z.owner?display(z.owner):'',answer:z.answer,intro:template.intro||prompts[event],from:c.sender+' <'+c.address+'>',to:[...new Set(dest)].join(', '),when:new Date(now).toLocaleString(),project:z.project,panel:row?.r[0],job:row?.r[4],area:stages[z.area],dept:z.dept,by:z.employee?display(z.employee):'',issue:z.issue,body}
+ let m={event,number:z.number,rowId:z.panel,tracker:$('src').value,created:z.created,reported:z.time,due:z.deadline?new Date(z.deadline).toLocaleString():'',status:z.number?state(z):'',owner:z.owner?display(z.owner):'',answer:z.answer,intro:template.intro||prompts[event],from:c.sender+' <'+c.address+'>',to:[...new Map(dest.map(a=>[lower(a),a])).values()].join(', '),when:new Date(now).toLocaleString(),project:z.project,panel:row?.r[0],job:row?.r[4],area:stages[z.area],dept:z.dept,by:z.employee?display(z.employee):'',issue:z.issue,body}
  m.subject=mailTitle(m,template)
  db.mail.unshift(m)
+ if(['info','raised','late','escalate'].includes(event)&&!list.some(Boolean)){
+  z.retry89??={}
+  z.retry89[event]=body
+ }
+}
+function retry89(z,now){
+ if(!z.retry89)return false
+ let changed=false,p=db.projects[z.project]||{}
+ for(let [event,body] of Object.entries(z.retry89)){
+ let key={info:'pm',late:'backup',escalate:'manager'}[event]
+ if(event=='raised'?!route(z).some(Boolean):!key||!validContact50(p,key))continue
+ delete z.retry89[event]
+ notify(z,event,body,now)
+ changed=true
+ }
+ if(!Object.keys(z.retry89).length)delete z.retry89
+ return changed
 }
 function checkTimers(now=Date.now()){
  let changed=false
  for(let z of cars()){
  if(!z.created||z.owner||state(z)!='Awaiting acknowledgment')continue
+ if(retry89(z,now))changed=true
  for(let [k,t] of [['late',z.deadline],['escalate',z.escalation]])if(!z[k]&&now>=t){notify(z,k,'Waiting since '+z.time,now);z[k]=true;changed=true}
  }
  return changed
+}
+function abandoned89(z){
+ return ['In progress','Follow-up requested'].includes(z.status)&&(!allowed(z.owner,'respond')||!person(z.owner)?.sso)
+}
+function warning89(z){
+ if(raised(z))return routing66(z)
+ if(abandoned89(z))return 'Owner unavailable. An active responder can take ownership.'
+ if(ready(z)&&!allowed(z.owner,'respond'))return 'Owner unavailable. If follow-up is needed, an active responder can take ownership after the request.'
+ return ''
 }
 function routing66(z){
  let p=db.projects[z.project]||{},m=[]
@@ -871,7 +933,10 @@ function carAction(j,action,code,text=''){
  if((me||personalID)&&u?.id!==(me||personalID))return alert('Confirm with your own test SSO or sign out first.')
  if(!z||!u)return alert('Use an active test SSO.')
  let reviewer=u.id==z.employee||u.dept&&(lower(u.dept)==lower(stages[z.area])||z.area==13&&lower(u.dept)=='quality')
- if(action=='ack'&&raised(z)&&u.respond){checkTimers();
+ if(action=='ack'&&abandoned89(z)&&u.respond){
+ text=full(u)+' took ownership from '+(display(z.owner)||'unavailable owner')+'.'
+ z.owner=u.id;z.ack66??=Date.now()
+ }else if(action=='ack'&&raised(z)&&u.respond){checkTimers();delete z.retry89;
  z.ack66=Date.now();z.owner=u.id;z.status='In progress';text=full(u)+' took ownership.'
  }else if(action=='reply'&&u.id==z.owner&&u.respond&&['In progress','Follow-up requested'].includes(z.status)&&text.trim()){
  z.status='Response ready';z.answer=text.trim()
@@ -888,10 +953,10 @@ function carAction(j,action,code,text=''){
 }
 function inspectCar(j,action=''){
  let z=cars()[j],row=find(z.panel),buttons=''
- if(raised(z))buttons=btn('Take ownership','inspectCar('+j+',1)','primary')
+ if(raised(z)||abandoned89(z))buttons=btn('Take ownership','inspectCar('+j+',1)','primary')
  else if(ready(z))buttons=btn('Accept & close','inspectCar('+j+',3)','primary')+btn('Request follow-up','inspectCar('+j+',4)')
  else if(z.status!='Closed')buttons=btn('Submit response','inspectCar('+j+',2)','primary')
- let info=(raised(z)&&z.routing66?'<article class=flag>'+esc(z.routing66)+'</article>':'')+'<small>'+esc(z.project)+' · '+esc(row?.r[0])+' · '+esc(stages[z.area])+' → '+esc(z.dept)+'</small><b>'+esc(state(z))+' · Reported by '+esc(display(z.employee))+'</b><div class=note>'+esc(z.issue)+'</div>'+
+ let info=(warning89(z)?'<article class=flag>'+esc(warning89(z))+'</article>':'')+'<small>'+esc(z.project)+' · '+esc(row?.r[0])+' · '+esc(stages[z.area])+' → '+esc(z.dept)+'</small><b>'+esc(state(z))+' · Reported by '+esc(display(z.employee))+'</b><div class=note>'+esc(z.issue)+'</div>'+
  (z.history||[]).map(h=>'<article><small>'+esc(h.time)+' · '+esc(h.by)+' · '+esc(h.status)+'</small><div class=note>'+esc(h.text)+'</div></article>').join('')
  if(z.owner)info+='<small>Owner · '+esc(display(z.owner))+(z.ack66?' · Acknowledged '+esc(time55(z.ack66)):'')+'</small>'
  if(!(role=='floor'||planner()))buttons='';if(!action)return modal(carID(z),info+'<div class=row>'+buttons+'</div>')
@@ -920,14 +985,25 @@ function queueData(){
  (cq.sort=='Newest first'?b.time-a.time||a.j-b.j:cq.sort=='Oldest first'?a.time-b.time||b.j-a.j:cq.sort=='Project'?a.z.project.localeCompare(b.z.project):rank(a.z)-rank(b.z)||a.time-b.time||b.j-a.j))
  return {list,filtered,groups,result}
 }
+let offset92=0,scope92=''
+function slice92(rows,filters){
+ let sig=JSON.stringify([key,page,personalID,me,filters])
+ if(sig!==scope92){scope92=sig;offset92=0}
+ let total=rows.length,last=Math.max(0,Math.ceil(total/50)-1)*50
+ offset92=Math.min(last,Math.max(0,offset92))
+ let start=offset92,end=Math.min(start+50,total)
+ let move=(text,n)=>'<button type=button '+(start===n?'disabled ':'')+'onclick="offset92='+n+';draw()">'+text+'</button>'
+ let bar=total<=50?'':'<div class="row pager92" role="group" aria-label="Results pages">'+move('Previous',Math.max(0,start-50))+'<label>Page <input aria-label="Page number" type=number min=1 max="'+(last/50+1)+'" value="'+(start/50+1)+'" onchange="if(this.value&&this.validity.valid){offset92=(this.value-1)*50;draw()}"> of '+(last/50+1)+'</label>'+move('Next',Math.min(last,start+50))+'<span>'+ (start+1)+'–'+end+' of '+total+'</span></div>'
+ return {bar,start,rows:rows.slice(start,end)}
+}
+function query92(){return [$('q').value,$('project').value,stage()]}
 function carList(){
  let {filtered,groups,result}=queueData()
  let bar=Object.entries(groups).map(([name,match])=>btn(name+' · '+filtered.filter(({z})=>match(z)).length,"cq.scope='"+name+"';cq.status='';draw()",cq.scope==name?'primary':'')).join('')
- let data=result.map(({z,j,row,area,owner,time})=>{
- let minutes=Math.max(0,Math.floor((Date.now()-time)/60000))
- let age=minutes<60?minutes+'m':minutes<1440?Math.floor(minutes/60)+'h '+minutes%60+'m':Math.floor(minutes/1440)+'d '+Math.floor(minutes%1440/60)+'h'
+ let part=slice92(result,cq);bar+=part.bar;let data=part.rows.map(({z,j,row,area,owner,time})=>{
+ let age=elapsed84(time)
  let status=state(z),label=ready(z)?'Review answer':status=='Closed'?'View':'Open CAR'
- return [btn(carID(z),'inspectCar('+j+')','link')+'<small>'+esc(z.time)+'</small>',esc(row?.r[0]||'—')+'<small>'+esc(z.project)+' · '+esc(row?.r[4]||'—')+'</small>',esc(area)+'<small>To '+esc(z.dept)+'</small>'+(raised(z)&&z.routing66?'<small style="color:#9b3117">Check routing</small>':''),'<div class=brief>'+esc(z.issue)+'</div>',esc(owner)+'<small>By '+esc(display(z.employee))+'</small>','<em class="'+(ready(z)?'flag':overdueCar(z)?'Blocked':status=='Closed'?'Complete':status=='In progress'?'In':'Delayed')+'">'+esc(status)+'</em>'+(overdueCar(z)?'<small style="color:#a42121">Overdue</small>':''),status=='Closed'||!time?'—':age,btn(label,'inspectCar('+j+')',ready(z)?'flag':'')]
+ return [btn(carID(z),'inspectCar('+j+')','link')+'<small>'+esc(z.time)+'</small>',esc(row?.r[0]||'—')+'<small>'+esc(z.project)+' · '+esc(row?.r[4]||'—')+'</small>',esc(area)+'<small>To '+esc(z.dept)+'</small>'+(warning89(z)?'<small style="color:#9b3117">Check routing</small>':''),'<div class=brief>'+esc(z.issue)+'</div>',esc(owner)+'<small>By '+esc(display(z.employee))+'</small>','<em class="'+(ready(z)?'flag':overdueCar(z)?'Blocked':status=='Closed'?'Complete':status=='In progress'?'In':'Delayed')+'">'+esc(status)+'</em>'+(overdueCar(z)?'<small style="color:#a42121">Overdue</small>':''),status=='Closed'||!time?'—':age,btn(label,'inspectCar('+j+')',ready(z)?'flag':'')]
  })
  return '<div class="row strip">'+bar+'</div>'+(data.length?'<div class=floorlines>'+table(['CAR / raised','Panel / project','Area / sent to','Issue','Owner / reporter','Status','Open for',''],data)+'</div>':'<article>'+(cars().length?'No matching CARs. '+btn('Clear filters','queueHome()'):'No CARs in this tracker yet.')+'</article>')
 }
@@ -950,7 +1026,7 @@ function lock47(){reset52();
  $('dlg').close();$('dlg').innerHTML='';$('roleName').textContent='Admin';$('nav').innerHTML='';$('nav').hidden=true
  $('title').textContent='Admin sign-in';$('metrics').innerHTML='';$('foot').textContent=''
  $('about').hidden=$('projectButtons').hidden=$('src').parentElement.hidden=$('q').parentElement.hidden=true
- $('out').innerHTML='<article style="max-width:440px;margin:36px auto"><h2>Plant administration</h2><label>Admin SSO<input id=adminCode48 type=password inputmode=numeric autocomplete=off></label><p style="color:#962f16;white-space:normal" id=error47 role=alert></p><button id=sign48 type=button class=primary>Sign in</button><p>Fictional accounts only. This local preview does not verify plant credentials.</p><a href="#floor">Return to floor</a></article>'
+ $('out').innerHTML='<article style="max-width:440px;margin:36px auto"><h2>Plant administration</h2>'+(setup96?'<p>Setup practice · First sign-in uses test SSO 9004.</p>':'')+'<label>Admin SSO<input id=adminCode48 type=password inputmode=numeric autocomplete=off></label><p style="color:#962f16;white-space:normal" id=error47 role=alert></p><button id=sign48 type=button class=primary>Sign in</button><p>Fictional accounts only. This local preview does not verify plant credentials.</p><a href="#floor">Return to floor</a></article>'
  let input=$('adminCode48')
  input.value=''
  $('sign48').onclick=()=>enter47(input.value)
@@ -967,7 +1043,7 @@ function enter47(code){
  }
  try{
  signed47=p.id;adminUntil=Date.now()+900000;role='admin';filters();go(13)
- if(page!==13)throw Error('Session did not start.')
+ if(page!==13)throw Error('Session did not start.');if(setup96&&db.review96?.length!==6)wizard96()
  }catch(e){
  lock47()
  $('error47').textContent='Could not open Departments. '+e.message
@@ -1089,11 +1165,11 @@ function mailTitle(m,t){
  return [t.subject||subjects[m.event],m.number,m.project,m.panel,m.dept].filter(Boolean).join(' | ')
 }
 function logoURL(){
- try{let s=localStorage.getItem('demo39-logo')||'';return /^data:image\/(png|jpeg|webp);base64,[a-z0-9+/=]+$/i.test(s)?s:''}catch{return ''}
+ try{let s=localStorage.getItem((prefix96+'demo39-logo'))||'';return /^data:image\/(png|jpeg|webp);base64,[a-z0-9+/=]+$/i.test(s)?s:''}catch{return ''}
 }
 function storeLogo(s){
  if(!adminOK())return
- try{localStorage.setItem('demo39-logo',s)}catch{return alert('Logo could not be saved. Browser storage may be full.')}
+ try{localStorage.setItem((prefix96+'demo39-logo'),s)}catch{return alert('Logo could not be saved. Browser storage may be full.')}
  save(s?'Email logo updated':'Email logo removed','Pilot admin')
 }
 function sampleMail(event){
@@ -1129,19 +1205,26 @@ function previewMail(j){
  showMail({...m,tracker:$('src').value,sample:!m.number&&!m.rowId})
 }
 function openNotice(hash){
+ role='floor';page=12;draw()
  let [,tracker,type,raw,stamp]=hash.split('/')
  if(!['0','1'].includes(tracker)||!['car','panel'].includes(type)||!raw)return alert('Invalid notification link.')
  let id
  try{id=decodeURIComponent(raw)}catch{return alert('Invalid notification link.')}
  $('dlg').close();adminUntil=0;me='';wall=false;clearTimeout(timer);document.body.classList.toggle('tv',false)
- role=type=='car'?'floor':'supervisor';page=type=='car'?7:0;cq=freshQueue()
+ role='floor';page=type=='car'?7:12;cq=freshQueue()
  $('src').value=tracker;$('q').value='';$('project').value='';$('scope').value='all';$('area').value=defaultArea();reworkOnly=false;drillFilter=0;transfer=null
  load()
- try{window.history?.replaceState(null,'','#'+role)}catch{}
+ if(type=='car')try{window.history?.replaceState(null,'','#floor')}catch{}
  if(type=='car'){
  let j=cars().findIndex(z=>carID(z)==id&&(!stamp||String(z.created)==stamp))
  if(j>=0)return inspectCar(j)
- }else if(find(id))return detail(id)
+ }else return modal('Panel notification',field('Test SSO','code','','password')+'<p id=notice88 role=alert></p>',v=>{
+ let p=staff.find(t=>t.enabled&&t.sso&&clean(t.sso)===clean(v.code))
+ if(!p||!employeePages(p).includes(0))return $('notice88').textContent='Use a test account with Production board access.'
+ if(!find(id))return $('notice88').textContent='Panel unavailable on this site.'
+ personalID=p.id;signed47=isAdmin47(p)?p.id:'';adminUntil=signed47?Date.now()+900000:0
+ $('dlg').close();go(0);detail(id)
+ })
  alert('This record is unavailable. Open the original pilot file in the same browser.')
 }
 function planMail(x,i,event,body){notify({panel:x.id,project:group(x),area:i,msg:'Panel '+x.r[0]},event,body)}
@@ -1209,7 +1292,7 @@ function areaView(r,i){
  let matches=r.filter(x=>{
  const i=k
  if(!floorVisible40(x,k))return false
- if(combined&&query&&![x.r[0],x.r[4],x.r[5],crew(work(x,k)),stages[k]].join(' ').toLowerCase().includes(query))return false
+ if(query&&![group(x),x.r[0],x.r[4],x.r[5],crew(work(x,k)),stages[k]].join(' ').toLowerCase().includes(query))return false
  let w=work(x,i)
  if(mode=='incoming')return incoming40(x,i)
  if(mode=='all')return true
@@ -1232,7 +1315,9 @@ function areaView(r,i){
  if(replies.length&&!me)html+='<article role=status class="response bar"><b>✓ Response ready · '+replies.length+' &nbsp; '+replies.slice(0,2).map(z=>esc(carID(z))+' / '+esc(find(z.panel)?.r[0])).join(' · ')+(replies.length>2?' and '+(replies.length-2)+' more':'')+'</b>'+(!wall&&!me?btn('Review CARs',"queueHome('Response ready')"):'')+'</article>'
  if(me)html+='<small>Use Work notes for handoffs. Complete operation finishes this step for the whole crew.</small>';if(me)html+=replies.map(issueCard).join('')
  const headers=[me?'Order':'Priority','Panel / project','Job',...(me||combined?['Department']:[]),'Status','Assigned to',...(me?['Scheduled','Due']:[]),'Notes',...(wall?[]:['Actions'])]
- let rows=(wall?src.slice(screenIndex*6,screenIndex*6+6):src).map((x,pos)=>{
+ let part=wall||me?{bar:'',rows:src}:slice92(src,[query92(),mode])
+ html+=part.bar
+ let rows=(wall?src.slice(screenIndex*6,screenIndex*6+6):part.rows).map((x,pos)=>{
  let k=x.activity||i,w=work(x,k),state=w.team?.[me],hold=['Blocked','Delayed'].includes(w.s),working=active(w)
  let click=(label,cmd)=>btn(label,"operate("+x.id+",'"+cmd+"',"+k+")",'primary')
  let actions=[]
@@ -1342,7 +1427,7 @@ function showDestination(id){
  listNames()
 }
 function routePanel(x,i,actor,finish,operator=false){
- let choices=operator?eligibleNext39(x,i):destinations(x,i),fat=modeFor(x,20)=='Required'?'yes':'no'
+ let choices=operator||(+i==21&&[10,13,20].includes(+base(x,i).releasedBy))?eligibleNext39(x,i):destinations(x,i),fat=modeFor(x,20)=='Required'?'yes':'no'
  if(!choices.length){
  if(rule(group(x),i).next.some(n=>included(x,n)))return alert('Next operations have unfinished prerequisites. Check the workflow before handing off.')
  if(confirm('No active next operation. Complete this step without a handoff?')){if(finish()===false)return;save(x.r[0]+' · '+stages[i]+' complete without handoff',actor)}
@@ -1356,9 +1441,15 @@ function routePanel(x,i,actor,finish,operator=false){
  if(['Blocked','Delayed','Review','N/A','In progress'].includes(target.s)||active(crewDayWork).length||active(work(x,n,today)).length)return alert('This destination is '+target.s+'. Check with the supervisor before transferring. No changes saved.')
  if(selected.some(id=>!allowed(id,'work')))return alert('Remove inactive or unlinked names, or link them in Employees.')
  if(operator&&!confirm('Complete '+stages[i]+' for '+x.r[0]+' and send it to '+stages[n]+' for assignment?'))return;if(target.s=='Complete'&&!confirm('Reopen '+stages[n]+' for another pass? Previous completion remains in history.'))return
+ if(n==21&&!v.note.trim())return alert('Enter rework instructions before sending this panel.')
  if(v.note.trim()&&v.note.length>2000)return alert('Shorten the handoff note to 2,000 characters.')
  let note=v.note.trim(),text=stages[i]+' complete → '+stages[n]+' · '+day+' · '+(selected.map(display).join(', ')||'Unassigned')+(note?' · '+note:'')
  let next={...target,s:'Ready',progress39:null,started55:null,startedBy67:null,completedBy65:null,finished55:null,notes65:[],before40:target.s=='Unreported'?structuredClone(target):null,released40:false,releasedBy:Number(i),sentAt:new Date().toLocaleString(),handoffNote:note,daily:{...target.daily,[day]:{ids:[...selected],team:{}}}}
+ if(target.s=='Complete'){
+ let {passes86=[],...prior}=target
+ next.passes86=[...passes86,prior]
+ if(+i==21&&!note)next.handoffNote='Rework complete. Verify the correction: '+(base(x,i).handoffNote||'See work notes.')
+ }
  if(target.s=='Complete')next.daily={...Object.fromEntries(Object.entries(target.daily||{}).filter(([d])=>d<today)),[today]:{ids:[],team:{}},[day]:{ids:[...selected],team:{}}}
  if(finish()===false)return
  if(x.floor)delete x.floor[n];x.work[n]=next
@@ -1380,8 +1471,8 @@ function handoff(x,i,old,actor){
    text=stages[i]+' complete → '+stages[next]+' ready'
   }else text=stages[i]+' complete · '+stages[next]+' already '+to.s
  }else if(old=='Complete'&&from.s!='Complete'){
-  if(to.s=='Ready'&&to.releasedBy==i){
-   if(x.floor)delete x.floor[next];x.work[next]={...to,s:'Unreported',releasedBy:null}
+  if(to.s=='Ready'&&to.releasedBy==i&&!assigned64(to)&&!to.started55&&!to.notes65?.length&&!open38(x,next).length&&!issues37(x).some(z=>z.area==next)){
+   if(x.floor)delete x.floor[next];x.work[next]={...(to.before40||to),rank:to.rank,date:to.date,due:to.due,original:to.original,s:'Unreported',releasedBy:null,before40:null}
    text=stages[i]+' reopened · '+stages[next]+' release withdrawn'
   }else text=stages[i]+' reopened · Check '+stages[next]+' ('+to.s+')'
  }
@@ -1431,7 +1522,13 @@ function progress39(w){
  return !p||closed(w)?'':'<small class="progress39"><b>'+esc(p.by)+' left work remaining</b> · '+esc(p.when)+(p.note?'<br>'+esc(p.note):p.prior?'<br>Last note · '+esc(p.prior.by)+' · '+esc(p.prior.note):'')+'</small>'
 }
 function eligibleNext39(x,k){
- return destinations(x,k).filter(n=>!['Complete','Blocked','Delayed','Review','N/A','In progress'].includes(base(x,n).s)&&!stop38(x,n)&&!active(work(x,n,today)).length)
+ let from=base(x,k).releasedBy
+ return destinations(x,k).filter(n=>{
+ let state=base(x,n).s
+ if(+k==21&&[10,13,20].includes(+from)&&+n!=+from)return false
+ if(state=='Complete'&&!(+n==21||+k==21&&+n==+from))return false
+ return !['Blocked','Delayed','Review','N/A','In progress'].includes(state)&&!stop38(x,n)&&!active(work(x,n,today)).length
+ })
 }
 function assigned65(x,k,user){
  return user&&me===user&&find(x.id)===x&&today===new Date().toLocaleDateString('sv-SE')&&allowed(user,'work')&&released(x,k)&&queueVisible(x,k)&&!closed(base(x,k))&&assigned(work(x,k,today),user)
@@ -1474,6 +1571,12 @@ function reason65(x,k){
  if(rule(group(x),k).next.some(n=>included(x,n))&&!eligibleNext39(x,k).length)return 'No available destination. Ask your supervisor.'
  return ''
 }
+function endStep87(x,k){
+ let other=steps55(x).filter(n=>+n!==+k&&!closed(base(x,n)))
+ if(!other.length)return 'Last open operation. Production closeout is separate.'
+ let active=other.filter(n=>base(x,n).s==='In progress').map(n=>stages[n])
+ return 'Only '+stages[k]+' will close. '+(active.length?'Still in progress · '+active.join(', '):'Other operations stay open.')
+}
 function operate(id,cmd,k=stage()){
  let x=find(id),user=me
  if(!x||!assigned65(x,k,user))return
@@ -1485,7 +1588,9 @@ function operate(id,cmd,k=stage()){
  let why=reason65(x,k)
  if(why)return alert(why)
  let options=eligibleNext39(x,k),choice=routing(x,k)&&options.length>1,first=options[0]
- let destination=choice?'<label>Send to<select name=next required><option value="">Choose next operation</option>'+options.map(n=>'<option value="'+n+'">'+esc(stages[n])+'</option>').join('')+'</select></label>':first?'<p>Next operation · <b>'+esc(stages[first])+'</b></p>':'<p>Final operation · Production closeout is separate.</p>'
+ let destination=choice?'<label>Send to<select name=next required><option value="">Choose next operation</option>'+options.map(n=>'<option value="'+n+'">'+esc(stages[n])+'</option>').join('')+'</select></label>':first?'<p>Next operation · <b>'+esc(stages[first])+'</b></p>':'<p>'+esc(endStep87(x,k))+'</p>'
+ if(options.includes(21))destination+='<label>Rework instructions (required when sending to Rework)<textarea name=note maxlength=2000 placeholder="What needs correcting and where?"></textarea></label>'
+ if(+k==21&&first)destination+='<p>Return for verification. A supervisor will assign the next crew.</p>'
  modal('Complete operation · '+x.r[0],'<h3>'+esc(stages[k])+'</h3><p>Assigned to '+crew(work(x,k))+'</p>'+destination+'<label>Test SSO for '+esc(display(user))+'<input type=password name=code autocomplete=off inputmode=numeric required></label><label style="display:flex;gap:10px;align-items:center"><input type=checkbox name=whole style="width:auto" required>All work and checks for this operation are complete for the entire crew.</label><p id=error65 role=alert style="color:#983414"></p>',v=>{
  let fail=t=>$('error65').textContent=t
  if(!assigned65(x,k,user))return fail('The assignment changed. Reopen My Work.')
@@ -1494,6 +1599,8 @@ function operate(id,cmd,k=stage()){
  let reason=reason65(x,k),n=choice?Number(v.next):first,now=eligibleNext39(x,k)
  if(reason)return fail(reason)
  if(!options.every((a,i)=>a===now[i])||options.length!=now.length||options.length&&!now.includes(n))return fail('Check the destination and reopen this operation.')
+ let instructions=+n===21?clean(v.note||''):''
+ if(+n===21&&(!instructions||instructions.length>2000))return fail('Enter rework instructions before sending this panel.')
  let w=work(x,k,today),actor=display(user),at=Date.now()
  writeDay(x,k,today,w.ids,{},'Complete')
  let saved=x.work[k];saved.finished55=at;saved.completedBy65=actor
@@ -1502,46 +1609,104 @@ function operate(id,cmd,k=stage()){
  let msg=x.r[0]+' #'+id+' · '+stages[k]+' complete'
  if(n){
  let target=base(x,n)
- if(!x.floor?.[n]){
- x.work[n]={...target,s:'Ready',before40:target.s=='Unreported'?structuredClone(target):null,released40:false,releasedBy:Number(k),sentAt:new Date(at).toLocaleString()}
+ let repeat=target.s=='Complete'
+ if(repeat||!x.floor?.[n]){
+ if(repeat){
+ let {passes86=[],...prior}=target
+ target={s:'Ready',date:today,due:prior.due,original:prior.original,rank:prior.rank,daily:{},passes86:[...passes86,prior]}
+ if(x.floor)delete x.floor[n]
+ }
+ x.work[n]={...target,s:'Ready',handoffNote:instructions||(+k==21?'Rework complete. Verify the correction: '+(w.handoffNote||'See work notes.'):target.handoffNote),before40:target.s=='Unreported'?structuredClone(target):null,released40:false,releasedBy:Number(k),sentAt:new Date(at).toLocaleString()}
  if(x.floor)delete x.floor[n]
  planMail(x,n,'schedule',msg+' → '+stages[n])
  }
- msg+=' → '+stages[n]
+ if(instructions)x.work[n]={...base(x,n),handoffNote:instructions,releasedBy:+k}
+ msg+=' → '+stages[n]+(instructions?' · '+instructions:'')+(repeat?' · Reopened for another pass':'')
  transfer={id:x.id,next:n,text:msg,until:at+20000}
  }
  save(msg,actor)
  $('dlg').innerHTML=''
- if(!n)alert(msg+'. Production closeout is separate.')
+ if(!n)alert(msg+'. '+(steps55(x).some(a=>!closed(base(x,a)))?'Other operations stay open.':'Production closeout is separate.'))
  })
  $('dlg').querySelector('button.primary').textContent=first?(choice?'Complete and send':'Complete and send to '+stages[first]):'Complete operation'
+}
+function roleGuide93(){
+ const guides={
+ operator:['Operator','Continue a job or pass it on',[
+ 'Open My Work and check the panel number and operation. Read the latest work note and any CAR response before starting.',
+ 'If the job is Ready to start, choose Start operation once for the crew. If it is already In progress, continue where the previous operator left off.',
+ 'Leaving unfinished work? Use Work notes. Record what is done, what remains and any missing parts. Use Report CAR if you need support.',
+ 'Only the person finishing the entire operation should choose Complete operation. Check the next destination and confirm. This closes the step for everyone assigned.'
+ ],'A routed panel can appear in the next area as Awaiting assignment. The supervisor assigns the next crew.','As Avery, find SIM-1101 in QA and review the Quality response. Accept it only if the issue is resolved.'],
+ supervisor:['Supervisor','Assign work and check the handoff',[
+ 'Open Work Assignments. Choose Unassigned to find panels waiting for a crew. Select one operation to drag jobs into priority order.',
+ 'Choose Assign and select one or more operators. Check readiness before releasing work to the floor.',
+ 'Leave assignments in place across shifts. If someone else takes over, update the crew and check the work note. To correct a mistake, reopen Assign for the same effective date, choose Use previous crew and review before saving.',
+ 'For a blocked job, open the issue and linked CAR. If the delivery plan needs to change, request a slot change.'
+ ],'Check the panel in Floor display. A released job should also appear in each assigned operator’s My Work.','Find SIM-1103 and check which materials are missing before changing the assignment.'],
+ management:['Area manager','Plan delivery and review exceptions',[
+ 'Open Slot Plan and find the panel. Check the planned start and target finish against the project commitments.',
+ 'Review pending slot requests and check affected panels before approving a move. Moving the calendar slot shifts both dates together.',
+ 'For a late panel, open Projects and check the current operation, blockers and open CARs. Use Supervisor tools if you need to adjust the crew.'
+ ],'For accidental completion, use Reopen on the panel, choose the exact operation and give a reason. Review later steps before reassigning. Check the new dates in Slot Plan. A slot change does not revise the project commitment.','Compare the dates for SIM-1102 with its project timeline.'],
+ pm:['Program manager','Set up a job and track its panels',[
+ 'In My Projects, choose New project. Enter the project ID and choose the PM, backup and escalation manager from the directory.',
+ 'Select the required operations. Add each panel under the correct project and check whether that particular panel needs FAT. Enter its wire, door and device counts.',
+ 'Review the panel dates in Timeline. When revising a commitment, enter the reason and confirm with your test SSO.',
+ 'For an incorrect operation date, choose Use previous date when available and save with a reason. Check Change History for the previous date, revised date and reason.'
+ ],'Verify the panel appears under the intended project. All Projects broadens the list without changing your permissions.','Open AURORA and compare SIM-1101 and SIM-1102 in Timeline.'],
+ responder:['CAR responder','Respond to a reported issue',[
+ 'Open CAR queue. Select the CAR number and verify the panel, operation and issue.',
+ 'Check the current owner before taking ownership. Record what was corrected and how the floor can verify it.',
+ 'Submit the response. If the reviewer requests follow-up, read their note and update the same CAR.'
+ ],'The response waits for acceptance. The CAR closes when an authorized reviewer accepts it.','Open the Engineering issue for SIM-1102 and check who reported it.'],
+ admin:['Plant admin','Prepare access and check routing',[
+ 'Set up departments and support contacts. Check the production order and floor visibility.',
+ 'Review roles before adding employees. Give supervisors My Work only if they also take operator assignments.',
+ 'Add employees individually or preview an employee CSV. Check each test SSO, department and role before confirming.',
+ 'Review the sender and templates in Notifications. Check a simulated message and verify the recipient. Share the correct site and workspace link.'
+ ],'Sign out and test each workspace with an appropriate demo account. This demo sends no email.','Find the existing supervisor in Employees and verify their role. Then sign in to Supervisor and open Work Assignments.']
+ }
+ let first=signed47?'admin':me&&page===6?'operator':page===7?'responder':covering?'supervisor':Object.hasOwn(guides,role)?role:'operator'
+ return '<section class="sop93"><h3>Role guides</h3>'+[first,...Object.keys(guides).filter(k=>k!==first)].map(k=>{
+ let [name,task,steps,result,practice]=guides[k]
+ if(setup96||$('src').value==='0')practice={
+ admin:'Review the directory and check that each workspace has an active user before sharing its link.',
+ operator:'Open your assigned panel. Check the operation and latest work note before starting. If the list is empty, ask the supervisor to check your assignment.',
+ supervisor:'Find an open operation, assign a crew and verify that the job appears on the floor after release.',
+ pm:'Select a project or create one. Add a panel and check its FAT requirement and delivery date.',
+ management:'Choose a panel in Slot Plan and compare its target finish with customer delivery.',
+ responder:'Open an active CAR and check the panel and issue. If none are open, ask an operator to report a fictional issue.'
+ }[k]
+ return '<details name="roles93"><summary>'+name+' · '+task+'</summary><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><p><strong>Check</strong> · '+result+'</p><p><strong>Try it on '+esc(srcName())+'</strong> · '+practice+'</p></details>'
+ }).join('')+'</section>'
 }
 function help39(){
  let title=page==12&&!valid47()?'Getting started':page==6&&me?'My Work':page==18?'Projects':tabs[page]||'PanelFlow'
  let guide={
  0:['Check production across a line','Choose a project or search for a panel. Select a panel to see its operation history, crew and commitments.','Overdue means the panel is still open after its expected completion date. A completed step does not confirm production or SAP closeout.'],
  2:['Set up the project before adding panels','Choose New project. Enter a unique project ID, PM, backup, escalation contact and required operations. Then add panels.','Use Setup for changes. Panel exceptions take precedence over the project defaults.'],
- 3:['Find who changed a record and why','Filter by date, person or keyword. Select a column to sort when available. Export the filtered list for review.','Work remaining ends one check-in. Operation complete records a whole-stage decision.'],
- 4:['Work Assignments','All projects and stages open together. Each row is one operation. Select a stage to see its queue and drag rows to prioritize. More opens crew editing, panel size, stage controls, readiness, CARs and slot requests. Select a crew name to see everyone assigned.','Assignments persist until changed or completed. Blocked work waits for clearance.'],
+ 3:['Find who changed a record and why','Filter by date, person or keyword. Select a column to sort when available. Export the filtered list for review.','Work notes describe unfinished work. Complete operation closes the step for the whole crew.'],
+ 4:['Work Assignments','All projects and stages open together. Each row is one operation. Select a stage to see its queue and drag rows to prioritize. More opens crew editing, panel size, stage controls, readiness, CARs and slot requests. Select a crew name to see everyone assigned.','Assignments persist until changed or completed. A replacement inherits the work notes and current progress. Blocked work waits for clearance.'],
  5:['Plan panel delivery','Set planned start and target finish. Select a panel for commitments and open CARs. Calendar moves both dates together. Supervisors can request changes.','Behind means a target or open operation commitment has passed. At risk flags holds, blockers, missed starts or date conflicts. On track means no flagged issues, not a delivery forecast.'],
- 6:me?['My Work','The first operator selects Start operation. The status stays In progress across shifts and reassignments. No individual timers. Use Work notes for handoffs or Report CAR to raise an issue.','Only the person finishing the entire operation should choose Complete operation. Enter your SSO again, verify the destination and confirm for the whole crew.']:['Find incoming and assigned work','Choose an area or search by panel. Open My Work and enter a test SSO to see your open assignments.','If a job is missing, ask the supervisor to check the assignment date and blockers. Signing out does not finish work.'],
+ 6:me?['My Work','The first operator selects Start operation. The status stays In progress across shifts and reassignments. No individual timers. Use Work notes for handoffs or Report CAR to raise an issue.','For rework, enter the correction needed. Rework from QA, ITP or FAT returns for verification. Only the person finishing the entire operation should choose Complete operation. Enter your SSO again, verify the destination and confirm for the whole crew.']:['Find incoming and assigned work','Choose an area or search by panel. Open My Work and enter a test SSO to see your open assignments.','If a job is missing, ask the supervisor to check the assignment date and blockers. Signing out does not finish work.'],
  7:['Track a defect from report to closure','Filter the queue and open a CAR. A responder takes ownership and submits an answer. The reporter or an authorized reviewer can accept it or request follow-up.','Awaiting acknowledgment means nobody has claimed it. Response ready means an answer needs review. Acceptance closes the CAR.'],
- 8:['Maintain employee access','Use Import CSV for bulk setup or Add employee for a single profile. Each SSO must be unique. Choose Projects for mobile operators. Check role permissions. Operators may have no email.','Active profiles can use assigned tools. Inactive profiles keep their history.'],
- 9:['Review simulated messages','Open a message to verify its recipients and wording. Settings controls the sender. Templates control wording.','This playground sends no real email.'],
+ 8:['Maintain employee access','Use Import CSV for bulk setup or Add employee for a single profile. Each SSO must be unique. Choose Projects for mobile operators. Check role permissions. Operators may have no email.','Clear Active in Edit when someone leaves. Their history stays available. To reactivate someone, filter by Inactive, choose Edit and check Active. Clear filters returns to active employees.'],
+ 9:['Review simulated messages','Open a message to verify its recipients and wording. Settings controls the sender. Templates control wording.','This playground sends no real email. Check contact means a recipient needs attention. Missing initial and escalation contacts are checked again while the CAR awaits acknowledgment.'],
  10:['Review operation deadlines','Select an operation and compare original and current dates. Authorized users can change a date with a reason and test SSO.','These commitments are separate from daily assignments and Slot Plan dates.'],
- 11:['Find work that needs attention','Use Escalation rules to set program times, backup PM and escalation manager. Choose a project. Open a count to see the affected panels. Review overdue CARs and blockers by owner.','Open means production is unconfirmed. A late commitment alone does not prove the work stopped.'],
- 12:valid47()?['Share workspace links','Select East or West. Open a link to test in a new tab or copy its address. Local links only work on this computer.','Department links select an area. SSO is checked for protected tools.']:['Choose your workspace','Use a role shortcut for a preview or My tools for an employee view. Try Operator → My Work with Avery 1001 or Casey 1003.','Use fictional data only. Changes stay in this browser.'],
+ 11:['Find work that needs attention','Use Escalation rules to set program times, backup PM and escalation manager. Choose a project. Open a count to see the affected panels. Review overdue CARs and blockers by owner. Export reports follows the project filter. Open a count and select Export these rows to save just that list.','Open means production is unconfirmed. A late commitment alone does not prove the work stopped.'],
+ 12:valid47()?['Share workspace links','Select East or West. Open a link to test in a new tab or copy its address. Local links only work on this computer.','Department links select an area. SSO is checked for protected tools.']:['Choose your workspace','Select a workspace or enter your test SSO under My tools. Try Operator → My Work with Avery 1001 or Casey 1003.','Use fictional data only. Changes stay in this browser.'],
  13:['Set up departments, then roles and employees','Reorder operations, edit floor visibility and set support contacts. Clear dependencies before retiring a department.','Retired areas retain their history. Workflow rules determine the handoff sequence.'],
  14:['Set the route through production','Choose the default or a project. Select prerequisites and allowed destinations. Review affected panels before saving.','Automatic routes queue the next operation. Choice routes ask the person finishing to select the next step.'],
  15:['Define access by role','Add or duplicate a role. Select the permitted actions and tools. Review assigned employees before editing.','Reassign people before retiring their role. Preview shortcuts do not enforce security.'],
  16:['Compare milestones with production','Review suggested links using the project number and panel. Open Milestones to compare the first linked date with current targets.','Review means the link needs confirmation. Past target means customer delivery has passed while production is still open.'],
  18:['Review one project','Choose a project and open a panel. Readiness shows blockers. Supervisors can hold or resume work. Managers can reopen completed operations.','On hold stops the panel. Cancelled preserves its history. Archived projects can be restored.']
  }[page]||['Explore the playground','Use fictional information only.','']
- if(role=='pm'&&[2,18].includes(page))return modal('Help · Project Management','<p>My Projects shows your primary PM assignments. Choose All Projects to see backup assignments and other projects on this line. Editing permissions stay the same. Overview shows delivery risks. Panels manages individual builds. Timeline combines PMO milestones and operation commitments. Change History filters and exports recorded changes for this project.</p><p>Select Timeline to compare actual start and finish times with each operation’s original and current commitment. Parallel operations appear together.</p><p>Received means the panel arrived at the next operation. My Work records who started and completed each operation and when. Operators do not clock in. The progress count covers required operations only.</p>')
+ if(role=='pm'&&[2,18].includes(page))return modal('Help · Project Management','<p>My Projects shows your primary PM assignments. Choose All Projects to see backup assignments and other projects on this line. Editing permissions stay the same. Overview shows delivery risks. Panels manages individual builds. Timeline combines PMO milestones and operation commitments. Change History filters and exports recorded changes for this project.</p><p>Select Timeline to compare actual start and finish times with each operation’s original and current commitment. Parallel operations appear together.</p><p>Received means the panel arrived at the next operation. My Work records who started and completed each operation and when. Operators do not clock in. The progress count covers required operations only.</p>'+roleGuide93())
  let terms=[['Awaiting assignment','The panel arrived. A supervisor still needs to choose the crew.'],['Ready to start','Assigned and ready. Choose Start operation in My Work once for the crew.'],['In progress','The operation has been marked in progress.'],['Partially complete','Work remains. Read the last note before continuing.'],['Partial start only','Only the work listed in the approval is allowed. The operation cannot close yet.'],['Blocked','Stop and check with the supervisor.'],['Unreported','No status was recorded.'],['Complete','This operation is finished. Other operations may remain.']]
- modal('Help · '+title,'<h3>'+guide[0]+'</h3><p>'+guide[1]+'</p><article>'+guide[2]+'</article>'+(role!='pm'&&[0,4,6,18].includes(page)?table(['Status','What it means'],terms):''))
+ modal('Help · '+title,'<h3>'+guide[0]+'</h3><p>'+guide[1]+'</p><article>'+guide[2]+'</article>'+(role!='pm'&&[0,4,6,18].includes(page)?table(['Status','What it means'],terms):'')+roleGuide93())
 }
-function load(){transfer=null;key='showcase82-work-'+$('src').value;db={rows:structuredClone(source[$('src').value]),projects:{},log:[],fresh82:true};try{db=JSON.parse(localStorage.getItem(key))||db}catch{stored=false}let migrated=false
+function load(){transfer=null;key=(prefix96+'showcase82-work-')+$('src').value;db=setup96?{rows:[],projects:{},issues:[],log:[],masterRows:[],noTimers65:true}:{rows:structuredClone(source[$('src').value]),projects:{},log:[],fresh82:true};try{db=JSON.parse(localStorage.getItem(key))||db}catch{stored=false}let migrated=false
 db.rows.forEach((x,j)=>{let fresh=!x.work;x.work??={};
 if(fresh){
  if(x.r[0].startsWith('SIM-')&&j<6)x.window74={start:sampleDate([-4,1,-8,3,5,-6][j]),end:sampleDate([5,9,-1,12,15,4][j])}
@@ -1581,9 +1746,19 @@ if(migrated)try{localStorage.setItem(key,JSON.stringify(db))}catch{stored=false}
 filters();draw()}
 function filters(v=''){if(role=='floor'){let list=[...new Set(db.rows.filter(x=>shownAreas().some(k=>floorVisible40(x,k))).map(group))];$('project').innerHTML='<option value="">All projects</option>'+opt(list,v);return}let a=[...new Set([...db.rows.map(group),...Object.keys(db.projects)])].sort();$('project').innerHTML='<option value="">All projects</option>'+opt(a,v)}
 function switchSource(){reset52();focus37=filter37='';archive37=false;hist=blankHistory();dashProject="";scopeName="";cq=freshQueue();drillFilter=0;reworkOnly=false;$('q').value='';load()}
-function clearAll(){if(page==0)$('area').value='0';if(page==10){dueFilter77='Upcoming & overdue';$('area').value='0'}if(page==4){filter73='Open';workload74=false;$('area').value='0'}if(page==6)$('area').value='0';drillFilter=0;reworkOnly=false;screenIndex=0;$('focus').value=page==6?'active':'all';$('q').value=$('project').value='';$('scope').value='all';draw()}
+function clearAll(){offset92=0;if(page==0)$('area').value='0';if(page==10){dueFilter77='Upcoming & overdue';$('area').value='0'}if(page==4){filter73='Open';workload74=false;$('area').value='0'}if(page==6)$('area').value='0';drillFilter=0;reworkOnly=false;screenIndex=0;$('focus').value=page==6?'active':'all';$('q').value=$('project').value='';$('scope').value='all';draw()}
 function save(msg,actor='Local planner') {recordChange(msg,actor);try{localStorage.setItem(key,JSON.stringify(db));stored=true}catch{stored=false} $('dlg').close();filters($('project').value);draw()}
-function reset(){if(confirm('Discard all edits and history for '+srcName()+'?')){try{localStorage.removeItem(key)}catch{}load()}}
+function reset(){
+ if(!valid47())return
+ let site=srcName(),target=key
+ modal('Reset '+site+'?', '<p>This replaces the current site’s projects, assignments, CARs, messages, site settings and history. '+(setup96?'The schedule and setup checklist will be empty.':'The original sample schedule will return.')+'</p><p>The other site and shared employee directory, roles, departments, milestone settings and branding stay unchanged.</p>'+btn('Download backup first',"download95(snap95(),'before-reset').catch(error95)")+'<label>Type '+esc(site)+' to confirm<input required name=site autocomplete=off></label>',v=>{
+ if(!valid47()||key!==target||site!==srcName())return
+ if((v.site||'').trim()!==site)return alert('Type the site name exactly as shown.')
+ try{localStorage.removeItem(target)}catch{return alert('Could not clear the saved site.')}
+ positions98.delete(target);$('dlg').close();window.location.reload()
+ })
+ $('dlg').querySelector('form > button.primary').textContent='Reset '+site
+}
 function base(x,i){if(x.work[i])return x.work[i];let raw=x.r[i]||'',u=raw.toUpperCase(),s=!u?'Unreported':/^COMPLETED?$/.test(u)?'Complete':u=='NO'?'N/A':u.startsWith('READY')?'Ready':u=='IN PROGRESS'?'In progress':'Assigned'
 if(!included(x,i))s='N/A'
 return {s,d:'',a:'',name:s=='Assigned'?raw:'',date:'',due:i==9&&/^\d{4}-\d\d-\d\d$/.test(x.r[15])?x.r[15]:'',rank:1e6,reason:''}}
@@ -1614,7 +1789,10 @@ function choosePerson(j){
 }
 const crew=w=>keys(w).map(n=>esc(display(n))+(allowed(n,'work')?'':' · review')).join(', ')||'—',pill=s=>'<em class="'+s.split(' ')[0]+'">'+s+'</em>', label=x=>esc(x.r[0])+'<small>'+esc(x.r[1]||'Unassigned')+' · row '+x.id+'</small>',panel=x=>btn(x.r[0],'detail('+x.id+')','link')+'<small>'+esc(x.r[1]||'Unassigned')+(x.hold37?' · ON HOLD':'')+'</small>',risk=w=>w.due&&w.date>w.due&&!['Complete','N/A'].includes(w.s)
 function table(headers,rows){return '<div class=box><table><thead><tr>'+headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>'+(!rows.length?'<p style="padding:12px">No matching records.</p>':'')+'</div>'}
-function go(i,stage76=0){if([5,6].includes(i)&&i!=page){$('project').value=$('q').value='';if(i==6){$('area').datasetFloor=null;$('area').value='0'}}if(i==0){$('area').datasetFloor=null;$('area').initial76=String(stage76);$('scope').value=stage76?'prod':'all';$('project').value=$('q').value='';reworkOnly=false}if(i==10){dueFilter77='Upcoming & overdue';$('area').datasetFloor=null;$('project').value='';$('q').value=''}if(i==4||i==5){workload74=false;selected72='';slots73='Week list';calendar74=false;offset74=0}if(i==4){crewDay='';filter73='Open'}if(i==5){selected72='';slots73='Week list'}if(i==2)all57=false;if([10,16,3].includes(i)&&role=='pm'&&(!personalID||!roleAccess[person(personalID)?.jobRole]?.includes('reports'))){section56=i==3?3:2;i=18}if(i==14)return;if([8,9,13,15].includes(i)&&!valid47())return;if(i==1)i=6;if(personalID&&!toolPage(i))return;if(i==4){$('area').initial76=String(stage76);$('area').datasetFloor=null;if(!stage76){$('project').value='';$('q').value=''}}if(page==6&&i!=6&&me){clearTimeout(timer);me=''}if(i==7)cq=freshQueue();drillFilter=0;if(i==6)$('scope').value='all';if(i==10)$('scope').value='all';if(i==4&&page!=4)crewDay='';screenIndex=0;if(i==5&&page!=5&&page!=6){$('scope').value='prod';$('q').value='';}if([4,6].includes(i)&&i!=page)$('focus').value='active';page=i;draw()}
+function go(i,stage76=0){offset92=0;
+ if(!personalID&&!(valid47()?views.admin[1].includes(i):[6,7,12].includes(i)))return
+ if(personalID&&!person(personalID)?.enabled)return roleHome()
+ if([5,6].includes(i)&&i!=page){$('project').value=$('q').value='';if(i==6){$('area').datasetFloor=null;$('area').value='0'}}if(i==0){$('area').datasetFloor=null;$('area').initial76=String(stage76);$('scope').value=stage76?'prod':'all';$('project').value=$('q').value='';reworkOnly=false}if(i==10){dueFilter77='Upcoming & overdue';$('area').datasetFloor=null;$('project').value='';$('q').value=''}if(i==4||i==5){workload74=false;selected72='';slots73='Week list';calendar74=false;offset74=0}if(i==4){crewDay='';filter73='Open'}if(i==5){selected72='';slots73='Week list'}if(i==2)all57=false;if([10,16,3].includes(i)&&role=='pm'&&(!personalID||!roleAccess[person(personalID)?.jobRole]?.includes('reports'))){section56=i==3?3:2;i=18}if(i==14)return;if([8,9,13,15].includes(i)&&!valid47())return;if(i==8)defaultPeople99();if(i==1)i=6;if(personalID&&!toolPage(i))return;if(i==4){$('area').initial76=String(stage76);$('area').datasetFloor=null;if(!stage76){$('project').value='';$('q').value=''}}if(page==6&&i!=6&&me){clearTimeout(timer);me=''}if(i==7)cq=freshQueue();drillFilter=0;if(i==6)$('scope').value='all';if(i==10)$('scope').value='all';if(i==4&&page!=4)crewDay='';screenIndex=0;if(i==5&&page!=5&&page!=6){$('scope').value='prod';$('q').value='';}if([4,6].includes(i)&&i!=page)$('focus').value='active';page=i;draw()}
 const defaultArea=()=>String(areaKeys.includes(9)?9:areaKeys[0])
 const areaOptions=()=>orderedStages().map(([k,v])=>'<option value='+k+'>'+v+'</option>').join('');$('area').innerHTML=areaOptions();$('area').value=defaultArea()
 let reworkOnly=false
@@ -1639,7 +1817,7 @@ const views={
  management:['Management',[11,18,16,10,0,7,3],'Manage the Slot Plan, review requests and track production.'],
  admin:['Admin',[13,15,8,9,12,3],'Manage employee profiles, notifications and local shortcuts.']
 }
-let role='supervisor'
+let role='floor'
 let covering=false
 function coverageMode(){
  if(role!='management'&&!covering&&!(slotRight60('reports')&&slotRight60('schedule')))return
@@ -1685,14 +1863,14 @@ function historyView(){
  const input=(title,k,type)=>'<label>'+title+'<input type="'+type+'" value="'+esc(hist[k])+'" oninput="historyFilter(\''+k+'\',this.value)" '+(k=='query'?'placeholder="Panel, CAR, name or reason" style="min-width:220px"':'')+'></label>'
  return '<div class=row style="align-items:end;margin-bottom:15px">'+input('Search','query','search')+select('Workspace','workspace',unique('workspace'),'All workspaces')+select('Actor','actor',unique('actor'),'All actors')+input('From','start','date')+input('Through','end','date')+select('Sort','sort',['Newest first','Oldest first','Actor A–Z','Change A–Z'])+btn('Clear filters','hist=blankHistory();draw()')+'</div><div id=histRows>'+historyTable()+'</div><p>Local changes only. Actors may be simulated roles. '+(log56().some(l=>!l.day)?'Older entries without a recorded calendar date are excluded when filtering by date.':'')+'</p>'
 }
-function historyCSV(rows){
- function cell(v){
+function cell97(v){
  let s=String(v??'')
  if(/^\s*[=+@-]|^[\r\n\t]/.test(s))s="'"+s
  return '"'+s.replaceAll('"','""')+'"'
  }
+function historyCSV(rows){
  let data=[['Tracker','Date and time (local)','Timestamp (UTC)','Workspace','Actor','Change'],...rows.map(l=>[srcName(),l.time,l.at||'',l.workspace||'Legacy',l.actor,l.msg])]
- return '\uFEFF'+data.map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n'
+ return '\uFEFF'+data.map(row=>row.map(cell97).join(',')).join('\r\n')+'\r\n'
 }
 function exportHistory(){
  if(!scope56()&&(page!=3||!views[role][1].includes(3)))return
@@ -1702,23 +1880,24 @@ function exportHistory(){
  a.href=url;a.download='PanelFlow-'+srcName().replaceAll(' ','-')+'-History-'+today+'.csv'
  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000)
 }
-const planner=()=>role=='supervisor'||role=='management'&&covering
+const planner=()=>slotRight60('schedule')&&(role=='supervisor'||role=='management'&&covering)
 function openDemoPM(){window.location.hash='pmo'}
 function roleHome(){selected72='';all57=false;section56=0;reset52();signed47=raw47=pending47='';batch=[];focus37=filter37='';archive37=false;personalID='';covering=false;hist=blankHistory();dashProject="";
  let hash=window.location?.hash?.slice(1)||''
- if(hash.startsWith('notice/'))return openNotice(hash)
- role=hash=='pmo'?'pm':Object.hasOwn(views,hash)?hash:'supervisor'
+ if(!['floor','admin','pmo','pm','management','supervisor'].includes(hash)&&!hash.startsWith('workspace/')&&!hash.startsWith('notice/'))hash=''
+
+ role=hash=='pmo'?'pm':Object.hasOwn(views,hash)?hash:'floor'
  if($('dlg').open)$('dlg').close()
  clearTimeout(timer);me='';wall=false;document.body.classList.toggle('tv',false)
  drillFilter=0;adminUntil=0;screenIndex=0;crewDay='';reworkOnly=false;transfer=null
  $('scope').value='prod';$('q').value='';$('project').value='';$('focus').value='active';$('area').value=defaultArea()
- $('area').datasetFloor=null;if(['management','supervisor'].includes(hash))return start52('workspace/'+$('src').value+'/'+hash,true);if(hash=='pm'||hash=='pmo')return start52('workspace/'+$('src').value+'/pm');if(hash.startsWith('workspace/'))return start52(hash);page=hash=='pmo'?16:hash===''?12:views[role][1][0];filters()
+ $('area').datasetFloor=null;if(hash.startsWith('notice/'))return openNotice(hash);if(['management','supervisor'].includes(hash))return start52('workspace/'+$('src').value+'/'+hash,true);if(hash=='pm'||hash=='pmo')return start52('workspace/'+$('src').value+'/pm');if(hash.startsWith('workspace/'))return start52(hash);page=hash=='pmo'?16:hash===''?12:views[role][1][0];filters()
  draw()
 }
 const routes52={floor:['Floor display',6,'View without sign-in · SSO for actions'],work:['My Work',6,'Operator SSO'],responder:['CAR responder',7,'Responder SSO'],supervisor:['Supervisor',4,'Scheduling access'],pm:['Program Manager',2,'Project access'],management:['Management',11,'Reporting access'],admin:['Admin',13,'Administrator SSO']}
 function url52(route){
  let base=(window.location?.href||'PanelFlow.html').split(/[?#]/)[0]
- return base+'#workspace/'+$('src').value+'/'+route
+ return base+(setup96?'?practice=setup':'')+'#workspace/'+$('src').value+'/'+route
 }
 async function copy52(route,b){
  let url=url52(route)
@@ -1790,19 +1969,68 @@ function dashboardData(project=''){
 function dashAge(z){
  let t=z.created||Date.parse(z.time)
  if(!t)return '—'
- let m=Math.max(0,Math.floor((Date.now()-t)/60000))
- return m>=1440?Math.floor(m/1440)+'d '+Math.floor(m%1440/60)+'h':m>=60?Math.floor(m/60)+'h '+m%60+'m':m+'m'
+ return elapsed84(t)
+}
+function allowed97(){return page===11&&role==='management'&&!covering&&slotRight60('reports')}
+function rows97(kind,rows){
+ let fields,values
+ let common=x=>[group(x),x.r[0],x.r[4]]
+ let header=['Project','Panel','SAP job']
+ if(kind==='panels'){
+ fields=['Program manager','Production','Current operation','Planned start','Target finish','Customer delivery','Slot status','Open CARs','Review notes']
+ values=rows.map(x=>{
+ let s=state74(x)
+ return [...common(x),contactName(project37(x),'pm'),state37(x),x.finished?'Complete':s.at,x.window74?.start,x.window74?.end,x.pmo?.dates?.[11],s.status,issues37(x).length,x.finished?'':s.why.join(' / ')]
+ })
+ }else if(kind==='cars'){
+ fields=['CAR','Department','Owner','Status','Overdue acknowledgment','Open for']
+ values=rows.map(z=>{let x=find(z.panel);return [z.project,x?.r[0],x?.r[4],carID(z),z.dept,z.owner?display(z.owner):'Unassigned',state(z),overdueCar(z)?'Yes':'No',dashAge(z)]})
+ }else if(kind==='blocks'){
+ fields=['Operation','Reason','Details','Owner','Expected resolution','Elapsed']
+ values=rows.map(({x,b})=>[...common(x),stages[b.k],b.kind,b.text,b.owner?display(b.owner):'Unassigned',b.due,age38(b)])
+ }else{
+ fields=['Operation','Status','Crew','Original commitment','Current commitment','Past commitment','Blocked','Notes']
+ values=rows.map(({x,k,w,late,blocked})=>[...common(x),stages[k],w.s,keys(w).map(display).join(', ')||'Unassigned',w.original||w.due,w.due,late?'Yes':'No',blocked?'Yes':'No',w.reason])
+ }
+ return [['Site','Report date',...header,...fields],...values.map(row=>[srcName(),today,...row])]
+}
+function csv97(rows){
+ return '\uFEFF'+rows.map(r=>r.map(cell97).join(',')).join('\r\n')+'\r\n'
+}
+function download97(kind,rows){
+ if(!allowed97()||!rows.length)return
+ let csv=csv97(rows97(kind,rows)),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}))
+ let a=document.createElement('a')
+ a.href=url;a.download='PanelFlow-'+srcName()+'-'+(dashProject||'All-projects').replace(/[^a-z0-9_-]/gi,'-')+'-'+kind+'-'+today+'.csv'
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000)
+}
+let reports97=[]
+function export97(i){
+ let r=reports97[i]
+ if(r&&r.key===key&&r.project===dashProject&&r.actor===personalID)download97(r.kind,r.rows)
+}
+function options97(){
+ if(!allowed97())return
+ let {panels,issues,tasks}=dashboardData(dashProject)
+ let blocks=panels.flatMap(x=>open38(x).map(b=>({x,b})))
+ reports97=[['Panel delivery','panels',panels],['Open operations','tasks',tasks],['Open CARs','cars',issues],['Open blockers','blocks',blocks]].map(([name,kind,rows])=>({name,kind,rows,key,project:dashProject,actor:personalID}))
+ modal('Export reports','<p>'+esc(srcName())+' · '+esc(dashProject||'All projects')+' · '+today+'</p>'+table(['Report','Rows',''],reports97.map((r,i)=>[r.name,r.rows.length+'',r.rows.length?btn('Download CSV','export97('+i+')'):'No records']))+'<p>Panel delivery includes completed panels. Open operations can list a panel more than once when work runs in parallel. Open blockers lists individual blocker records.</p>')
+}
+function drill97(index){
+ let item=dashLinks[index]
+ if(item&&allowed97())download97(item.kind,item.rows)
 }
 function dashOpen(index){
  let item=dashLinks[index]
  if(!item||role!='management')return
  let {kind,title,rows}=item
+ let exportButton=allowed97()?btn('Export these rows · '+rows.length,'drill97('+index+')') : ''
  if(kind=='cars'){
- modal(title,table(['CAR / project','Panel','Sent to','Owner','Status','Open for'],rows.map(z=>[btn(carID(z),'inspectCar('+cars().indexOf(z)+')','link')+'<small>'+esc(z.project)+'</small>',esc(find(z.panel)?.r[0]),esc(z.dept),esc(z.owner?display(z.owner):'Unassigned'),esc(overdueCar(z)?'Overdue':state(z)),dashAge(z)])))
+ modal(title,exportButton+table(['CAR / project','Panel','Sent to','Owner','Status','Open for'],rows.map(z=>[btn(carID(z),'inspectCar('+cars().indexOf(z)+')','link')+'<small>'+esc(z.project)+'</small>',esc(find(z.panel)?.r[0]),esc(z.dept),esc(z.owner?display(z.owner):'Unassigned'),esc(overdueCar(z)?'Overdue':state(z)),dashAge(z)])))
  }else if(kind=='panels'){
- modal(title,table(['Panel / project','SAP job','Production'],rows.map(x=>[panel(x),esc(x.r[4]),x.finished?'Complete':'Open'])))
+ modal(title,exportButton+table(['Panel / project','SAP job','Production'],rows.map(x=>[panel(x),esc(x.r[4]),x.finished?'Complete':'Open'])))
  }else{
- modal(title,'<small>One row per operation. Select a panel for details.</small>'+table(['Panel / project','Area','Status / crew','Original','Due','Notes'],rows.map(({x,k,w,late})=>[panel(x),esc(stages[k]),pill(w.s)+'<small>'+crew(w)+'</small>',esc(w.original||w.due||'—'),esc(w.due||'—')+(late?'<small style="color:#a12f17">'+dashDays(w.due)+'d late</small>':''),'<div class=note>'+esc(w.reason||w.handoffNote||'—')+'</div>'])))
+ modal(title,exportButton+'<small>One row per operation. Select a panel for details.</small>'+table(['Panel / project','Area','Status / crew','Original','Due','Notes'],rows.map(({x,k,w,late})=>[panel(x),esc(stages[k]),pill(w.s)+'<small>'+crew(w)+'</small>',esc(w.original||w.due||'—'),esc(w.due||'—')+(late?'<small style="color:#a12f17">'+dashDays(w.due)+'d late</small>':''),'<div class=note>'+esc(w.reason||w.handoffNote||'—')+'</div>'])))
  }
 }
 function health42(n){
@@ -1858,7 +2086,7 @@ function times49(p){
 }
 function label49(p){
  let t=times49(p)
- return (p?.timing49?'Program rule':'Plant default')+' · Backup '+t.minutes+' min · Manager '+t.second+' min'
+ return (p?.timing49?'Program rule':'Plant default')+' · '+pair85(t)
 }
 function manager49(t){return eligible(t)&&roleAccess[t.jobRole]?.includes('control')&&roleAccess[t.jobRole]?.includes('reports')}
 function can49(p){return role=='management'&&!covering&&p?.links?.manager&&!p.archived37&&(!personalID||personalID===p.links.manager)}
@@ -1875,17 +2103,17 @@ function overview49(){
 }
 function edit49(n){
  let p=db.projects[n];if(!p||role!='management')return
- let t=times49(p),defaults=times49(),info='<p>'+esc(label49(p))+'</p><small>Plant defaults · '+defaults.minutes+' / '+defaults.second+' minutes from creation. New CARs only. Contact changes also affect pending notifications.</small>'
+ let t=times49(p),defaults=times49(),info='<p>'+esc(label49(p))+'</p><small>Plant defaults · '+pair85(defaults)+'. Both times run from CAR creation. One day equals 24 hours. New CARs only. Contact changes also affect pending notifications.</small>'
  if(!can49(p))return modal(esc(n),info+record49(p))
  let captured=JSON.stringify([p.links,p.timing49,defaults])
- modal('Escalation · '+esc(n),info+'<label>Timing<select name=mode onchange="document.getElementById(\'custom49\').disabled=this.value===\'default\'"><option value=custom>Use program times</option><option value=default>Use plant defaults</option></select></label><fieldset class=grid id=custom49>'+field('Backup after minutes','minutes',t.minutes,'number')+field('Manager after minutes','second',t.second,'number')+'</fieldset><div class=grid>'+contactField(p,'Backup PM','backup')+contactField(p,'Escalation manager','manager')+'</div><small>Changing the escalation manager transfers control of these rules. The current assigned manager must confirm.</small>'+field('Reason for change','why')+field('Current manager test SSO','code','','password')+'<p id=err49 role=alert style="color:#9c311c"></p>'+record49(p),v=>{
+ modal('Escalation · '+esc(n),info+'<label>Timing<select name=mode onchange="document.getElementById(\'custom49\').disabled=this.value===\'default\'"><option value=custom>Use program times</option><option value=default>Use plant defaults</option></select></label><fieldset class=grid id=custom49>'+fields85(t)+'</fieldset><div class=grid>'+contactField(p,'Backup PM','backup')+contactField(p,'Escalation manager','manager')+'</div><small>Changing the escalation manager transfers control of these rules. The current assigned manager must confirm.</small>'+field('Reason for change','why')+field('Current manager test SSO','code','','password')+'<p id=err49 role=alert style="color:#9c311c"></p>'+record49(p),v=>{
  try{
  let actor=person(p.links.manager)
  if(!can49(p)||p!==db.projects[n]||captured!==JSON.stringify([p.links,p.timing49,times49()]))throw Error('Program changed. Reopen the rules.')
  if(!manager49(actor)||String(actor.sso)!==clean(v.code)||[p.links.pm,p.links.backup].includes(actor.id))throw Error('Enter the assigned manager’s test SSO.')
  if(!clean(v.why))throw Error('Give a reason for this change.')
- let minutes=Number(v.minutes),second=Number(v.second),useDefault=v.mode=='default'
- if(!useDefault&&(!Number.isSafeInteger(minutes)||!Number.isSafeInteger(second)||minutes<1||second<=minutes||second>10000000))throw Error('Use positive whole minutes. Manager time must follow backup time.')
+ let minutes=read85(v,'minutes'),second=read85(v,'second'),useDefault=v.mode=='default'
+ if(!useDefault&&(!Number.isSafeInteger(minutes)||!Number.isSafeInteger(second)||minutes<1||second<=minutes||second>10000000))throw Error('Use positive whole numbers. Manager escalation must be later than backup escalation.')
  let next={...p,links:{...p.links,backup:v.backup,manager:v.manager},timing49:useDefault?null:{minutes,second}}
  if(!manager49(person(v.manager)))throw Error('Choose an active manager with reporting and control permissions.')
  checkTeam(next)
@@ -1920,7 +2148,7 @@ function overview(){
  }
  let overdue=issues.filter(overdueCar),awaiting=issues.filter(ready)
  let summary=[['Open CARs',count(prefix+' · Open CARs',issues,'cars')],['Overdue CARs',count(prefix+' · Overdue CARs',overdue,'cars',red)],['Response ready',count(prefix+' · Response ready',awaiting,'cars',amber)],...['blocked','delayed','late','rework'].map(k=>[titles[k]+' panels',taskCount(tasks,k,prefix,true)])]
- let html='<section class=dash29><div class=bar><div class=row><select aria-label="Filter management project" onchange="dashProject=this.value;draw()"><option value="">All projects</option>'+opt(names,dashProject)+'</select>'+btn('Refresh','draw()')+btn('Escalation rules','overview49()','primary')+'</div><small>'+esc(srcName())+' · '+today+' · Updated '+new Date().toLocaleTimeString()+'</small></div><div class=kpiStrip>'+summary.map(([t,n])=>'<div><small>'+t+'</small>'+n+'</div>').join('')+'</div>'
+ let html='<section class=dash29><div class=bar><div class=row><select aria-label="Filter management project" onchange="dashProject=this.value;draw()"><option value="">All projects</option>'+opt(names,dashProject)+'</select>'+btn('Refresh','draw()')+(allowed97()?btn('Export reports','options97()'):'')+btn('Escalation rules','overview49()','primary')+'</div><small>'+esc(srcName())+' · '+today+' · Updated '+new Date().toLocaleTimeString()+'</small></div><div class=kpiStrip>'+summary.map(([t,n])=>'<div><small>'+t+'</small>'+n+'</div>').join('')+'</div>'
  html+=healthBoard42(dashProject?[dashProject]:names)
  let oldest=issues.find(raised)
  if(oldest)html+='<div class="bar kpiAlert"><div><b>Longest wait for acknowledgment · '+dashAge(oldest)+'</b> &nbsp; '+esc(oldest.project)+' / '+esc(find(oldest.panel)?.r[0]||'—')+' · '+esc(oldest.dept)+'</div>'+btn(carID(oldest)+' →','inspectCar('+cars().indexOf(oldest)+')','link')+'</div>'
@@ -1972,7 +2200,7 @@ function toggle57(a){
 function landing56(){
  let names=[...new Set([...db.rows.map(group),...Object.keys(db.projects)])].sort().filter(n=>!db.projects[n]?.archived37)
  let list=all57||!personalID?names:names.filter(mine57)
- return '<article class=bar>'+scopeBar57(names)+btn('New project','setup()','primary')+'</article>'+(list.length?healthBoard42(list):'<p>'+(personalID&&!all57?'No projects list you as primary PM on this line. Select All Projects to see backup assignments and other projects.':'No active projects on this line.')+'</p>')
+ return '<article class=bar>'+scopeBar57(names)+'<div class=row>'+btn('Import CSV','open90()')+btn('New project','setup()','primary')+'</div>'+'</article>'+(list.length?healthBoard42(list):'<p>'+(personalID&&!all57?'No projects list you as primary PM on this line. Select All Projects to see backup assignments and other projects.':'No active projects on this line.')+'</p>')
 }
 function scope56(){return role=='pm'&&page==18&&section56==3}
 function log56(){
@@ -2017,7 +2245,7 @@ function roleNav(){
  if(personalID&&pages.includes(2)&&!signed47&&!covering)pages=[2,18,0,6,7,...pages].filter((j,index,all)=>pages.includes(j)&&all.indexOf(j)==index)
  if(page==18&&!pages.includes(2))$('title').textContent='Projects'
  $('roleName').textContent=page==12&&!valid47()?'Local pilot':name
- $('nav').hidden=page==12&&!window.location?.hash&&!personalID
+ $('nav').hidden=page==12&&!valid47()&&!personalID
  let pm56=pages.includes(2)&&pages.includes(18)
  if(pm56){
  pages=pages.filter(j=>![10,16,18,3].includes(j))
@@ -2031,7 +2259,7 @@ function roleNav(){
  let pendingSlots=(db.requests60||[]).filter(r=>r.status=='Pending').length
  $('nav').innerHTML=pages.map(j=>j==18?btn('Projects','go(18)',[10,16,18].includes(page)?'on':''):j==5&&pendingSlots?btn('Slot Plan · '+pendingSlots,'go(5)',page==5?'on':'flag'):j==2?btn('My Projects','go(2)',page==2?'on':'')+btn('Project Management','go(18)',page==18?'on':''):btn(j==7&&pending().length?tabs[j]+' · '+pending().length+' ready':tabs[j],j==9?'showCenter()':'go('+j+')',j==page?'on':j==7&&pending().length?'flag':'')).join('')
  if(personalID&&slotRight60('reports')&&slotRight60('schedule')&&(role=='management'||covering||!slotRight60('projects')))$('nav').innerHTML+=btn(covering?'← Back to management':'Supervisor tools →','coverageMode()','switch83')
- if(signed47)$('nav').innerHTML+=btn('Milestone settings','settings79()')+btn('Company logo','brand53()')+btn('Sign out','lock47()','exit83');else if(personalID)$('nav').innerHTML+=btn('Sign out','roleHome()','exit83');else if(role=='management')$('nav').innerHTML+=btn(covering?'← Back to management':'Supervisor tools →','coverageMode()','switch83')
+ if(signed47)$('nav').innerHTML+=btn('Milestone settings','settings79()')+btn('Company logo','brand53()')+btn(setup96?'Setup checklist':'First-time setup','wizard96()')+btn('Backup and restore','backup95()')+btn('Sign out','lock47()','exit83');else if(personalID)$('nav').innerHTML+=btn('Sign out','roleHome()','exit83');else if(role=='management')$('nav').innerHTML+=btn(covering?'← Back to management':'Supervisor tools →','coverageMode()','switch83')
  $('nav').innerHTML=$('nav').innerHTML.replace('class="on"','class="on" aria-current="page"')
  $('projectButtons').hidden=role!='pm'||page!=0
  $('about').hidden=role!='admin'||!window.location?.hash
@@ -2061,14 +2289,14 @@ if($('area').datasetFloor!==mode76||page==6&&$('area').areaList!==shownAreas().j
  $('area').value=[0,4,10].includes(page)&&!areaKeys.includes(+prior)?'0':page==6&&(role=='floor'||!shownAreas().includes(+prior))?'0':areaKeys.includes(+prior)?prior:defaultArea()
 }
 for(let o of $('focus').options||[])if(['ready68','out68','crew','needs41','has41','hold41'].includes(o.value))o.hidden=page==6
-let i=stage(),P=$('project').value,F=[4,5,6].includes(page)?'all':$('scope').value,Q=$('q').value.toLowerCase(),all=db.rows.filter(x=>!x.cancel37&&!project37(x).archived37&&(![4,6].includes(page)||!x.hold37)&&(!P||group(x)==P)&&(F=='all'||(F=='prod'?!x.finished:F=='complete'?x.finished:done(x)==(F=='done')))),r=all.filter(x=>{if([5,10].includes(page))return [group(x),x.r[0],x.r[4],x.r[5]].join(' ').toLowerCase().includes(Q);if(page==4&&i!=0)return [x.r[0],x.r[4],x.r[5],group(x),stages[i],crew(work(x,i))].join(' ').toLowerCase().includes(Q);if(page==4||page==6&&i==0)return true;if(page==0)return !Q||[group(x),x.r[0],x.r[4],x.r[5],...areaKeys.filter(k=>(!+i||k==i)&&included(x,k)).map(k=>crew(work(x,k)))].join(' ').toLowerCase().includes(Q);let w=work(x,i);return [x.r[0],x.r[4],x.r[5],crew(w)].join(' ').toLowerCase().includes(Q)})
+let i=stage(),P=$('project').value,F=[4,5,6].includes(page)?'all':$('scope').value,Q=$('q').value.toLowerCase(),all=db.rows.filter(x=>!x.cancel37&&!project37(x).archived37&&(![4,6].includes(page)||!x.hold37)&&(!P||group(x)==P)&&(F=='all'||(F=='prod'?!x.finished:F=='complete'?x.finished:done(x)==(F=='done')))),r=all.filter(x=>{if([5,10].includes(page))return [group(x),x.r[0],x.r[4],x.r[5]].join(' ').toLowerCase().includes(Q);if(page==4&&i!=0)return [x.r[0],x.r[4],x.r[5],group(x),stages[i],crew(work(x,i))].join(' ').toLowerCase().includes(Q);if(page==4||page==6)return true;if(page==0)return !Q||[group(x),x.r[0],x.r[4],x.r[5],...areaKeys.filter(k=>(!+i||k==i)&&included(x,k)).map(k=>crew(work(x,k)))].join(' ').toLowerCase().includes(Q);let w=work(x,i);return [x.r[0],x.r[4],x.r[5],crew(w)].join(' ').toLowerCase().includes(Q)})
 $('nav').innerHTML=tabs.map((t,j)=>btn(j==7&&pending().length?t+' · '+pending().length+' ready':t,j==9?'showCenter()':'go('+j+')',j==page?'on':j==7&&pending().length?'flag':'')).join('');$('title').textContent=tabs[page];for(let id of ['q','area','scope','project'])$(id).hidden=page==2||page==3||(page>=7&&page!=10)||(page>=5&&id=='scope');$('focus').hidden=page!=4&&page!=6
 $('q').placeholder=[5,10].includes(page)?'Search panel, project, job or serial':'Search panel, job, serial or operator';if(page==5||page==6)$('area').hidden=true;if(page==4&&i==0)workload74=false;if([0,4,10].includes(page)&&i!=0)r=r.filter(x=>included(x,i));if(page==0&&drillFilter)r=r.filter(x=>filterOverview(x,i));let flagged=page==0?r.filter(needsRework):[];if(page==0&&reworkOnly)r=flagged;
-$('metrics').innerHTML=page==0?counts81(r):''
+$('metrics').innerHTML=page==0?counts81(r):setup96&&valid47()&&[13,15,8,9,12].includes(page)?back98():''
 $('foot').textContent=stored?'':'Storage unavailable. Changes will be lost when you close this page.'
 let html=''
-if(page==0){let cols=areaKeys.filter(k=>+i?k==i:r.some(x=>included(x,k))).map(String)
-html=(drillFilter?'<article class=bar><b>'+['','Blocked panels','Past commitment','Rework required','Open work · '+stages[i]][drillFilter]+'</b>'+btn('Clear selection','clearAll()')+'</article>':'')+'<div class=bar><p>Overdue means production is still open past expected completion. Select a rework badge for instructions.</p>'+btn(reworkOnly?'Show all matching panels':'Rework only · '+flagged.length,'reworkOnly=!reworkOnly;draw()',reworkOnly?'primary':'')+'</div>'+'<div class="board81">'+table(['Panel / project','Job','Planned start','Expected completion',...cols.map(k=>stages[k]),'Production','SAP'],r.map(x=>[panel(x)+reworkBadge(x),esc(x.r[4]||'—'),esc(x.pmo?.dates?.[7]||'—'),(late81(x)?'<strong class="late81">Overdue · '+esc(x.pmo.dates[10])+'</strong>':esc(x.pmo?.dates?.[10]||'—')),...cols.map(k=>!included(x,k)?pill('N/A'):!planner()?pill(work(x,k).s):'<button onclick="stageEdit('+x.id+','+k+')">'+pill(work(x,k).s)+'</button>'),btn(x.finished?'Complete':'Unconfirmed','closeout('+x.id+')'),btn(done(x)?'Complete':'Unconfirmed','closeout('+x.id+')')]))+'</div>'}
+if(page==0){let part=slice92(r,[query92(),F,drillFilter,reworkOnly]);let cols=areaKeys.filter(k=>+i?k==i:r.some(x=>included(x,k))).map(String)
+html=(drillFilter?'<article class=bar><b>'+['','Blocked panels','Past commitment','Rework required','Open work · '+stages[i]][drillFilter]+'</b>'+btn('Clear selection','clearAll()')+'</article>':'')+'<div class=bar><p>Overdue means production is still open past expected completion. Select a rework badge for instructions.</p>'+btn(reworkOnly?'Show all matching panels':'Rework only · '+flagged.length,'reworkOnly=!reworkOnly;draw()',reworkOnly?'primary':'')+'</div>'+part.bar+'<div class="board81">'+table(['Panel / project','Job','Planned start','Expected completion',...cols.map(k=>stages[k]),'Production','SAP'],part.rows.map(x=>[panel(x)+reworkBadge(x),esc(x.r[4]||'—'),esc(x.pmo?.dates?.[7]||'—'),(late81(x)?'<strong class="late81">Overdue · '+esc(x.pmo.dates[10])+'</strong>':esc(x.pmo?.dates?.[10]||'—')),...cols.map(k=>!included(x,k)?pill('N/A'):!planner()?pill(work(x,k).s):'<button onclick="stageEdit('+x.id+','+k+')">'+pill(work(x,k).s)+'</button>'),btn(x.finished?'Complete':'Unconfirmed','closeout('+x.id+')'),btn(done(x)?'Complete':'Unconfirmed','closeout('+x.id+')')]))+'</div>'}
 if(page==4){$('scope').hidden=$('focus').hidden=true;html=workload74?btn('← Work Assignments','workload74=false;draw()')+columns(floorRows(r,i),i):assignments73(r,+i)}
 if(page==2)html=role=='pm'?landing56():healthBoard42([...new Set([...db.rows.map(group),...Object.keys(db.projects)])].filter(n=>!db.projects[n]?.archived37))+'<h2>Project setup</h2><p>Choose Setup to edit contacts and operations. Select a project name to add panels and review assignments.</p>'+table(['Project','Rows','SAP complete','PM','Backup','Escalation','Process',''],[...$('project').options].slice(1).map((o,j)=>{let b=db.rows.filter(x=>group(x)==o.value),p=db.projects[o.value]||{};return [btn(o.value,'showProject('+(j+1)+')','link')+'<small>'+esc(p.wbs||'Setup required')+'</small>',b.length,b.filter(done).length,...['pm','backup','manager'].map(k=>esc(contactName(p,k))),p.archived37?'Archived':warning50(p)||(p.process?'Configured':'Template'),p.archived37||p.process&&!ownProject(p)?'View only':btn('Setup','setup('+(j+1)+')')]}))
 if(page==3)html=historyView()
@@ -2080,7 +2308,7 @@ if(page==9)html=center();if(page==13)html=masterView();if(page==14)html=flowView
 if(page==10)html=due77(r,+i)
 $('src').parentElement.hidden=page==8;$('q').parentElement.hidden=page==8||page==9;if(page==8)html=staffView();if(page==18)html=projectView37();if(page==11)html=overview();if(page==16)html=pmoBoard();if(page==12)html=shortcuts();roleNav();if(role=='management'&&[10,16,18].includes(page))html=reports75()+html;$('out').innerHTML=([0,1,4,5,6].includes(page)?transferNote():'')+html;if(page==8)staffTable();if(page==5)bind74();if(page==4&&i!=0)workload74?laneDrag():wireDrag();if(page==13)bindOrder()}
 function closed(w){return ['Complete','N/A'].includes(w.s)}
-function conflicts(){
+function conflicts(wanted){
  const people=new Map(),flags=new Map()
  for(let x of db.rows)for(let i of Object.keys(x.work)){
  let w=work(x,i);if(closed(w)||!live37(x))continue
@@ -2090,6 +2318,7 @@ function conflicts(){
  people.set(key,list)
  }}
  for(let [key,list] of people)if(list.length>1)for(let e of list){
+ if(wanted&&!wanted.has(e.id))continue
  let [,n]=JSON.parse(key)
  flags.set(e.id,[...(flags.get(e.id)||[]),display(n)+' also on '+list.filter(z=>z!=e).map(z=>z.text).join(', ')])
  }
@@ -2108,22 +2337,26 @@ function sequence(id,target){if(!+stage())return;if(stopped37(find(id))||stopped
  $('out').querySelector('.box').scrollTop=top
 }
 function wireDrag(){
+ let first92=offset92
  $('out').querySelectorAll('tbody tr').forEach((tr,j)=>{
  tr.draggable=true
- tr.ondragstart=e=>{dragID=visible[j];e.dataTransfer.setData('text/plain',dragID)}
+ tr.ondragstart=e=>{dragID=visible[first92+j];e.dataTransfer.setData('text/plain',dragID)}
  tr.ondragover=e=>{e.preventDefault();tr.style.outline='2px solid #008f80'}
  tr.ondragleave=()=>tr.style.outline=''
  tr.ondragend=()=>{dragID=null;tr.style.outline=''}
- tr.ondrop=e=>{e.preventDefault();tr.style.outline='';if(dragID)sequence(dragID,visible[j]);dragID=null}
+ tr.ondrop=e=>{e.preventDefault();tr.style.outline='';if(dragID)sequence(dragID,visible[first92+j]);dragID=null}
  })
 }
-function closeout(id){if(!live37(find(id)))return alert('Use Project Detail to review this panel first.');
- let x=find(id),pending=areaKeys.map(String).filter(k=>included(x,k)&&!closed(work(x,k)))
- modal('Closeout · '+x.r[0],'<p>Physical production and SAP are confirmed independently. Only the original SAP status comes from the workbook. Changes here stay local.</p><small>Open or unreported activities · '+(pending.map(k=>stages[k]).join(', ')||'None')+'</small><label>Production<select name=f>'+opt(['Unconfirmed','Complete'],x.finished?'Complete':'Unconfirmed')+'</select></label><label>SAP<select name=s>'+opt(['Unconfirmed','Complete'],done(x)?'Complete':'Unconfirmed')+'</select></label>'+field('Reason / verification note','note'),v=>{
+function closeout(id){let actor88=personalID;if(!planner()&&!(role=='management'&&slotRight60('control')))return;if(!live37(find(id)))return alert('Use Projects to review this panel first.');
+ let x=find(id),pending=steps55(x).filter(k=>!closed(work(x,k)))
+ modal('Closeout · '+x.r[0],'<p>Physical production and SAP are confirmed independently. This demo records your confirmation locally. It does not update SAP.</p><small>Open or unreported activities · '+(pending.map(k=>stages[k]).join(', ')||'None')+'</small><label>Production<select name=f>'+opt(['Unconfirmed','Complete'],x.finished?'Complete':'Unconfirmed')+'</select></label><label>SAP<select name=s>'+opt(['Unconfirmed','Complete'],done(x)?'Complete':'Unconfirmed')+'</select></label>'+field('Reason / verification note','note'),v=>{
+ if(!actor88||actor88!==personalID||!(planner()||role=='management'&&slotRight60('control'))||find(id)!==x||!live37(x))return
+ if(v.f=='Complete'&&(needsRework(x)||areaKeys.some(k=>base(x,k).releasedBy==21&&!closed(base(x,k)))))return alert('Finish rework and verify the correction before closeout.')
  if(v.f=='Complete'&&open38(x).length)return alert('Resolve all blockers before closeout.');if(v.f=='Complete'&&issues37(x).length)return alert('Close outstanding CARs before completing production.');let missing=areaKeys.filter(k=>modeFor(x,k)=='Required'&&base(x,k).s!='Complete');if(v.f=='Complete'&&missing.length)return alert('Complete required operations first · '+missing.map(k=>stages[k]).join(', '))
  if(v.f=='Complete'&&Object.values(x.work).some(t=>active(t.daily?.[today]||t).length))return alert('An operator is still active.');if(!v.note.trim())return alert('Add a verification note.')
  if(v.f=='Complete'&&pending.length&&!confirm('Some activities are still open or missing. Confirm you verified completion independently?'))return
  x.finished=v.f=='Complete';x.sap=v.s=='Complete'
+ if(x.finished)withdraw91(x,'Production completed · '+v.note)
  save(x.r[0]+' #'+id+' · Production '+v.f+' · SAP '+v.s+' · '+v.note)
  })
 }
@@ -2191,12 +2424,13 @@ function workload76(){
 }
 function assignments73(rows,area76){
  alerts43=[]
- let flags=conflicts(),q=$('q').value.toLowerCase(),list=(area76?[area76]:areaKeys).flatMap(k=>floorRows(rows.filter(x=>included(x,k)),k).filter(x=>!q||[x.r[0],x.r[4],x.r[5],group(x),stages[k],crew(work(x,k))].join(' ').toLowerCase().includes(q)).map(x=>({x,k})))
+ let q=$('q').value.toLowerCase(),list=(area76?[area76]:areaKeys).flatMap(k=>floorRows(rows.filter(x=>included(x,k)),k).filter(x=>!q||[x.r[0],x.r[4],x.r[5],group(x),stages[k],crew(work(x,k))].join(' ').toLowerCase().includes(q)).map(x=>({x,k})))
  let groups={'Open':list,'Unassigned':list.filter(({x,k})=>empty41(x,k)),'Assigned':list.filter(({x,k})=>!empty41(x,k)),'Blocked':list.filter(({x,k})=>blocked41(x,k))}
- let r=groups[filter73];visible=r.map(({x})=>x.id)
+ let r=groups[filter73],part=slice92(r,[query92(),filter73,dayView()]);visible=r.map(({x})=>x.id);let flags=conflicts(new Set(part.rows.map(({x,k})=>x.id+'-'+k)))
  let bar='<div class="bar strip toolbar75"><div class=row>'+Object.entries(groups).map(([s,a])=>btn(s+' · '+a.length,"filter73='"+s+"';draw()",s===filter73?'on':'')).join('')+'</div><div class=row><small>'+(area76?'Drag to prioritize':'Select a stage to prioritize')+'</small>'+btn('7-day workload','workload76()')+'</div></div>'
  if(!r.length)return bar+'<p>No matching operations. Try Open or clear the filters.</p>'
- return bar+'<div class="assign75">'+table([area76?'Priority':'Stage','Panel / project','Planned','Status','Assigned to','Issues','Actions'],r.map(({x,k},j)=>{
+ return bar+part.bar+'<div class="assign75">'+table([area76?'Priority':'Stage','Panel / project','Planned','Status','Assigned to','Issues','Actions'],part.rows.map(({x,k},pos)=>{
+ let j=part.start+pos
  let w=work(x,k),a=x.id+','+k,empty=empty41(x,k),blocked=blocked41(x,k),notes=[...issues37(x).map(z=>'Open CAR · '+state(z)),...(w.handoffNote?[w.handoffNote]:[]),...(flags.get(x.id+'-'+k)||[]),...(w.reason?[w.reason]:[])]
  let main=blocked?btn('Review','view38('+a+')','warn38'):btn(empty?'Assign':'Edit crew','edit('+a+')',empty?'primary':'')
  let arrows=[-1,1].map((n,t)=>visible[j+n]!=null?'<button type=button aria-label="Move '+(t?'down':'up')+'" onclick="sequence('+x.id+','+visible[j+n]+')">'+(t?'↓':'↑')+'</button>':'<span></span>').join('')
@@ -2211,11 +2445,26 @@ function crewList75(id,k){
 function showProject(j){open37($('project').options[j].value)}
 function first(id){if(!live37(find(id)))return alert('Use Project Detail to review this panel first.');let x=find(id),i=stage();x.work[i]={...base(x,i),rank:Math.min(...db.rows.map(y=>work(y,i).rank))-1};save(x.r[0]+' #'+id+' · '+stages[i]+' moved to first')}
 const field=(t,k,v='',type='text')=>'<label>'+t+'<input name="'+k+'" type="'+type+'" value="'+esc(v)+'"></label>'
-function modal(t,body,fn){let d=$('dlg');d.innerHTML='<form><div class=bar><h2>'+esc(t)+'</h2>'+btn('Close',"$('dlg').close()")+'</div>'+body+(fn?'<button class=primary>Save changes</button>':'')+'</form>';d.querySelector('form').onsubmit=e=>{e.preventDefault();if(fn)fn({...Object.fromEntries(new FormData(e.target)),...(e.submitter?.id=='again54'?{again:true}:{})})};if(!d.open)d.showModal();d.scrollTop=0}
+function session88(){
+ return JSON.stringify([personalID,signed47,me,role,page,key,...[personalID,signed47,me].map(id=>{
+ let p=person(id);return p&&[p.enabled,p.jobRole,roleAccess[p.jobRole],p.work,p.car,p.respond,p.complete]
+ })])
+}
+function modal(t,body,fn){let stamp88=session88(),d=$('dlg');d.innerHTML='<form><div class=bar><h2>'+esc(t)+'</h2>'+btn('Close',"$('dlg').close()")+'</div>'+body+(fn?'<button class=primary>Save changes</button>':'')+'</form>';d.querySelector('form').onsubmit=e=>{e.preventDefault();if(stamp88!==session88()||signed47&&!valid47()){d.close();alert('Access changed. Sign in again.');return roleHome()}if(fn)fn({...Object.fromEntries(new FormData(e.target)),...(e.submitter?.id=='again54'?{again:true}:{})})};if(!d.open)d.showModal();d.scrollTop=0}
+function previous86(x){
+ let rows=[]
+ function add(k,w,h){
+ let reason=h?'<small>'+esc(h.withdrawn?'Sent back':'Reopened')+' · '+esc(time55(h.when))+' · '+esc(h.by||'See change history')+'</small>'+esc(h.why||''):'Rework'
+ rows.push([esc(h?.label||stages[k]||'Operation '+k),esc(time55(w.finished55)),esc(w.completedBy65||'—'),[w.handoffNote,w.reason].filter(Boolean).map(esc).join('<br>')+noteList65(w)||'—',reason])
+ }
+ for(let h of x.priorWork37||[])add(h.operation,h.snapshot,h)
+ for(let [k,w] of Object.entries(x.work||{}))for(let pass of w.passes86||[])add(k,pass)
+ return rows.length?'<details><summary>Previous passes · '+rows.length+'</summary>'+table(['Operation','Completed','Completed by','Notes','Reason'],rows)+'</details>':''
+}
 function detail(id){let x=find(id)
 if(role=='floor')return modal(x.r[0],'<p>'+esc(group(x))+' · Job '+esc(x.r[4])+'</p>'+table(['Operation','Status','Assigned to'],shownAreas().filter(k=>floorVisible40(x,k)).map(k=>[stages[k],badge39(x,k,work(x,k)),crew(work(x,k))])))
 let p=db.projects[group(x)]||{}
-modal(x.r[0]+' · '+(x.r[1]||'Unassigned'),'<div>Job '+esc(x.r[4]||'—')+' · Serial '+esc(x.r[5]||'—')+' · FAT '+esc(modeFor(x,20))+' · SAP '+(done(x)?'Complete':'Unconfirmed')+' · Production '+state37(x)+size43(x)+(maySize43(x)?btn('Edit panel size','editSize43('+id+')'):'')+(live37(x)?btn('Closeout','closeout('+id+')'):'')+choices37(x).map(a=>act37(a,x.id)).join('')+'</div>'+(pm37(p)&&live37(x)?btn(x.process?'Edit panel exception':'Panel process & dates','panelProcess('+id+')','primary'):'')+'<small>PM '+esc(contactName(p,'pm'))+' · Backup '+esc(contactName(p,'backup'))+' · Escalation '+esc(contactName(p,'manager'))+'</small><div>Source delay notes · '+esc(x.r[17]||'None')+'</div>'+(role=='management'?'<div class=row>'+link38(x)+btn('Milestones','pmOpen('+id+')','link')+(issues37(x).length?btn('Open CARs','cars75('+id+')','link'):'')+'</div><details><summary style="cursor:pointer;font-weight:bold;padding:12px 0">Timeline and commitments</summary>'+timeline55(x)+'</details>':'')+(role=='pm'?timeline55(x):table(['Activity','Source','Current','Crew','Commit',''],orderedStages().filter(([k])=>included(x,k)).map(([k,v])=>{let w=work(x,k);return [esc(v),esc(x.r[k]||'—'),pill(w.s),crew(w),w.due||'—',btn('Assign','edit('+id+','+k+')')+btn('Stage','stageEdit('+id+','+k+')')]}))))}
+modal(x.r[0]+' · '+(x.r[1]||'Unassigned'),previous86(x)+'<div>Job '+esc(x.r[4]||'—')+' · Serial '+esc(x.r[5]||'—')+' · FAT '+esc(modeFor(x,20))+' · SAP '+(done(x)?'Complete':'Unconfirmed')+' · Production '+state37(x)+size43(x)+(maySize43(x)?btn('Edit panel size','editSize43('+id+')'):'')+(live37(x)?btn('Closeout','closeout('+id+')'):'')+choices37(x).map(a=>act37(a,x.id)).join('')+'</div>'+(pm37(p)&&live37(x)?btn(x.process?'Edit panel exception':'Panel process & dates','panelProcess('+id+')','primary'):'')+'<small>PM '+esc(contactName(p,'pm'))+' · Backup '+esc(contactName(p,'backup'))+' · Escalation '+esc(contactName(p,'manager'))+'</small><div>Source delay notes · '+esc(x.r[17]||'None')+'</div>'+(role=='management'?'<div class=row>'+link38(x)+btn('Milestones','pmOpen('+id+')','link')+(issues37(x).length?btn('Open CARs','cars75('+id+')','link'):'')+'</div><details><summary style="cursor:pointer;font-weight:bold;padding:12px 0">Timeline and commitments</summary>'+timeline55(x)+'</details>':'')+(role=='pm'?timeline55(x):table(['Activity','Source','Current','Crew','Commit',''],orderedStages().filter(([k])=>included(x,k)).map(([k,v])=>{let w=work(x,k);return [esc(v),esc(x.r[k]||'—'),pill(w.s),crew(w),w.due||'—',btn('Assign','edit('+id+','+k+')')+btn('Stage','stageEdit('+id+','+k+')')]}))))}
 let crewDay=''
 function dayView(){return page==4&&crewDay||today}
 function setDay(d){crewDay=d===today?'':d;draw()}
@@ -2234,10 +2483,12 @@ function empty41(x,k){return !work(x,k).ids.some(id=>allowed(id,'work'))}
 function active41(x,k){return live37(x)&&queueVisible(x,k)&&!closed(base(x,k))}
 function prev41(d){let a=new Date(d+'T12:00:00Z');a.setUTCDate(a.getUTCDate()-1);return a.toISOString().slice(0,10)}
 function crew64(w,date){
+ if(closed(w)&&w.finished55&&date>new Date(w.finished55).toLocaleDateString('sv-SE'))return {ids:[],team:{}}
  let days=w.daily||{},key=Object.keys(days).filter(d=>d<=date).sort().pop()
  return {ids:days[key]?.ids||[],team:days[date]?.team||{}}
 }
 function assigned64(w,match=()=>true){
+ if(closed(w))return false
  return [today,...Object.keys(w.daily||{}).filter(d=>d>today)].some(d=>crew64(w,d).ids.some(match))
 }
 function work(x,i,date=dayView()){
@@ -2250,10 +2501,23 @@ function writeDay(x,i,date,ids,team,s){
  let w=base(x,i)
  x.work[i]={...w,s:s??w.s,daily:{...w.daily,[date]:{ids:[...ids],team:{...team}}}}
 }
-function edit(id,i,d=dayView()){if(!live37(find(id)))return alert('Review panel status in Project Detail.');
+function same94(a,b){return JSON.stringify(a)===JSON.stringify(b)}
+function crewOption94(x,i,d,w){
+ let r=base(x,i).crew94
+ if(!r||r.day!==d||!same94(r.after,w.ids))return ''
+ let names=r.before.map(display).join(', ')||'Unassigned'
+ return '<p>Previous crew · '+esc(names)+' '+(r.before.every(n=>allowed(n,'work'))?btn('Use previous crew','useCrew94()'):'Some operators are no longer available. Choose active operators instead.')+'</p>'
+}
+let useCrew94=()=>{}
+function edit(id,i,d=dayView()){if(!planner())return;let actor88=personalID;if(!live37(find(id)))return alert('Review panel status in Project Detail.');
  let x=find(id),w=work(x,i,d)
  let next=Object.keys(w.daily||{}).filter(day=>day>d).sort()[0]
- modal('Assign people · '+x.r[0],'<small>'+esc(stages[i])+' · '+esc(x.r[1])+'</small><div class=row><label>Effective from<input type=date value="'+d+'" onchange="if(this.value)edit('+id+','+i+',this.value);else this.value=this.defaultValue"></label></div><p>'+(next?'Next crew change scheduled for '+esc(next)+'.':'This crew stays assigned until you change it or the operation is complete.')+' Remove all names to leave this operation unassigned.</p>'+picker(w)+'<small>Eligible work appears in My Work from the effective date. Blocked work waits for clearance.</small>',()=>{
+ let previous94=base(x,i).crew94
+ useCrew94=()=>{if(previous94&&planner()&&actor88===personalID&&previous94.before.every(n=>allowed(n,'work'))){selected=[...previous94.before];$('who').value='';listNames()}}
+ modal('Assign people · '+x.r[0],'<small>'+esc(stages[i])+' · '+esc(x.r[1])+'</small><div class=row><label>Effective from<input type=date value="'+d+'" onchange="if(this.value)edit('+id+','+i+',this.value);else this.value=this.defaultValue"></label></div><p>'+(next?'Next crew change scheduled for '+esc(next)+'.':'This crew stays assigned until you change it or the operation is complete.')+' Remove all names to leave this operation unassigned.</p>'+crewOption94(x,i,d,w)+picker(w)+'<small>Eligible work appears in My Work from the effective date. Blocked work waits for clearance.</small>',()=>{
+ if(!planner()||actor88!==personalID)return alert('Reopen Work Assignments with scheduling access.')
+ if(find(id)!==x||!live37(x)||!included(x,i)||closed(base(x,i))||JSON.stringify(work(x,i,d).ids)!==JSON.stringify(w.ids))return alert('The operation or crew changed. Reopen the assignment.')
+ if(selected.some(id=>!allowed(id,'work')))return alert('Select active operators with My Work access.')
  if($('who').value.trim())return alert('Choose a name or clear the search.')
  if(d<today)return alert('Past assignments are read-only.')
  if(!valid60(d)||!d)return alert('Choose a valid start date.')
@@ -2261,7 +2525,9 @@ function edit(id,i,d=dayView()){if(!live37(find(id)))return alert('Review panel 
  if((x.finished||closed(w))&&selected.length)return alert('This activity is closed.')
  if(JSON.stringify(w.ids)==JSON.stringify(selected))return $('dlg').close()
  let team=Object.fromEntries(Object.entries(w.team).filter(([k])=>selected.includes(k)))
+ if(w.ids.some(n=>!selected.includes(n))&&!confirm('Change '+stages[i]+' for '+x.r[0]+' from '+d+'?\n'+w.ids.map(display).join(', ')+' → '+(selected.map(display).join(', ')||'Unassigned')))return
  writeDay(x,i,d,selected,team)
+ x.work[i].crew94={day:d,before:[...w.ids],after:[...selected]}
  if(x.floor&&(d===today||!work(x,i,today).ids.length))delete x.floor[i]
  if(page==4){crewDay='';filter73='Open'}
  let change68=x.r[0]+' #'+id+' · '+stages[i]+' · Crew from '+d+' · '+(w.name||'Unassigned')+' → '+(selected.map(display).join(', ')||'Unassigned')
@@ -2273,9 +2539,10 @@ function edit(id,i,d=dayView()){if(!live37(find(id)))return alert('Review panel 
 function canFinish63(){
  return !!personalID&&slotRight60('schedule')&&allowed(personalID,'complete')
 }
-function stageEdit(id,i){if(!live37(find(id)))return alert('Use Project Detail to review this panel first.');
+function stageEdit(id,i){if(!planner())return;let actor88=personalID;if(!live37(find(id)))return alert('Use Project Detail to review this panel first.');
  let x=find(id),w=base(x,i)
  modal('Stage · '+x.r[0],'<small>'+esc(stages[i])+' · '+esc(x.r[1])+'</small><label>Status<select name=s>'+opt(['Unreported','Ready','In progress','Delayed','Blocked','Complete','N/A','Review'].filter(v=>v!='Complete'||w.s=='Complete'||canFinish63()),w.s=='Assigned'?'Unreported':w.s)+'</select></label>'+('<small>Operation date · '+esc(w.date||'Unscheduled')+'</small>')+field('Work notes','reason',w.reason),v=>{
+ if(actor88!==personalID||!planner())return
  let completing=v.s=='Complete'&&w.s!='Complete'
  if(completing&&!canFinish63())return alert('Ask Admin for Complete stage permission.')
  if(closed(v)&&open38(x,i).length)return alert('Resolve open blockers first.');if(incoming40(x,i)&&v.s!=w.s&&!confirm('Override the pending handoff and change the status before assignment?'))return;if(w.s=='Complete'&&v.s!='Complete')return alert('A manager can reopen completed operations in Project Detail.');if(x.finished&&!closed(v))return alert('Reopen production first.')
@@ -2301,10 +2568,12 @@ function stageEdit(id,i){if(!live37(find(id)))return alert('Use Project Detail t
 }
 function commitment(id,i){if(!canDates37(find(id)))return alert('Project access required.')
  let x=find(id),w=base(x,i)
- modal((w.due?'Change due date · ':'Set due date · ')+x.r[0],'<small>'+esc(stages[i])+' · Original '+esc(w.original||w.due||'—')+'</small>'+field('Due date','due',w.due,'date')+field('Reason','why')+field(personalID?'Your test SSO':'Authorized test SSO','code','','password'),v=>{
+ modal((w.due?'Change due date · ':'Set due date · ')+x.r[0],'<small>'+esc(stages[i])+' · Original '+esc(w.original||w.due||'—')+'</small>'+field('Due date','due',w.due,'date')+(w.previous94&&valid60(w.previous94)?btn('Use previous date · '+w.previous94,"this.form.elements.due.value='"+w.previous94+"'"):'')+field('Reason','why')+field(personalID?'Your test SSO':'Authorized test SSO','code','','password'),v=>{
  let actor=authorize54(project37(x),v.code)
  if(!actor||!v.why.trim()||!v.due||w.due==v.due)return alert('Enter a different date, reason and authorized test SSO.')
- x.work[i]={...w,due:v.due,original:w.original||w.due||v.due}
+ if(find(id)!==x||!canDates37(x)||base(x,i).due!==w.due||!valid60(v.due))return alert('Check the date and reopen the current panel.')
+ if(w.due&&!confirm('Change '+stages[i]+' for '+x.r[0]+'?\n'+w.due+' → '+v.due+'\n'+v.why))return
+ x.work[i]={...base(x,i),previous94:w.due,due:v.due,original:w.original||w.due||v.due}
  let msg='Commitment '+(w.due||'—')+' → '+v.due+' · '+actor+' · '+v.why
  planMail(x,i,'date',msg);save(x.r[0]+' #'+id+' · '+stages[i]+' · '+msg,actor)
  })
@@ -2389,7 +2658,7 @@ function panelBoard55(rows){
 }
 function key78(i){return ['start','qaDate','pre'][i-7]||'milestone'+i}
 const msNames=['SU BOM with enclosure','SU CTB','MU BOM first release','MU BOM last update','MU CTB need','Drawing pack & ITP','PM readiness','Planned production start','QA review','Pre-FAT required','Expected completion','Customer delivery commitment']
-const cfgKey79='panelFlow-milestones-79',core79=[7,10,11]
+const cfgKey79=(prefix96+'panelFlow-milestones-79'),core79=[7,10,11]
 let order79=[8,9,0,1,2,3,4,5,6],retired79=[]
 try{
  let data=JSON.parse(localStorage.getItem(cfgKey79)||'null')
@@ -2475,12 +2744,13 @@ function fat54(){
 }
 
 function setup(j){
- if(role!='pm'&&!admin36)return
+ if(role!='pm'||!slotRight60('projects'))return
  let name=j?$('project').options[j].value:'',p=db.projects[name]||{},existing=!!p.process
  if(p.archived37)return alert('Restore this project before editing.');if(existing&&!ownProject(p))return alert('Only the assigned project team can edit this setup.')
  let contacts=[['Program manager','pm'],['Backup PM','backup'],['Escalation manager','manager'],...specific59().map(n=>[n+' contact',contactKey(n),n])]
  modal(name?'Project setup · '+name:'New project',(p.wbs?'<p>Project ID · '+esc(p.wbs)+'</p>':field('Project ID / WBS','wbs'))+(name?'':field('Project name','name'))+'<div class=grid>'+field('Customer','customer37',p.customer37)+field('Project notes','notes37',p.notes37)+'</div><div class=grid>'+'<h3 style="grid-column:1/-1">Project contacts</h3>'+contacts.map(([t,k,d])=>existing&&['manager','backup'].includes(k)&&validContact50(p,k)?'<label>'+esc(t)+'<strong>'+esc(contactName(p,k))+'</strong></label>':contactField(!existing&&personalID&&k=='pm'?{links:{pm:personalID}}:p,t,k,d)).join('')+'</div><p>'+esc(label49(p))+' · Managed in Management → Escalation rules.</p><small>Choose a PM, backup and escalation manager. Select project-specific responders before assigning work. Quality and Production CARs go to active responders with email in that department. Supervisor alerts use the Supervisor role.</small>'+fields78(p)+processForm(name)+(existing?auditFields():'<small>Initial setup applies to open panels without individual exceptions.</small>'),v=>{
  try{
+ if(!slotRight60('projects'))return
  let key=name||clean(v.name).toUpperCase(),actor=existing?authorize54(p,v.code):'PM · Initial setup'
  if(!existing&&personalID&&![v.pm,v.backup].includes(personalID))throw Error('Choose yourself as PM or backup so you can manage this project.')
  if(!key||!name&&(db.projects[key]||db.rows.some(x=>group(x)==key)))throw Error('Enter a unique project name or open the existing project.')
@@ -2513,7 +2783,7 @@ function setup(j){
  })
 }
 function panelProcess(id){if(!live37(find(id)))return alert('Use Project Detail to review this panel first.');
- if(role!='pm'&&!admin36)return
+ if(role!='pm'||!slotRight60('projects'))return
  let x=find(id),name=group(x)
  if(!ownProject(project37(x)))return alert('Only the assigned project team can edit this panel.')
  if(x.finished)return alert('Completed panels keep their saved process.')
@@ -2530,7 +2800,7 @@ function panelProcess(id){if(!live37(find(id)))return alert('Use Project Detail 
  let d=v['due'+k],w=base(x,k)
  if(included(x,k)&&d&&d!=w.due){
  changes.push(stages[k]+' '+(w.due||'—')+' → '+d)
- x.work[k]={...w,due:d,original:w.original||w.due||d}
+ x.work[k]={...w,previous94:w.due,due:d,original:w.original||w.due||d}
  planMail(x,k,'date',changes.at(-1)+' · '+v.why)
  }
  }
@@ -2539,7 +2809,7 @@ function panelProcess(id){if(!live37(find(id)))return alert('Use Project Detail 
  }catch(e){alert(e.message)}
  })
 }
-const headers36={Employees:'SSO,First,Last,Email,Department,Role,Active',Projects:'ProjectID,Project,PMEmail,BackupEmail,EscalationEmail,Operations',Panels:'ProjectID,Panel,Job,Serial,FAT,Wires,ManufacturingStart,QAReview,PreFAT,Doors,Devices'}
+const headers36={Employees:'SSO,First,Last,Email,Department,Role,Active',Projects:'ProjectID,Project,PMEmail,BackupEmail,EscalationEmail,Operations,EngineeringEmail',Panels:'ProjectID,Panel,Job,Serial,FAT,Wires,ManufacturingStart,QAReview,PreFAT,Doors,Devices,ExpectedCompletion,CustomerDelivery'}
 function validID(v,title){
  v=clean(v).toUpperCase()
  if(!/^[A-Z0-9][A-Z0-9 ._\/-]{0,59}$/.test(v))throw Error('Check '+title+'. Use letters, numbers, spaces, periods, /, _ or -.')
@@ -2554,7 +2824,7 @@ function checkTeam(p){
  if(!areaKeys.some(k=>p.process?.[k]=='Required'))throw Error('Include a required operation.')
 }
 function ownProject(p){
- return !personalID||[p?.links?.pm,p?.links?.backup].includes(personalID)||roleAccess[person(personalID)?.jobRole]?.includes('admin')
+ return slotRight60('projects')&&[p?.links?.pm,p?.links?.backup].includes(personalID)
 }
 function date36(s){
  if(!s)return ''
@@ -2564,6 +2834,8 @@ function date36(s){
 function checkOrder(a){
  let dates=[7,8,9].filter(i=>!retired79.includes(i)).map(i=>date36(a[i])).filter(Boolean)
  let main=core79.map(i=>date36(a[i])).filter(Boolean)
+ let end=date36(a[10])||date36(a[11])
+ if(end&&[8,9].some(i=>!retired79.includes(i)&&a[i]&&date36(a[i])>end))throw Error('QA review and Pre-FAT must be on or before expected completion or delivery.')
  if(main.some((v,i)=>i&&v<main[i-1]))throw Error('Check the order of planned start, expected completion and customer delivery.')
  if(dates.some((v,i)=>i&&v<dates[i-1]))throw Error('Check the order of manufacturing start, QA review and Pre-FAT.')
 }
@@ -2594,7 +2866,7 @@ function panelHint(k){
  el.textContent=p.wbs+' · '+contactName(p,'pm')+' · '+areaKeys.filter(i=>i!=20&&p.process[i]=='Required').map(i=>stages[i]).join(' → ')+' · FAT set per panel'
 }
 function add(){
- if(role!='pm'&&!admin36)return
+ if(role!='pm'||!slotRight60('projects'))return
  let choices=Object.keys(db.projects).filter(k=>db.projects[k].wbs&&!db.projects[k].archived37&&ownProject(db.projects[k])&&(page!=18||role!='pm'||!personalID||all57||mine57(k)))
  if(!choices.length)return modal('Set up a project first','<p>Choose a PM, backup, escalation manager and production route before adding panels.</p>'+btn('New project','setup()','primary'))
  let k=choices.includes($('project').value)?$('project').value:choices.length===1?choices[0]:''
@@ -2606,10 +2878,54 @@ function add(){
  submit.insertAdjacentHTML?.('afterend','<button type=submit id=again54>Save &amp; add another</button>')
  panelHint(k)
 }
+function open90(){
+ if(!slotRight60('projects')||page!==2)return
+ let actor=personalID,site=key
+ const link=t=>'<a href="data:text/csv;charset=utf-8,'+encodeURIComponent(headers36[t]+'\r\n')+'" download="PanelFlow-'+t+'.csv">'+t+' template</a>'
+ modal('Import CSV · '+esc(srcName()),'<p>Import new projects first, then panels. Existing records stay unchanged. Use fictional data only.</p><div class=row>'+link('Projects')+link('Panels')+'</div><p>Projects require your account as PM or backup. Use Default for the standard process or separate operation names with |. EngineeringEmail is optional.</p><details><summary>Operations and panel dates</summary><p>'+areaKeys.map(k=>esc(stages[k])).join(' · ')+'</p><p>Use YES or NO for FAT and YYYY-MM-DD for dates. Leave PreFAT blank for NO. Blank dates inherit available project defaults. Panel numbers must be unique per project and serial numbers per site.</p></details><label>CSV file<input id=file90 type=file required accept=".csv,text/csv"></label><p id=err90 role=alert></p>',async()=>{
+ let file=$('file90').files[0],box=$('err90')
+ try{
+ if(!file||file.size>2000000)throw Error('Choose one CSV file up to 2 MB.')
+ let text=await file.text()
+ if(site!==key||actor!==personalID||box!==$('err90')||!$('dlg').open||file!==$('file90').files[0])return
+ let type=lower(parse36(text)[0]?.[1])=='project'?'Projects':'Panels'
+ preview90(type,text)
+ }catch(e){box.textContent=e.message}
+ })
+ $('dlg').querySelector('form > button.primary').textContent='Preview import'
+}
+function preview90(type,text){
+ let actor=personalID,site=key,rows=prepare36(type,text),projects=type=='Projects'
+ let summary=items=>items.map(x=>projects?[x.wbs,x.name,display(x.links.pm),display(x.links.backup),display(x.links.manager),areaKeys.filter(k=>x.process[k]=='Required').map(k=>stages[k]).join(', '),missing50(x).join(', ')||'—']:[x.pmo.wbs,x.r[0],x.r[4],x.r[5],x.r[14],...[7,10,11].map(i=>x.pmo.dates[i]||'—')])
+ let stamp=items=>JSON.stringify(items.map(({id,...x})=>x))
+ let columns=projects?['ID','Project','PM','Backup','Manager','Required steps','Missing contacts']:['ID','Panel','Job','Serial','FAT','Start','Expected completion','Delivery']
+ modal('Review '+type.toLowerCase()+' · '+esc(srcName()),'<p>'+rows.length+' new records. Review the list before saving.</p>'+table(columns,summary(rows).map(r=>r.map(esc)))+'<p role=alert id=save90></p>'+btn('Choose another file','open90()'),()=>{
+ try{
+ if(actor!==personalID||site!==key||page!==2)throw Error('Reopen the import.')
+ let fresh=prepare36(type,text)
+ if(stamp(rows)!==stamp(fresh))throw Error('Setup changed. Preview the file again.')
+ let before=db
+ db={...before,projects:{...before.projects},rows:[...before.rows],log:[...before.log]}
+ try{
+ for(let x of fresh){
+ if(projects)db.projects[x.name]=x
+ recordChange(projects?x.name+' · Imported project '+x.wbs:group(x)+' · Imported '+x.r[0]+' · Job '+x.r[4]+' · Serial '+x.r[5],'CSV import')
+ }
+ if(!projects)db.rows=fresh.concat(db.rows)
+ localStorage.setItem(key,JSON.stringify(db))
+ }catch(e){db=before;throw Error('Could not save this import. No records were added. Check available browser storage.')}
+ stored=true;all57=fresh.some(x=>!mine57(projects?x.name:group(x)));$('dlg').close();filters();draw()
+ modal('Import complete','<p>'+fresh.length+' '+type.toLowerCase()+' added to '+esc(srcName())+'.</p>')
+ }catch(e){$('save90').textContent=e.message}
+ })
+ $('dlg').querySelector('form > button.primary').textContent='Import '+rows.length+' records'
+}
 function prepare36(type,text){
  if(type=='Employees')return csvRows(text)
+ if(!slotRight60('projects')||!['Projects','Panels'].includes(type))throw Error('Project access required.')
  let [h,...list]=parse36(text)
- if(![lower(headers36[type]),...(type=='Panels'?[lower(headers36.Panels.split(',Doors')[0])]:[])].includes(h?.map(lower).join(','))||!list.length)throw Error('Use the supplied header and include at least one row.')
+ let header=headers36[type].split(',')
+ if(!h||!(type=='Projects'?[6,7]:[9,11,13]).includes(h.length)||!h.every((v,i)=>lower(v)==lower(header[i]))||!list.length)throw Error('Use the supplied header and include at least one row.')
  let batch=[]
  function lookup(email){
  let users=staff.filter(t=>eligible(t)&&lower(t.email)==lower(email))
@@ -2627,19 +2943,31 @@ function prepare36(type,text){
  else for(let n of r[5].split('|')){
  let k=areaKeys.find(k=>lower(stages[k])==lower(n))
  if(!k)throw Error('Unknown operation '+n)
+ if(process[k]=='Required')throw Error('Repeated operation '+n)
  process[k]='Required'
  }
  let p={name,wbs,process,dates:{},links:{pm:lookup(r[2]),backup:lookup(r[3]),manager:lookup(r[4])}}
+ if(!ownProject(p))throw Error('Choose yourself as PM or backup.')
+ if(r[6]){
+ let id=lookup(r[6])
+ if(!eligible(person(id),'Engineering'))throw Error('Choose an active Engineering responder.')
+ p.links[contactKey('Engineering')]=id
+ }
  checkTeam(p);batch.push(p)
  }else{
  let p=Object.keys(db.projects).find(k=>db.projects[k].wbs===wbs)
  if(!p)throw Error('Unknown project ID. Import projects first.')
- batch.push(makePanel({p,panel:r[1],job:r[2],serial:r[3],f:r[4],wires:r[5],start:r[6],qaDate:r[7],pre:r[8],doors:r[9],devices:r[10]},db.rows.concat(batch)))
+ for(let [i,k] of [[6,7],[7,8],[8,9],[11,10],[12,11]])if(r[i]){
+ date36(r[i])
+ if(!used79(db.projects[p],k))throw Error('This project does not use '+header[i]+'.')
+ }
+ if(r[8]&&(normPM(r[4])|| (db.projects[p].process[20]=='Required'?'YES':'NO'))!='YES')throw Error('PreFAT requires FAT set to YES.')
+ batch.push(makePanel({p,panel:r[1],job:r[2],serial:r[3],f:r[4],wires:r[5],start:r[6],qaDate:r[7],pre:r[8],doors:r[9],devices:r[10],milestone10:r[11],milestone11:r[12]},db.rows.concat(batch)))
  }
  }catch(e){throw Error('Row '+(j+2)+' · '+e.message)}
  return batch
 }
-window.addEventListener('storage',e=>{if(e.key==cfgKey79){window.location.reload();return}if(e.key==masterKey){master=readMaster();syncOrder();$('dlg').close();filters();draw()}if(e.key==dirKey){me='';$('dlg').close();initDirectory();syncOrder();if(personalID)roleHome();else draw()}if(e.key==key){if($('dlg').open){$('dlg').close();alert('Another tab changed this tracker. Please reopen your edit.')}let p=$('project').value;load();filters(p);draw()}})
+window.addEventListener('storage',e=>{if(e.key==cfgKey79){window.location.reload();return}if(e.key==masterKey){master=readMaster();syncOrder();$('dlg').close();filters();draw()}if(e.key==dirKey){me='';$('dlg').close();initDirectory();syncOrder();if(personalID||signed47)roleHome();else draw()}if(e.key==key){if($('dlg').open){$('dlg').close();alert('Another tab changed this tracker. Please reopen your edit.')}let p=$('project').value;load();filters(p);draw()}})
 $('dlg').addEventListener?.('close',()=>{if(!$('dlg').open)$('dlg').innerHTML=''})
 function sampleDate(offset){let d=new Date();d.setDate(d.getDate()+offset);return d.toLocaleDateString('sv-SE')}
 const pmSeed=[]
@@ -2737,7 +3065,7 @@ function due77(rows,i){
  let list=groups[dueFilter77].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'))
  let bar='<div class="row strip">'+Object.entries(groups).map(([name,g])=>btn(name+' · '+g.length,"dueFilter77='"+name+"';draw()",name==dueFilter77?'on':'')).join('')+'</div><small>Dates promised for each operation. Changing a promise leaves the Slot Plan unchanged.</small>'
  if(!list.length)return bar+'<p>No matching commitments. Select No date to set a first due date, or All to see every operation.</p>'
- return bar+'<div class="report77 due77">'+table(['Panel / project','Operation','First due date','Current due date','Change','Status',''],list.map(({x,k,w,date,original,done,late,change})=>[
+ let part=slice92(list,[query92(),dueFilter77]);return bar+part.bar+'<div class="report77 due77">'+table(['Panel / project','Operation','First due date','Current due date','Change','Status',''],part.rows.map(({x,k,w,date,original,done,late,change})=>[
  panel(x),esc(stages[k]),esc(original||'—'),esc(date||'Not set'),!date&&original?'Removed':change?Math.abs(change)+(Math.abs(change)==1?' day ':' days ')+(change>0?'later':'earlier'):'—',
  done?esc(closed(w)?w.s:'Closed'):late?pill('Overdue'):!date?'No date':date===today?'Due today':'Upcoming',
  !done&&canDates37(x)?btn(date?'Change date':'Set date','commitment('+x.id+','+k+')'):'—'
@@ -2752,7 +3080,7 @@ function pmoBoard(){
  let visible=list.filter(({x,m,options,status})=>(!pmFilter||status==pmFilter)&&normPM([x.r[0],x.r[4],group(x),...(m?[m]:options).flatMap(o=>[o.project,o.pm,o.wbs])].join(' ')).includes(normPM(pmQuery)))
  let states=['On hold','Review','Past target','At risk','On track','No date','Not required','Closed']
  let bar='<div class="row strip"><input id=pmSearch type=search placeholder="Panel, job, PM or project" value="'+esc(pmQuery)+'" onkeydown="if(event.keyCode===13)pmSearchNow()">'+btn('Search','pmSearchNow()','primary')+'<select aria-label="Milestone status" onchange="pmFilter=this.value;draw()"><option value="">All statuses</option>'+opt(states,pmFilter)+'</select>'+btn('Clear filters',"pmQuery=pmFilter='';draw()")+'<small>'+visible.length+' of '+list.length+' panels</small></div>'
- return bar+'<div class="report77 pmo77">'+table(['Panel / job','Project / PM','Active work','Open CARs','Expected finish','Customer delivery','Status',''],visible.map(({x,m,options,d,issues,active,status})=>{
+ let part=slice92(visible,[pmQuery,pmFilter]);return bar+part.bar+'<div class="report77 pmo77">'+table(['Panel / job','Project / PM','Active work','Open CARs','Expected finish','Customer delivery','Status',''],part.rows.map(({x,m,options,d,issues,active,status})=>{
  let fat=included(x,20)
  return [btn(x.r[0],'detail('+x.id+')','link')+'<small>'+esc(x.r[4]||'—')+'</small>',esc(m?.project||group(x))+'<small>'+esc(m?.pm||(options.length?options.length+' possible links':'No link'))+'</small>',
  active.length?btn(active.length+(active.length==1?' operation':' operations'),'active77('+x.id+')','link'):'—',issues.length?btn(String(issues.length)+' open','cars75('+x.id+')','link'):'—',esc(m?.dates?.[10]||'—'),esc(d||'—'),'<em class="status77">'+esc(status)+'</em>',btn(m?'Milestones':'Review','pmOpen('+x.id+')',m?'':'primary')]
@@ -2799,10 +3127,9 @@ function pmOpen(id){
 }
 function pmUnlink(id){let x=find(id);modal('Remove link · '+x.r[0],'<p>This clears PMO dates for this panel. Production work stays intact.</p>'+pmAuth(),v=>pmWrite(v,x.r[0]+' removed '+x.pmo.wbs+' · first '+x.pmo.first.join('/')+' · current '+x.pmo.dates.join('/'),()=>delete x.pmo))}
 let focus37='',filter37='',archive37=false
-const isDemo37=true
 function right37(k){
  if(personalID){let t=person(personalID);return !!(t?.enabled&&roleAccess[t.jobRole]?.includes(k))}
- return isDemo37&&({pm:['projects'],supervisor:['schedule'],management:['control','schedule','reports']}[role]||[]).includes(k)
+ return false
 }
 function project37(x){return db.projects[group(x)]||{}}
 function stopped37(x){return !!(x.hold37||x.cancel37||project37(x).archived37)}
@@ -2836,34 +3163,44 @@ function actor37(v){
  if(!t?.enabled||t.sso!==name)throw Error('Use your own test SSO.')
  return t.jobRole
  }
- if(!isDemo37)throw Error('Sign in through My tools.')
- return name
+ throw Error('Sign in through My tools.')
 }
 function action37(id,action){
  let x=id?find(id):null,n=id?group(x):focus37,p=db.projects[n]||{},items=id?[x]:rows37(n)
  function check(){
+ if(id?find(id)!==x:!n||db.projects[n]!==p||focus37!==n)throw Error('Reopen the current project.')
  if(id?!choices37(x).includes(action):!canArchive37(p)||action!==(p.archived37?'Restore':'Archive'))throw Error('This action is unavailable for your role or the current status.')
- if(['Archive','Cancel panel'].includes(action)&&items.some(t=>open38(t).length))throw Error('Resolve open blockers first.');if(action=='Archive'&&(!items.length||items.some(y=>!y.cancel37&&!y.finished)))throw Error('Finish or cancel every panel before archiving.')
+ if(['Archive','Cancel panel'].includes(action)&&items.some(t=>open38(t).length))throw Error('Resolve open blockers first.');if(action=='Archive'&&items.some(y=>!y.cancel37&&!y.finished))throw Error('Finish or cancel every panel before archiving.')
  if(['Cancel panel','Archive'].includes(action)&&(items.some(y=>issues37(y).length)||!id&&cars().some(z=>z.project==n&&state(z)!='Closed')))throw Error('Resolve and close outstanding CARs first.')
  if(items.some(y=>Object.values(y.work).some(w=>active(w.daily?.[today]||w).length)))throw Error('Finish active operator check-ins first.')
  }
- let msg={Hold:'Pause all operations. Assignments stay saved. Resume restores eligible work.',Resume:'Return this panel to its previous state. Check the assigned crew.',Reopen:'Choose the operation to return to planning. Its crew assignment will be cleared. Any untouched automatic handoff is withdrawn. SAP stays unchanged. Review downstream work.',Archive:'Move this project and its panels to the archive. History stays available.',Restore:'Return the project to the active project list. Completed and cancelled panels retain their status.','Cancel panel':'Remove this panel from production permanently. Its records remain in Project Detail.'}[action]
+ let msg={Hold:'Pause all operations. Assignments stay saved. Resume restores eligible work.',Resume:'Return this panel to its previous state. Check the assigned crew.',Reopen:'Choose the operation to return to planning. Its crew assignment will be cleared. Any untouched automatic handoff is withdrawn. SAP stays unchanged. Assigned downstream work stays in place. Review it before reopening.',Archive:'Move this project and its panels to the archive. History stays available.',Restore:'Return the project to the active project list. Completed and cancelled panels retain their status.','Cancel panel':'Permanently remove this panel from production and withdraw pending slot requests. Its history stays in Projects. Restoring the project will not restart this panel.'}[action]
  try{check()}catch(e){return alert(e.message)}
  let ops=x?areaKeys.filter(k=>included(x,k)&&base(x,k).s=='Complete'):[]
+ if(action=='Cancel panel'){
+ let running=steps55(x).filter(k=>base(x,k).s=='In progress')
+ if(running.length)msg+=' Work in progress · '+running.map(k=>stages[k]).join(', ')+'.'
+ }
  modal(action+' · '+(x?x.r[0]:n),'<p>'+esc(n)+' · '+esc(msg)+'</p>'+(action=='Reopen'?'<label>Completed operation<select name=op37 required><option value="">Select operation</option>'+ops.map(k=>'<option value="'+k+'">'+esc(stages[k])+'</option>').join('')+'</select></label>':'')+'<label>Reason<textarea name=reason37 required></textarea></label>'+permission37()+'<p role=alert id=error37></p>',v=>{
  try{
  check();let actor=actor37(v),why=clean(v.reason37),k=+v.op37
- if(action=='Reopen'&&!ops.includes(k))throw Error('Select a completed operation.')
- if(!confirm(action+' · '+(x?x.r[0]:n)+'?'))return
+ if(action=='Reopen'&&(!ops.includes(k)||base(x,k).s!='Complete'||!included(x,k)))throw Error('Select a completed operation.')
+ if(action=='Reopen'&&!why)throw Error('Enter a reason for reopening this operation.')
+ if(!confirm(action+' · '+(x?x.r[0]:n)+(action=='Reopen'?' · '+stages[k]+'?\nThe previous pass stays in history. Assign a new crew. Other operations are unchanged.\nReview other assigned or started work: '+(areaKeys.filter(j=>j!=k&&included(x,j)&&!closed(base(x,j))&&(work(x,j,today).ids.length||base(x,j).s=='In progress')).map(j=>stages[j]).join(', ')||'None'):'?')))return
  let before=x?state37(x):p.archived37?'Archived':'Active'
  if(action=='Hold'){x.hold37=why;x.allow38={}}
  if(action=='Resume')delete x.hold37
- if(action=='Cancel panel'){x.cancel37=why;delete x.hold37;x.floor={}}
+ if(action=='Cancel panel'){
+ x.cancel37=why;delete x.hold37;x.floor={}
+ withdraw91(x,'Panel cancelled · '+why)
+ if(transfer?.id==x.id)transfer=null
+ }
+ if(action=='Archive')for(let t of items)withdraw91(t,'Project archived · '+why)
  if(action=='Reopen'){
  let w=base(x,k)
  if(x.finished)x.floor={};else if(x.floor)delete x.floor[k];x.finished=false
- ;(x.priorWork37??=[]).push({when:new Date().toISOString(),operation:k,snapshot:structuredClone(w)})
- x.work[k]={...w,s:'Ready',progress39:null,started55:null,startedBy67:null,completedBy65:null,finished55:null,notes65:[],ids:[],team:{},daily:{...Object.fromEntries(Object.entries(w.daily||{}).filter(([d])=>d<today)),[today]:{ids:[],team:{}}},d:'',a:'',name:'',date:'',reason:why};handoff(x,k,'Complete',actor)
+ ;(x.priorWork37??=[]).push({when:new Date().toISOString(),operation:k,by:display(personalID),why,label:stages[k],snapshot:structuredClone(w)})
+ x.work[k]={...w,s:'Ready',crew94:null,progress39:null,started55:null,startedBy67:null,completedBy65:null,finished55:null,notes65:[],ids:[],team:{},daily:{...Object.fromEntries(Object.entries(w.daily||{}).filter(([d])=>d<today)),[today]:{ids:[],team:{}}},d:'',a:'',name:'',date:'',reason:why};handoff(x,k,'Complete',actor)
  }
  if(!id){p.archived37=action=='Archive';db.projects[n]=p;archive37=p.archived37}
  let after=x?state37(x):p.archived37?'Archived':'Active'
@@ -2908,7 +3245,7 @@ function projectView37(){
  if(role=='pm'&&section56==0&&!archive37)return html
  html+='<article><div class=bar><div><h2>'+esc(n)+'</h2><small>'+esc(p.wbs||'Setup required')+' · '+srcName()+' · '+esc(p.customer37||'')+'</small><small>'+esc(p.notes37)+'</small></div><div>PM <b>'+esc(contactName(p,'pm'))+'</b><small>Backup · '+esc(contactName(p,'backup'))+' &nbsp; Escalation · '+esc(contactName(p,'manager'))+'</small></div><div><b>'+finished+' / '+valid.length+' complete</b><small>Cancelled panels excluded</small></div></div><div class=row>'+['','Active','On hold','Complete','Cancelled','Blockers','Open CARs'].map(s=>btn((s||'All panels')+' · '+all.filter(x=>!s||(s=='Blockers'?open38(x).length:s=='Open CARs'?issues37(x).length:state37(x)==s)).length,"filter37='"+s+"';draw()",filter37===s?'on':'')).join('')+'</div></article>'
  let rows=all.filter(x=>!filter37||(filter37=='Blockers'?open38(x).length:filter37=='Open CARs'?issues37(x).length:state37(x)==filter37))
- html+=role=='management'?panels75(rows):role=='pm'?panelBoard55(rows):table(['Panel / job','Production','Current work · today’s crew','Commitments','Open CARs','Controls'],rows.map(x=>{
+ html+=role=='management'?panels75(rows):role=='pm'?panelBoard55(rows):table(['Panel / job','Production','Current work · assigned crew','Commitments','Open CARs','Controls'],rows.map(x=>{
  let req=areaKeys.filter(k=>modeFor(x,k)=='Required'),count=req.filter(k=>base(x,k).s=='Complete').length,ops=areaKeys.filter(k=>included(x,k)&&!closed(work(x,k))&&(released(x,k)||work(x,k).s!='Unreported'))
  let dates=req.filter(k=>base(x,k).due&&!closed(base(x,k))).sort((a,b)=>base(x,a).due.localeCompare(base(x,b).due)),first=dates[0]
  return [btn(x.r[0],'detail('+x.id+')','link')+'<small>'+esc(x.r[4])+'</small>'+size43(x), '<b style="color:'+(x.hold37||x.cancel37?'#993817':'#005955')+'">'+esc(state37(x))+'</b><small>FAT '+(included(x,20)?'Yes':'No')+' · '+count+' / '+req.length+' steps · SAP '+(done(x)?'complete':'open')+'</small>'+esc(x.hold37||x.cancel37||'')+open38(x).map(b=>'<small>'+esc(stages[b.k]+' · '+b.kind+' · '+display(b.owner)+' · '+age38(b))+'</small>').join(''),x.cancel37||x.finished?'—':ops.map(k=>esc(stages[k])+' · '+badge39(x,k,work(x,k))+'<small>'+crew(work(x,k))+'</small>').join('')||'Awaiting planning', (first&&live37(x)?esc(stages[first])+' · '+base(x,first).due+'<br>':'')+btn('Delivery · '+(x.pmo?.dates[11]||'—'),'pmOpen('+x.id+')','link'),issues37(x).map(z=>btn(carID(z),'inspectCar('+cars().indexOf(z)+')','link')).join(' ')||'—',link38(x)+choices37(x).map(a=>act37(a,x.id)).join(' ')]
@@ -2924,10 +3261,12 @@ function limited38(x,k){
  return live37(x)&&!waiting(x,k).length&&!['Blocked','Delayed'].includes(base(x,k).s)&&a.length&&a.every(b=>kinds38.slice(0,2).includes(b.kind))&&x.allow38?.[k]||null
 }
 function stop38(x,k){return open38(x,k).length&&!limited38(x,k)}
-function age38(b){
- let m=Math.max(0,Math.floor(((b.closed||Date.now())-b.start)/60000))
- return m<60?m+' min':m<1440?Math.floor(m/60)+' h '+m%60+' min':Math.floor(m/1440)+' d '+Math.floor(m%1440/60)+' h'
+function elapsed84(start,end=Date.now()){
+ if(start==null||start===''||!Number.isFinite(end-start))return '—'
+ const m=Math.max(0,Math.floor((end-start)/60000)),days=Math.floor(m/1440)
+ return (days?days+(days===1?' day ':' days '):'')+(m>=60?Math.floor(m%1440/60)+' hr ':'')+m%60+' min'
 }
+function age38(b){return elapsed84(b.start,b.closed||Date.now())}
 function badge38(x,k){
  let l=limited38(x,k)
  return '<b class="'+(l?'part38':'stop38')+'">'+(l?'Partial start · '+esc(l.scope):'Stop · '+open38(x,k).map(b=>esc(b.kind)).join(', '))+'</b>'
@@ -3015,7 +3354,7 @@ function permit38(id,k){
 }
 
 let admin36=false
-const default53='data:image/webp;base64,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',key53='panelFlow.logo.v53'
+const default53='data:image/webp;base64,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',key53=(prefix96+'panelFlow.logo.v53')
 function current53(){
  try{let s=localStorage.getItem(key53);if(s==='hidden')return '';if(/^data:image\/(png|jpeg|webp);base64,[a-z0-9+/]+=*$/i.test(s))return s}catch{}
  return default53
@@ -3024,6 +3363,127 @@ function paint53(){
  let img=$('logo53'),s=current53()
  img.hidden=!s
  if(s)img.src=s
+}
+function switch96(){
+ if(!valid47())return
+ let u=new URL(window.location.href)
+ if(setup96)u.searchParams.delete('practice')
+ else u.searchParams.set('practice','setup')
+ u.hash='workspace/'+$('src').value+'/admin'
+ window.location.assign(u.href)
+}
+const positions98=new Map()
+function back98(){
+ return '<div class="row" style="grid-column:1/-1;gap:12px;background:#e0f2ec;padding:10px;border-radius:9px">'+btn('← Back to setup checklist','wizard96()','primary')+'<span>When you finish here, return to the checklist and tick this step.</span></div>'
+}
+function wizard96(){
+ if(!valid47())return
+ if(!setup96)return modal('First-time setup','<p>Practise setting up a plant without changing the populated demo. The first visit starts with one test administrator, standard departments and roles, and empty East and West schedules.</p><p>Sign in again with test SSO <b>9004</b> on first use. Later visits resume your saved setup. Use fictional records only.</p>'+btn('Open setup workspace','switch96()','primary'))
+ let steps=[
+ ['Departments','Check production order, floor visibility and support contacts.',13],
+ ['Roles','Review permissions before importing employees.',15],
+ ['Employees','Import Setup-Employees.csv once for a fictional team or add your own test profiles.',8],
+ ['Notifications','Review the sender and message templates. Delivery is simulated.',9],
+ ['Workspace links','As PM 2001, import Sample-Projects.csv then Sample-Panels.csv with the sample team. Try assigning work as Supervisor 2010.',12],
+ ['Backup and restore','Save a copy of your practice records after the walkthrough.',-1]]
+ let done=db.review96||[]
+ let counts=staff.filter(p=>p.enabled).length+' active profiles · '+Object.keys(db.projects).length+' projects · '+db.rows.length+' panels · '+cars().length+' CARs'
+ modal('Setup checklist · '+srcName(),'<p>'+counts+'</p><p><strong id="progress98" aria-live="polite">'+done.length+' of 6 reviewed</strong> · After each step, select <b>Back to setup checklist</b> and tick the item you reviewed. Both sites share the directory.</p>'+steps.map(([name,hint,j],i)=>'<article class=bar><div style="flex:1"><label><input type=checkbox '+(done.includes(i)?'checked':'')+' onchange="mark96('+i+',this.checked,this)"> '+(i+1)+' · '+name+'</label><small>'+hint+'</small></div>'+btn('Open','step96('+j+')')+'</article>').join('')+'<p>Checkmarks record your review for this site. They do not verify production readiness.</p>'+btn('Return to populated demo','switch96()'))
+ $('dlg').scrollTop=positions98.get(key)||0
+}
+function step96(j){
+ if(!valid47()||!setup96)return
+ positions98.set(key,$('dlg').scrollTop||0)
+ $('dlg').close()
+ if(j===-1)backup95()
+ else go(j)
+}
+function mark96(i,checked,input){
+ if(!valid47()||!setup96){if(input)input.checked=!checked;return}
+ let previous=db.review96||[]
+ db.review96=previous.filter(j=>j!==i)
+ if(checked)db.review96.push(i)
+ try{localStorage.setItem(key,JSON.stringify(db))}catch{db.review96=previous;if(input)input.checked=previous.includes(i);alert('Could not save this review. Check available storage.');return}
+ $('progress98').textContent=db.review96.length+' of 6 reviewed'
+}
+function keys95(){return [(prefix96+'showcase82-work-1'),(prefix96+'showcase82-work-0'),dirKey,masterKey,cfgKey79,key53,(prefix96+'demo39-logo')]}
+function snap95(){return keys95().map(k=>localStorage.getItem(k)??null)}
+function guard95(){if(!valid47())throw Error('Sign in as Admin again.')}
+function inspect95(data){
+ const bad=()=>{throw Error('Invalid or incomplete PanelFlow backup.')}
+ if(!Array.isArray(data)||data.length!==keys95().length||data.some(s=>s!==null&&typeof s!=='string'))bad()
+ const obj=x=>x&&typeof x==='object'&&!Array.isArray(x)
+ let lines=[]
+ data.forEach((s,i)=>{
+ if(s===null){if(i<2)lines.push(setup96?'Empty on first use':'Original demo on first use');return}
+ if(i>=5){if(s!=='hidden'&&!/^data:image\/(png|jpeg|webp);base64,[a-z0-9+/]+=*$/i.test(s))bad();return}
+ let x=JSON.parse(s,(k,v)=>{if(['__proto__','constructor','prototype'].includes(k))bad();return v})
+ if(!obj(x))bad()
+ if(i<2){
+ if(!Array.isArray(x.rows)||!obj(x.projects)||!Array.isArray(x.log)||!Array.isArray(x.issues??[])||x.rows.some(p=>!p||!Array.isArray(p.r)||typeof p.r[0]!=='string'||!obj(p.work)))bad()
+ lines.push(x.rows.length+' panels · '+(x.issues||[]).length+' CARs · '+x.log.length+' history entries')
+ }
+ if(i===2&&(!Array.isArray(x.users)||!obj(x.roles)||!x.users.some(p=>p.enabled&&p.sso&&x.roles[p.jobRole]?.includes('admin'))))bad()
+ if(i===4&&(!Array.isArray(x.order)||!x.names))bad()
+ })
+ return '<p>East · '+lines[0]+'</p><p>West · '+lines[1]+'</p><p>Directory · '+(data[2]?JSON.parse(data[2]).users.length+' profiles':setup96?'Setup admin only':'Original demo profiles')+'</p>'
+}
+async function digest95(payload){
+ if(!globalThis.crypto?.subtle)throw Error('Backup verification requires a browser with Web Crypto. Open the local file in Chrome.')
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(payload))),n=>n.toString(16).padStart(2,'0')).join('')
+}
+async function pack95(data){
+ guard95();inspect95(data)
+ let payload=JSON.stringify({format:setup96?'Setup-96':'PanelFlow-95',created:new Date().toISOString(),data})
+ return JSON.stringify({payload,checksum:await digest95(payload)})
+}
+async function read95(text){
+ guard95()
+ let {payload,checksum}=JSON.parse(text)
+ if(typeof payload!=='string'||await digest95(payload)!==checksum)throw Error('Backup integrity check failed.')
+ let p=JSON.parse(payload)
+ if(p.format!==(setup96?'Setup-96':'PanelFlow-95')||!Number.isFinite(Date.parse(p.created)))throw Error('Choose a compatible backup from this workspace. Setup and populated demo backups are separate.')
+ inspect95(p.data);guard95();return p
+}
+function apply95(data,before){
+ guard95();inspect95(data)
+ if(!same94(before,snap95()))throw Error('Saved data changed. Preview the backup again.')
+ let keys=keys95(),write=(i,v)=>v===null?localStorage.removeItem(keys[i]):localStorage.setItem(keys[i],v)
+ let order=keys.map((_,i)=>i).sort((a,b)=>(data[a]||'').length-(before[a]||'').length-((data[b]||'').length-(before[b]||'').length))
+ let done=[]
+ try{
+ for(let i of order)if(before[i]!==data[i]){write(i,data[i]);done.push(i)}
+ if(!same94(data,snap95()))throw Error()
+ }catch{
+ try{for(let i of done.reverse())write(i,before[i]);if(!same94(before,snap95()))throw Error()}catch{throw Error('Rollback failed. Stop editing and recover from your safety copy.')}
+ throw Error('Restore failed. Previous saved data retained. Check browser storage space.')
+ }
+}
+async function download95(data,prefix){
+ let text=await pack95(data);guard95()
+ let a=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type:'application/json'}))
+ a.href=url;a.download=(setup96?'PanelFlow-Setup-':'PanelFlow-')+prefix+'-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+function error95(e){alert(e instanceof SyntaxError?'Choose an intact PanelFlow backup JSON file.':e.message)}
+function backup95(){
+ if(!valid47())return
+ modal('Backup and restore',(setup96?back98():'')+'<p>Save both sites, change history, simulated messages, employee profiles, roles, departments, milestones and branding. Only saved browser records are included.</p><p>Files contain unencrypted demo information including test IDs. Keep them private. Restore only files you created and trust.</p>'+btn('Download backup',"download95(snap95(),'backup').catch(error95)",'primary')+'<hr><label>Preview a backup<input type=file accept=".json" onchange="preview95(this.files[0]).catch(error95)"></label><p>Close other PanelFlow tabs before restoring. Restore replaces both sites and shared settings, including admin access.</p>')
+}
+async function preview95(file){
+ if(!file)return
+ let session=session88()
+ if(file.size>40000000)throw Error('File is too large for this demo.')
+ let p=await read95(await file.text()),before=snap95()
+ if(session!==session88())return
+ modal('Review restore','<h3>Backup · '+esc(new Date(p.created).toLocaleString())+'</h3>'+inspect95(p.data)+'<h3>Current browser</h3>'+inspect95(before)+'<p>All changes after the backup, including later history, will be replaced. Sign in afterward using the restored directory.</p>'+btn('Download current safety copy',"download95(snap95(),'before-restore').catch(error95)")+'<label>Type RESTORE to replace both sites<input name=answer autocomplete=off required></label>',v=>{
+ try{
+ if(v.answer!=='RESTORE')throw Error('Type RESTORE exactly to continue.')
+ if(!confirm('Replace East, West and shared settings? Check that your safety copy downloaded first.'))return
+ apply95(p.data,before)
+ location.reload()
+ }catch(e){error95(e)}
+ })
+ $('dlg').querySelector('form > button.primary').textContent='Restore both sites'
 }
 function brand53(){
  if(!valid47())return
@@ -3066,7 +3526,7 @@ document.addEventListener('change',e=>{if(e.target.closest('main')){screenIndex=
 document.addEventListener('pointerdown',()=>{if(me)refreshUser()})
 document.addEventListener('keydown',()=>{if(me)refreshUser()})
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&wall)television()})
-function tick(){if(page<0)return;if(signed47&&!valid47())return lock47();
+function tick(){if(page<0)return;if(me&&!allowed(me,'work'))endUser();if(personalID&&(!person(personalID)?.enabled||!employeePages(person(personalID)).includes(page)))return roleHome();if(signed47&&!valid47())return lock47();
  if(transfer&&Date.now()>transfer.until&&!$('dlg').open){transfer=null;draw()}
  if(page==9&&adminOK()&&!$('dlg').open)refresh52()
  if(page==9&&!adminOK()){if($('dlg').open)$('dlg').close();go(8)}
