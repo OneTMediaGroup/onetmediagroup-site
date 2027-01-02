@@ -1,0 +1,134 @@
+PanelFlow 145 | Operator attendance
+Extract to a new folder and double-click Start-Demo.command on your Mac.
+Requires Python 3. If the browser does not open, visit http://127.0.0.1:8802/
+Stop the server with Control+C in Terminal.
+Sam Rivera or Alex Morgan > Attendance. Choose a week and shift. Click a cell to edit.
+Click today or an earlier day to mark only unmarked operators present.
+Sam Rivera > Vacation balances > Edit sets calendar-year allowances in whole days.
+Eligible GE operators default to 15 days per calendar year. One day equals 8 hours.
+Select Vacation for a day or Vacation (hours) for part of a shift. Enter decimal hours,
+e.g. 2.5 for 2 hours 30 minutes. Start and end use the regular tracking window.
+Future bookings reduce the remaining balance. Negative balances are displayed.
+Use Present for a full shift or enter arrival and departure for partial shifts.
+Only GE employees can use Vacation. Avery and Casey are eligible in this demo.
+Admin > Employees > Edit sets GE eligibility. Imported employees default to unchecked.
+Attendance adjusts missing time only. Recorded labour and OT approvals stay intact.
+Unmarked restores the previous reporting behaviour.
+
+Alex Morgan > Shift Management > Add shift or Edit. Changes apply from today.
+Sam Rivera > Shift Management > Change regular or Temporary cover.
+Only active operators appear. Enter From and Through (inclusive). Leave Through blank for one day.
+Remove cover clears the selected dates only. Approved OT follows each shift.
+Approved OT moves with the shift. Overnight time belongs to the start date.
+The separate shift report still accepts a manual start time.
+
+Sam Rivera > Labour Reports > Labour overview. Yesterday at 08:00 shows three operators.
+Expand a home department and an operator to inspect entries and gaps.
+Use the shift and department with a date shortcut or Apply dates.
+This week runs Monday through today. Shift windows are based on server time.
+The report uses entries or approved OT as evidence of attendance for planning only.
+It cannot detect absent operators without a roster. OT worked is recorded work
+in the approved extension of the tracking window. No payroll calculation.
+
+Avery Wells > My Work > My OT availability > Register verbal OT. Choose yesterday,
+08:00, 2.5 hours and enter who asked. Sam Rivera > Weekly OT & approvals > Confirm.
+Supervisors can also register directly. Enter the full OT total for that shift.
+This changes expected hours only. Recorded labour stays unchanged.
+
+Avery Wells > My Work > My OT availability. Enter 2.5 hours and save.
+Sam Rivera > Work Assignments > Weekly OT & approvals. Click an operator’s cell and save a decision. Use Adjust for partial hours. Click a day header for totals and bulk actions. Review shift starts before saving.
+Check Avery’s schedule for the decision. Changing declined availability returns it to pending.
+Only approvals affect the shift. Breaks are still selected by operators.
+
+Sam Rivera > Labour Reports. Choose yesterday, 08:00, Day and Show shift.
+Expand Casey Park to see two hours of overtime and an extra 15-minute break.
+Select Exceptions only and Show shift to find a 20-minute gap.
+Closing 5S reminders cover opened stations only. Session idle limits still apply.
+
+Sam Rivera > Work Assignments > WIP only. Open Shift details for SIM-1106.
+Two devices are complete and Z3R has a handoff from Jordan. Try SIM-1101
+for an open CAR. Expand visible rows to review a department together.
+WIP only includes in-progress work, device reservations, handoffs, notes and open CARs.
+Working now is based on active timers.
+
+Expand SIM-1101, then Pre-wiring for devices and Panel wiring for whole-panel time.
+Operation exports have one row per step. The original exports retain references.
+Sam Rivera > Labour Reports > Panel labour. Expand SIM-1101 to check the
+production and customer hours. SIM-1102 includes an out-of-standard task.
+Date filters use the start of each entry. Exports use the applied filters.
+Hours include only finished entries linked to panels. Running timers are separate.
+
+Morgan Chen > My Projects > SIM-1101 > Job card > New customer request.
+A sample request PO-DEMO-420 is already available with 1h 15m of labour.
+Avery Wells > My Work > SIM-1101 > Customer rework. Select the request, start
+and stop time. This leaves production completion and device claims unchanged.
+Sam Rivera > Labour Reports > Customer rework > Details > Share report with PM.
+Morgan Chen > My Projects > Customer rework. Review the saved report, download
+the Excel summary and close the request when done.
+Reports are cumulative per request and panel. Email stays in preview mode.
+Only active assigned operations accept customer time. No SAP posting or billing.
+
+Sam Rivera > Labour Reports > Weekly task log. Try Excel or CSV.
+Avery Wells > My Work > Out-of-standard task. Choose a panel, describe the task
+and reason, then start. Stop the timer or switch activities when finished.
+Resuming after a break combines the same task within a day. Weekly reports
+include finished tasks of at least five minutes, Monday through Saturday.
+Shorter entries stay in detailed labour records.
+
+Quick test: Avery Wells > My Work > SIM-1106 > Pre-wiring > Devices.
+Three switches have fictional locations. Start one, then try another as Jordan.
+These numbers identify copies in PanelFlow. Verify positions on the drawing.
+
+Morgan Chen > My Projects > Aurora > Add panel. Enter panel details and try
+Switch x 3, Relay x 2, Z1R
+or paste a column with repeated names and confirm the repeats.
+Add optional positions under the preview. Review them before saving.
+Sam Rivera assigns the operation. Each operator can claim a different device.
+For CSV use Switch x 3|Relay x 2|Z1R in DeviceTags. Use quantities for repeats.
+Tags belong only to Pre-wiring. Panel wiring records labour on the panel.
+
+Admin > Workspace links > Shared folder address. Save an approved HTTPS folder link
+or a Windows shared path. The button appears once configured. Select the job in
+the external folder. If the browser blocks a Windows path, use Copy path and
+paste into File Explorer. Folder permissions and file applications are managed by IT.
+Clear the address and save to hide the button.
+
+Open Avery Wells > My Work > SIM-1106 > Pre-wiring > Devices. Start Z1R. Choose Leave as WIP,
+enter where to continue, then Stop & hand off. Switch to Jordan Ellis and open
+the same device list. Select Continue WIP. Finish device when done.
+Break and Stop my time keep the reservation. Use Leave as WIP to share it.
+A supervisor can hand off paused devices. Keep following physical WIP procedures.
+SIM-1106 has available devices. SIM-1101 has completed devices. Use unique tags per operation. All listed devices
+must be finished before closing that operation. No drawing import in this demo.
+
+Choose Sam Rivera > Work Assignments > SIM-1101 > Job card. Check Inspection records before and after signing. The PM sees the summary only. Production completion stays separate.
+Demo SSO confirmation only: Avery Wells 1001, Jordan Ellis 1002, Casey Park 1003.
+Use fictional IDs only. This does not authenticate against corporate SSO.
+Try Avery Wells > My Work > SIM-1101 > Checklist (Panel wiring).
+Choose a result on each row. For items 5 and 6 enter fictional tool and calibration
+details when applicable. Enter your demo SSO and sign. Switch to Casey Park > Checklists,
+open SIM-1101 Panel wiring and inspect. Reject an item with a comment to try
+rework as Avery and reinspection as Casey. Print from the browser (Command+P).
+For mounting try Casey Park > My Work > SIM-1112.
+
+Draft forms based on photos. Check wording and revisions with Quality before use.
+Any eligible Panel inspection operator other than the assembly or rework signer
+can inspect. Signing does not complete the operation, release a panel or create a CAR.
+
+Try Avery Wells > My Work. Start an assigned job, select Break, then Resume.
+Stop my time ends the timer. Signing out alone leaves it running.
+For the sample day open the supervisor labour report and select yesterday.
+The summary excludes 15 minutes at each end. Raw exports keep actual times.
+
+
+Choose Sam Rivera (Supervisor) and open Inspection schedule.
+Expand Device inspection. Under Set cover for today choose Avery Wells as primary
+and Casey Park as backup. Enter a reason and save. Sign out and choose Avery
+Wells. Open My Work to see today's duty. Check the weekly view for backup coverage.
+
+Supervisors and managers can choose eligible operators and set a weekly pattern.
+Check the following day after changing cover. Backup defaults to the previous
+weekday's primary. Holidays need manual review. Weekends require explicit cover.
+
+This local demo uses fictional profiles and a separate database. Use fictional
+data only. Scheduling does not sign off inspections or change production timers.
